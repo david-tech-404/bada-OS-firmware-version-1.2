@@ -1,0 +1,109 @@
+#---------------------------------------------------------------------------
+#	Usage : <RX_CALL_VOL>	1 (1=Load Params , 0=Do Nothing
+#
+#
+#	[A] Keyword List
+#	Comments		: '#'
+#	Separator character 	: ' ,\t\n';
+#
+#	[B] Limitation
+#	1. A Line size is limited by 100 columns
+# 	2. On [Volume Table], -2850 means -28.5dB
+#---------------------------------------------------------------------------
+
+
+<RX_CALL_VOL>	1
+-1000		# 1 Level
+-1000		# 2 Level
+-700		# 3 Level
+-700		# 4 Level
+-400		# 5 Level
+-400		# 6 Level
+-100		# 7 Level
+-100		# 8 Level
+200		# 9 Level
+200		# 10 Level
+500		# 11 Level
+500		# 12 Level
+800		# 13 Level
+800		# 14 Level
+
+<RX_DTMF_VOL>	1
+-4100		# 1 Level
+-4100		# 2 Level
+-4000		# 3 Level
+-4000		# 4 Level
+-3900		# 5 Level
+-3900		# 6 Level
+-3800		# 7 Level
+-3800		# 8 Level
+-3700		# 9 Level
+-3700		# 10 Level
+-3600		# 11 Level
+-3600		# 12 Level
+-3500		# 13 Level
+-3500		# 14 Level
+
+<CODEC_GAIN>	1
+11			# Tx Voice Volume
+-12			# Tx DTMF gain
+7			# CODEC Tx gain
+5			# CODEC Rx gain
+-84			# CODEC sidetone gain
+2			# Whisper Tx Vol
+
+<ECHO_CANCELLER> 1
+2			# 0=OFF, 1=ESEC, 2=HEADSET, 3=AEC, 4=SPK, 5=BT HEADSET
+
+<TX_AGC> 1
+0x0000		# tx_agc_OnOff(On:0x0001, Off:0x0000)
+0x2D33		# tx_agc_static_gain 
+0x0000		# tx_agc_aig
+0x0A00		# tx_agc_exp_thres
+0xFF40		# tx_agc_exp_slope
+0x2580		# tx_agc_compr_thres
+0x8000		# tx_agc_compr_slope
+
+<RX_AGC> 1
+0x0001		# rx_agc_OnOff(On:0x0001, Off:0x0000)
+0x2000		# rx_agc_static_gain 
+0x0000		# rx_agc_aig
+0x0D80		# rx_agc_exp_thres
+0xFF25		# rx_agc_exp_slope
+0x2580		# rx_agc_compr_thres
+0x8000		# rx_agc_compr_slopec
+
+<TX_FILTER>	1
+0x02CB, 
+0xFF9D, 
+0xFE52, 
+0xFB98, 
+0xF709, 
+0xFDDA, 
+0x45D9, 
+
+<RX_FILTER>	1
+0x001F, 
+0x0060, 
+0x004D, 
+0x0021, 
+0xFEEB, 
+0xFE5E, 
+0x4581, 
+
+<NewEC_PARAMS>		1
+0x0384		# DENS_NL_atten
+0x0BB8		# DENS_tail_portion
+0x4650		# DENS_tail_alpha
+0x00E4		# DENS_gamma_e_dt
+0x00E4		# DENS_gamma_e_low
+0x0200		# DENS_gamma_e_high
+0x109F		# mode
+0x32C8		# DENS_CNI_level
+0x0258		# DENS_gamma_n
+0x0BB8		# DENS_limit_NS
+0x01F4		# echo_path_delay
+0x2000		# AF_twoalpha
+0x0200		# AF_erl
+0x003C		# AF_taps
+

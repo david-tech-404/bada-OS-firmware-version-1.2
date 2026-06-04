@@ -1,0 +1,36 @@
+@charset "utf-8";
+
+#main_more_btn {font-size:24px; }
+#mainbtn_hour {font-size:24px; }
+#mainbtn_radar {font-size:24px; }
+#mainbtn_forecast {font-size:24px; }
+
+#mainbtn_01 {font-size:34px; }
+#mainbtn_02 {font-size:34px; }
+#mainbtn_03 {font-size:28px; }
+
+#editbtn_01 {font-size:34px; }
+#editbtn_02 {font-size:34px; }
+#editbtn_03 {font-size:34px; }
+
+#editbtn_04 {font-size:26px; }
+#editbtn_05 {font-size:30px; }
+#editbtn_06 {font-size:30px; }
+
+#delBtn_01 {font-size:34px; }
+#setDefBtn_01 {font-size:34px; }
+#setDstBtn_01 {font-size:34px; }
+#setUnitBtn_01 {font-size:34px; }
+#setAutoBtn_01 {font-size:34px; }
+
+#pop_refresh_txt {font-size:20px; }
+#pop_refresh_cancel {font-size:26px; }
+
+#pop_neterror_txt {font-size:26px; }
+#pop_neterror_retry {font-size:26px; }
+#pop_neterror_cancel {font-size:26px; }
+
+#pop_accerror_txt {font-size:26px; }
+#pop_neterror_ok {font-size:26px; }
+
+.infoalarm .schedule div.data { float:left; /*width:352px;*/ margin:23px 0 0 10px;  color:#fff; font:normal 18px GP_Latin; line-height:18px;  }

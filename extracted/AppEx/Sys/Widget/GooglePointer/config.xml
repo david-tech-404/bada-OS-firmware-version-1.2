@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<widget id="SOALMENLENGOOGLEPOINT001" 
+    modes="dock,application" dockable="yes" 
+    version="0.12" 
+    width="342"
+    height="226"
+    xmlns="http://www.w3.org/ns/widgets">
+    <widgetname>Google</widgetname>
+    <access network="true"/> <!-- Opera : yes , Jasmin:true -->
+    <description>Google </description>
+    <icon src="icon.png">icon.png</icon>
+    <width>342</width>
+    <height>226</height>
+    <id>SOALMENLENGOOGLEPOINT001</id>
+    <version>0.12</version>
+    <title>Google</title>
+    <content src="index.html"/>
+	<author href="http://www.samsung.com">Samsung</author>      
+</widget>

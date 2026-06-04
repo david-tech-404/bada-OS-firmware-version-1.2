@@ -1,0 +1,48 @@
+osp.cm.accel DC3C35E0-5902-42b2-AC47-34FABF9C5A6D
+1
+12
+Acceleration
+0
+http://context.ospproject.ad/osp/cm/app1/device
+3
+(null) http://www.w3.org/2001/XMLSchema
+pre-defined http://context.ospproject.ad/osp/cm/1.0.0/pre-defined
+device http://context.ospproject.ad/osp/cm/app1/device
+0
+1
+osp_cm_accel_DC3C35E0_5902_42b2_AC47_34FABF9C5A6D_acceleration acceleration
+4
+acceleration.x osp_cm_accel_DC3C35E0_5902_42b2_AC47_34FABF9C5A6D_acceleration x_0 0 0
+acceleration.y osp_cm_accel_DC3C35E0_5902_42b2_AC47_34FABF9C5A6D_acceleration y_1 0 0
+acceleration.z osp_cm_accel_DC3C35E0_5902_42b2_AC47_34FABF9C5A6D_acceleration z_2 0 0
+acceleration.timestamp osp_cm_accel_DC3C35E0_5902_42b2_AC47_34FABF9C5A6D_acceleration timestamp_3 0 0
+5
+acceleration 10
+Acceleration http://context.ospproject.ad/osp/cm/app1/device
+0
+0
+4
+x
+y
+z
+timestamp
+x 1
+1
+acceleration
+0
+0
+y 1
+1
+acceleration
+0
+0
+z 1
+1
+acceleration
+0
+0
+timestamp 0
+1
+acceleration
+0
+0

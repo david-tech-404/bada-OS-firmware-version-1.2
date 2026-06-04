@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget
+    id="SOALMEULMUHYBRIDSTOCK001"
+    modes="dock,application"
+    dockable="yes"
+    defaultmode="fullscreen"
+    version="0.32"
+    width="407"
+    height="400"
+    xmlns="http://www.w3.org/ns/widgets">
+    
+    <widgetname>Y! Finance clock</widgetname>
+    <access network="true"/>
+    <description>
+        Y! Finance clock
+    </description>
+    <icon src="icon.png">icon.png</icon>
+    <width>407</width>
+    <height>400</height>
+    <id>SOALMEULMUHYBRIDSTOCK001</id>
+    <version>0.32</version>
+    <title>Y! Finance clock</title>
+    <content src="index.html"/>
+    <author href="http://www.samsung.com">Samsung</author> 
+</widget>

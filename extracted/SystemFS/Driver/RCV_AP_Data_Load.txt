@@ -1,0 +1,328 @@
+#---------------------------------------------------------------------------
+#	Usage : <RX_CALL_VOL>	1 (1=Load Params , 0=Do Nothing
+#
+#
+#	[A] Keyword List
+#	Comments		: '#'
+#	Separator character 	: ' ,\t\n';
+#
+#	[B] Limitation
+#	1. A Line size is limited by 100 columns
+# 	2. On [Volume Table], -2850 means -28.5dB
+#---------------------------------------------------------------------------
+
+
+<MP3_VOL>	1
+0		# 0 Level
+25		# 1 Level
+30		# 2 Level
+35		# 3 Level
+40		# 4 Level
+45		# 5 Level
+50		# 6 Level
+55		# 7 Level
+60		# 8 Level
+65		# 9 Level
+70		# 10 Level
+75		# 11 Level
+80		# 12 Level
+85		# 13 Level
+90		# 14 Level
+
+<MP3_Codec>		1
+0x0B		# IN1LN(M.Mic)
+0x0B		# IN1RN(E.Mic)
+0x11		# IN2LN(FM.IN)
+0x00		# SPKOUT_Boost
+0x00		# HPOUT2(0or1)
+0xC0		# DAC1L vol
+0xC0		# DAC1R vol
+0x00		# IN2P(Ref.Mic)
+0x00		# EQ MODE
+
+<MP3_Amp>		1
+0x00		# IN1IN2Gain
+0x00		# IN3IN4Gain
+0x00		# LSGain
+0x00		# HSLEFT
+0x00		# HSRIGHT
+
+<KEY_VOL>	1
+0		# 0 Level
+25		# 1 Level
+30		# 2 Level
+35		# 3 Level
+40		# 4 Level
+45		# 5 Level
+50		# 6 Level
+55		# 7 Level
+60		# 8 Level
+65		# 9 Level
+70		# 10 Level
+75		# 11 Level
+80		# 12 Level
+85		# 13 Level
+90		# 14 Level
+
+<KEY_Codec>		1
+0x0B		# IN1LN(M.Mic)
+0x0B		# IN1RN(E.Mic)
+0x11		# IN2LN(FM.IN)
+0x00		# SPKOUT_Boost
+0x00		# HPOUT2(0or1)
+0xC0		# DAC1L vol
+0xC0		# DAC1R vol
+0x00		# IN2P(Ref.Mic)
+0x00		# EQ MODE
+
+<KEY_Amp>		1
+0x00		# IN1IN2Gain
+0x00		# IN3IN4Gain
+0x00		# LSGain
+0x00		# HSLEFT
+0x00		# HSRIGHT
+
+<RING_VOL>	1
+0		# 0 Level
+25		# 1 Level
+30		# 2 Level
+35		# 3 Level
+40		# 4 Level
+45		# 5 Level
+50		# 6 Level
+55		# 7 Level
+60		# 8 Level
+65		# 9 Level
+70		# 10 Level
+75		# 11 Level
+80		# 12 Level
+85		# 13 Level
+90		# 14 Level
+
+<RING_Codec>		1
+0x0B		# IN1LN(M.Mic)
+0x0B		# IN1RN(E.Mic)
+0x11		# IN2LN(FM.IN)
+0x00		# SPKOUT_Boost
+0x00		# HPOUT2(0or1)
+0xC0		# DAC1L vol
+0xC0		# DAC1R vol
+0x00		# IN2P(Ref.Mic)
+0x00		# EQ MODE
+
+<RING_Amp>		1
+0x00		# IN1IN2Gain
+0x00		# IN3IN4Gain
+0x00		# LSGain
+0x00		# HSLEFT
+0x00		# HSRIGHT
+
+<REC_VOL>	1
+0		# 0 Level
+25		# 1 Level
+30		# 2 Level
+35		# 3 Level
+40		# 4 Level
+45		# 5 Level
+50		# 6 Level
+55		# 7 Level
+60		# 8 Level
+65		# 9 Level
+70		# 10 Level
+75		# 11 Level
+80		# 12 Level
+85		# 13 Level
+90		# 14 Level
+
+<REC_Codec>		1
+0x0B		# IN1LN(M.Mic)
+0x0B		# IN1RN(E.Mic)
+0x11		# IN2LN(FM.IN)
+0x00		# SPKOUT_Boost
+0x00		# HPOUT2(0or1)
+0xC0		# DAC1L vol
+0xC0		# DAC1R vol
+0x00		# IN2P(Ref.Mic)
+0x00		# EQ MODE
+
+<REC_Amp>		1
+0x00		# IN1IN2Gain
+0x00		# IN3IN4Gain
+0x00		# LSGain
+0x00		# HSLEFT
+0x00		# HSRIGHT
+
+<FM_VOL>	1
+0		# 0 Level
+25		# 1 Level
+30		# 2 Level
+35		# 3 Level
+40		# 4 Level
+45		# 5 Level
+50		# 6 Level
+55		# 7 Level
+60		# 8 Level
+65		# 9 Level
+70		# 10 Level
+75		# 11 Level
+80		# 12 Level
+85		# 13 Level
+90		# 14 Level
+
+<FM_Codec>		1
+0x0B		# IN1LN(M.Mic)
+0x0B		# IN1RN(E.Mic)
+0x11		# IN2LN(FM.IN)
+0x00		# SPKOUT_Boost
+0x00		# HPOUT2(0or1)
+0xC0		# DAC1L vol
+0xC0		# DAC1R vol
+0x00		# IN2P(Ref.Mic)
+0x00		# EQ MODE
+
+<FM_Amp>		1
+0x00		# IN1IN2Gain
+0x00		# IN3IN4Gain
+0x00		# LSGain
+0x00		# HSLEFT
+0x00		# HSRIGHT
+
+<CAMERA_VOL>	1
+0		# 0 Level
+25		# 1 Level
+30		# 2 Level
+35		# 3 Level
+40		# 4 Level
+45		# 5 Level
+50		# 6 Level
+55		# 7 Level
+60		# 8 Level
+65		# 9 Level
+70		# 10 Level
+75		# 11 Level
+80		# 12 Level
+85		# 13 Level
+90		# 14 Level
+
+<CAMERA_Codec>		1
+0x0B		# IN1LN(M.Mic)
+0x0B		# IN1RN(E.Mic)
+0x11		# IN2LN(FM.IN)
+0x00		# SPKOUT_Boost
+0x00		# HPOUT2(0or1)
+0xC0		# DAC1L vol
+0xC0		# DAC1R vol
+0x00		# IN2P(Ref.Mic)
+0x00		# EQ MODE
+
+<CAMERA_Amp>		1
+0x00		# IN1IN2Gain
+0x00		# IN3IN4Gain
+0x00		# LSGain
+0x00		# HSLEFT
+0x00		# HSRIGHT
+
+<VoiceCall_VOL>	1
+0		# 0 Level
+52		# 1 Level
+52		# 2 Level
+52		# 3 Level
+52		# 4 Level
+52		# 5 Level
+52		# 6 Level
+52		# 7 Level
+52		# 8 Level
+52		# 9 Level
+52		# 10 Level
+52		# 11 Level
+52		# 12 Level
+52		# 13 Level
+52		# 14 Level
+
+<VoiceCall_Codec>		1
+0x0A		# IN1LN(M.Mic)
+0x0B		# IN1RN(E.Mic)
+0x11		# IN2LN(FM.IN)
+0x00		# SPKOUT_Boost
+0x00		# HPOUT2(0or1)
+0xC0		# DAC1L vol
+0xC0		# DAC1R vol
+0x00		# IN2P(Ref.Mic)
+0x00		# EQ MODE
+
+<VoiceCall_Amp>		1
+0x00		# IN1IN2Gain
+0x00		# IN3IN4Gain
+0x00		# LSGain
+0x00		# HSLEFT
+0x00		# HSRIGHT
+
+<VTCall_VOL>	1
+0		# 0 Level
+25		# 1 Level
+30		# 2 Level
+35		# 3 Level
+40		# 4 Level
+45		# 5 Level
+50		# 6 Level
+55		# 7 Level
+60		# 8 Level
+65		# 9 Level
+70		# 10 Level
+75		# 11 Level
+80		# 12 Level
+85		# 13 Level
+90		# 14 Level
+
+<VTCall_Codec>		1
+0x0B		# IN1LN(M.Mic)
+0x0B		# IN1RN(E.Mic)
+0x11		# IN2LN(FM.IN)
+0x00		# SPKOUT_Boost
+0x00		# HPOUT2(0or1)
+0xC0		# DAC1L vol
+0xC0		# DAC1R vol
+0x00		# IN2P(Ref.Mic)
+0x00		# EQ MODE
+
+<VTCall_Amp>		1
+0x00		# IN1IN2Gain
+0x00		# IN3IN4Gain
+0x00		# LSGain
+0x00		# HSLEFT
+0x00		# HSRIGHT
+
+<VMemo_VOL>	1
+0		# 0 Level
+25		# 1 Level
+30		# 2 Level
+35		# 3 Level
+40		# 4 Level
+45		# 5 Level
+50		# 6 Level
+55		# 7 Level
+60		# 8 Level
+65		# 9 Level
+70		# 10 Level
+75		# 11 Level
+80		# 12 Level
+85		# 13 Level
+90		# 14 Level
+
+<VMemo_Codec>		1
+0x0B		# IN1LN(M.Mic)
+0x0B		# IN1RN(E.Mic)
+0x11		# IN2LN(FM.IN)
+0x00		# SPKOUT_Boost
+0x00		# HPOUT2(0or1)
+0xC0		# DAC1L vol
+0xC0		# DAC1R vol
+0x00		# IN2P(Ref.Mic)
+0x00		# EQ MODE
+
+<VMemo_Amp>		1
+0x00		# IN1IN2Gain
+0x00		# IN3IN4Gain
+0x00		# LSGain
+0x00		# HSLEFT
+0x00		# HSRIGHT

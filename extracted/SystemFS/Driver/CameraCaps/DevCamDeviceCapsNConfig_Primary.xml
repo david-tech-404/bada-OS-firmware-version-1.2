@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<capability version="1.0">
+<camera_info name="logitech" ver="1.0" id="1">
+</camera_info>
+<range>
+<preview_resolution>
+<value resolution="144x176" fps="30"></value>
+<value resolution="176x144" fps="30"></value>
+<value resolution="320x240" fps="120"></value>
+<value resolution="288x352" fps="30"></value>
+<value resolution="352x288" fps="30"></value>
+<value resolution="592x480" fps="30"></value>
+<value resolution="640x480" fps="30"></value>
+<value resolution="720x480" fps="30"></value>
+<value resolution="800x448" fps="30"></value>
+<value resolution="800x480" fps="30"></value>
+<default resolution="640x480" fps="30"></default>
+</preview_resolution>
+<capture_resolution>
+<value resolution="640x480" superfine="719655" fine="701223" normal="682791" ></value>
+<value resolution="800x480" superfine="899407" fine="876367" normal="853327" ></value>
+<value resolution="1280x960" superfine="1032999" fine="959271" normal="885543" ></value>   
+<value resolution="1600x960" superfine="1291087" fine="1198927" normal="1106767" ></value>
+<value resolution="1600x1200" superfine="1268007" fine="1152807" normal="1037607" ></value>
+<value resolution="2048x1232" superfine="1626713" fine="1475325" normal="1323937" ></value>
+<value resolution="2048x1536" superfine="1684755" fine="1496011" normal="1307267" ></value>
+<value resolution="2560x1536" superfine="2105781" fine="1869852" normal="1633922" ></value>
+<value resolution="2560x1920" superfine="2286375" fine="1991463" normal="1696551" ></value>
+<default resolution="2560x1920" superfine="2286375" fine="1991463" normal="1696551" ></default>
+</capture_resolution>
+<recording_resolution>
+<value resolution="176x144" fps="30"></value>
+<value resolution="320x240" fps="120"></value>
+<value resolution="640x480" fps="30"></value>
+<value resolution="720x480" fps="30"></value>
+<value resolution="1280x720" fps="30"></value>
+<default resolution="720x480" fps="30"></default>
+</recording_resolution>
+<FPS>
+<value>auto</value>
+<value>7</value>
+<value>15</value>
+<value>30</value>
+<value>120</value>
+<default>auto</default>
+</FPS>
+<preview_format>
+<type>YUV420</type>
+<default>YUV420</default>
+</preview_format>
+<capture_format>
+<type>JPEG</type>
+<default>JPEG</default>
+</capture_format>
+<recording_format>
+<type>YUV420</type>
+<type>NV12</type>
+<default>YUV420</default>
+</recording_format>
+<focus>
+<type>autofocus</type>
+<type>panfocus</type>
+<type>macrofocus</type>
+<default>autofocus</default>
+</focus>
+<effect>
+<type>bw</type>
+<type>color</type>
+<type>sepia</type>
+<type>negative</type>
+<type>antique</type>
+<type>watercolor</type>
+<default>color</default>
+</effect>
+<effectshot>
+<type>effectshotoff</type>
+<type>effectshotnormal</type>
+<type>effectshotbw</type>
+<type>effectshotcool</type>
+<type>effectshotwarm</type>
+<type>effectshotbeauty</type>
+<default>none</default>
+</effectshot>
+<quality>
+<type>normal</type>
+<type>fine</type>
+<type>superfine</type>
+<default>superfine</default>
+</quality>
+<whitebalance>
+<type>autowb</type>
+<type>sunnywb</type>
+<type>cloudywb</type>
+<type>fluorescentwb</type>
+<type>tungstenwb</type>
+<default>autowb</default>
+</whitebalance>
+<aperture>
+<type>none</type>
+<default>none</default>
+</aperture>
+<scenemode>
+<type>autosm</type>
+<type>portraitsm</type>
+<type>landscapesm</type>
+<type>sportssm</type>
+<type>indoorsm</type>
+<type>beachsnowsm</type>
+<type>sunsetsm</type>
+<type>duskdawnsm</type>
+<type>fallcolorsm</type>
+<type>wavensnowsm</type>
+<type>nightshotsm</type>
+<type>againstlightsm</type>
+<type>fireworksm</type>
+<type>textsm</type>
+<type>candlelightsm</type>
+<default>autosm</default>
+</scenemode>
+<metering>
+<type>centerweight</type>
+<type>spot</type>
+<type>matrix</type>
+<default>centerweight</default>
+</metering>
+<shutterspeed>
+<type>none</type>
+<default>none</default>
+</shutterspeed>
+<iso>
+<type>isoauto</type>
+<type>iso50</type>
+<type>iso100</type>
+<type>iso200</type>
+<type>iso400</type>
+<type>iso800</type>
+<default>isoauto</default>
+</iso>
+<flash>
+<type>flashon</type>
+<type>flashoff</type>
+<type>flashauto</type>
+<default>flashauto</default>
+</flash>
+<saturationlevel>
+<type>minus2</type>
+<type>minus1</type>
+<type>defaultval</type>
+<type>plus1</type>
+<type>plus2</type>
+<default>defaultval</default>
+</saturationlevel>
+<contrastlevel>
+<type>minus2</type>
+<type>minus1</type>
+<type>defaultval</type>
+<type>plus1</type>
+<type>plus2</type>
+<default>defaultval</default>
+</contrastlevel>
+<sharpnesslevel>
+<type>minus2</type>
+<type>minus1</type>
+<type>defaultval</type>
+<type>plus1</type>
+<type>plus2</type>
+<default>defaultval</default>
+</sharpnesslevel>
+<zoomtype>
+<type>zoomdigital</type>
+<default>zoomdigital</default>
+</zoomtype>
+<scanlinedegree>
+<type>deg270</type>
+<default>deg270</default>
+</scanlinedegree>
+<captureinterval>
+<value>100</value>
+</captureinterval>
+<zoomlevel>
+<min>0</min>
+<max>12</max>
+<step>1</step>
+</zoomlevel>
+<blurlevel>
+<min>0</min>
+<max>0</max>
+<step>0</step>
+</blurlevel>
+</range>
+<feature>
+<WDR>
+<mode>supported</mode>
+</WDR>
+<antishake>
+<mode>supported</mode>
+</antishake>
+<zoom>
+<mode>supported</mode>
+</zoom>
+<facedetection>
+<mode>supported</mode>
+</facedetection>
+<objecttracking>
+<mode>unsupported</mode>
+</objecttracking>
+<continuousfocus>
+<mode>supported</mode>
+</continuousfocus>
+<blur>
+<mode>unsupported</mode>
+</blur>
+<autoiris>
+<mode>supported</mode> 
+</autoiris>
+<contrast>
+<mode>supported</mode>
+</contrast>
+<saturation>
+<mode>supported</mode>
+</saturation>
+<sharpness>
+<mode>supported</mode>
+</sharpness>
+<exposure>
+<mode>supported</mode>
+</exposure>
+<brightness>
+<mode>supported</mode>
+</brightness>
+<nightmode>
+<mode>unsupported</mode>
+</nightmode>
+</feature>
+</capability>

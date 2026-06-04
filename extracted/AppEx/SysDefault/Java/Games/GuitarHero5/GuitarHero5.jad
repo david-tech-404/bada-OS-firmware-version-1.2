@@ -1,0 +1,44 @@
+MIDlet-Name: GuitarHero5
+MIDlet-Vendor: Glu Mobile
+MIDlet-Version: 7.9.2
+MIDlet-Description: Guitar Hero 5 Mobile
+MIDlet-Icon: /icon.png
+Content-Folder: Games
+Glu-Double-Pixel-Mode: 2
+Glu-Idle-Threshold: 0
+Glu-Wap-Type: 2
+Glu-Audio-Control: om-700 oh-700
+MIDlet-Touch-Support: true
+Glu-Feature: 2D,fulltouch
+Glu-Disable-Multi-Key: true
+Glu-SongList-ID: 2
+Glu-Disable-Cache: true
+Glu-Use-Double-Buffer: true
+Glu-no-Vibration: true
+MIDlet-Permissions: javax.microedition.io.Connector.http,javax.wireless.messaging.sms.send,javax.microedition.io.Connector.sms
+MIDlet-Data-Size: 5000
+Glu-NetworkDownload-Format: 4
+Glu-Game: ghero5
+Glu-Locale: multi
+Glu-Build: samsung_i8000-multi-ports
+MIDlet-Jar-URL: GuitarHero5.jar
+MIDlet-Jar-Size: 949408
+MIDlet-1: GuitarHero5, /icon.png, Ghero5
+PLATFORM: GSM_EUROPE
+TNBVERSION: 7.10.1_UI2.0
+SERIAL: A11667639038GuitarHero5MZTGH5
+TOUCHSCREEN: true
+NUMPAD: true
+DEMOTIME: 60000
+VIBRATIONTIME: 100
+MVIBRATE: true
+MIDlet-Scaleup-Support: false
+MULTI: true
+ERRORMSG: true
+MAXSMSSEND: 2
+SFCLOGO: false
+Splash-Screen-Image: /splash.png
+NEEDEXPIRE: false
+RETURNGSM: GSM_AFRICA-GSM_MDASIA
+OPTIMIZELIB: true
+SCROLLSPEED: 9

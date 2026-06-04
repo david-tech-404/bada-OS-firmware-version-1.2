@@ -1,0 +1,165 @@
+<schema xmlns="http://www.w3.org/2001/XMLSchema"
+         xmlns:pre-defined="http://context.ospproject.ad/osp/cm/1.0.0/pre-defined"
+             xmlns:device="http://context.ospproject.ad/osp/cm/app1/device"
+            targetNamespace="http://context.ospproject.ad/osp/cm/app1/device">
+
+<element name="ModelInfo">
+    <complexType>
+      <attribute name="ModelID" type="string" fixed="osp.cm.weather"/>
+      <attribute name="AppID" type="string" fixed="bf0246c0-1420-11de-8c30-0800200c9a66"/>
+      <attribute name="Version" type="string" fixed="1"/>
+      <attribute name="Name" type="string" fixed="Weather Data"/>
+    </complexType>
+  </element>
+
+
+  <element name="weatherInfo" type="device:WeatherInfo"/>
+
+  <complexType name="WeatherInfo">
+    <sequence>
+      <element name="location">
+        <simpleType>
+          <restriction base="string">
+            <length value="64"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="weatherIcon">
+        <simpleType>
+          <restriction base="integer">
+            <maxInclusive value="47"/>
+            <minInclusive value="0"/>
+          </restriction>
+        </simpleType>
+      </element>
+    <element name="temperature">
+        <simpleType>
+          <restriction base="float"/>
+        </simpleType>
+      </element>
+      <element name="temperatureFeelLike">
+        <simpleType>
+	<restriction base="float"/>
+        </simpleType>
+      </element>
+      <element name="dewPoint">
+        <simpleType>
+          <restriction base="float">
+            <maxInclusive value="100"/>
+            <minInclusive value="-100"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="humidity">
+        <simpleType>
+          <restriction base="float">
+            <maxInclusive value="100"/>
+            <minInclusive value="0"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="pressure">
+        <simpleType>
+          <restriction base="float">
+            <maxInclusive value="100"/>
+            <minInclusive value="0"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="windSpeed">
+        <simpleType>
+          <restriction base="float">
+            <maxInclusive value="100"/>
+            <minInclusive value="0"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="windDirection">
+       <simpleType>
+          <restriction base="string">
+            <length value="64"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="date">
+        <simpleType>
+          <restriction base="string">
+            <length value="64"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="pressureCondition">
+       <simpleType>
+          <restriction base="string">
+            <length value="64"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="uvIndex">
+        <simpleType>
+          <restriction base="integer">
+            <maxInclusive value="100"/>
+            <minInclusive value="0"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="uvCondition">
+        <simpleType>
+          <restriction base="string">
+            <length value="64"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="maxTemperature">
+        <simpleType>
+          <restriction base="float">
+            <maxInclusive value="100"/>
+            <minInclusive value="-100"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="minTemperature">
+        <simpleType>
+          <restriction base="float">
+            <maxInclusive value="100"/>
+            <minInclusive value="-100"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="sunriseTime">
+        <simpleType>
+          <restriction base="string">
+            <length value="64"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="sunsetTime">
+        <simpleType>
+          <restriction base="string">
+            <length value="64"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="moonIcon">
+        <simpleType>
+	<restriction base="integer"/>
+        </simpleType>
+      </element>
+      <element name="weatherText">
+        <simpleType>
+          <restriction base="string">
+            <length value="64"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="updateTime">
+        <simpleType>
+          <restriction base="string">
+            <length value="64"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="timestamp" type="integer"/>
+    </sequence>
+  </complexType>
+</schema>

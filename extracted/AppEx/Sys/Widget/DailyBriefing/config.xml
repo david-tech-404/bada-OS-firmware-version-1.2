@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget
+    id="SOALMEULMUAPPDAILYBRI002"
+    modes="dock,application"
+    dockable="yes"
+    defaultmode="fullscreen"
+    version="0.43"
+    width="458"
+    height="545"
+    xmlns="http://www.w3.org/ns/widgets">
+    
+    <name>Daily briefing</name>
+	<name xml:lang="en" >Daily briefing</name>
+	<name xml:lang="fr" >Mon Quotidien</name>
+	<name xml:lang="de" >Daily Briefing</name>
+	<name xml:lang="nl" >Daily briefing</name>
+	<name xml:lang="it" >Daily briefing</name>
+	<name xml:lang="pt" >Ref. Diárias</name>
+	<name xml:lang="es" >Resumen del día</name>
+	<name xml:lang="pl" >Skrot Dnia</name>
+	<name xml:lang="tr" >Günlük bilgilendirme</name>
+	<name xml:lang="ko" >데일리 브리핑</name>
+	<name xml:lang="ga" >Faisnéisiú laethúil</name>
+	
+    <access network="true"/>
+    <description>
+        Daily briefing
+    </description>
+    
+    <feature name="http://bondi.omtp.org/api/pim.contact.read" required="false"/>
+    <feature name="http://bondi.omtp.org/api/pim.contact.write" required="false"/>
+    
+    <feature name="http://bondi.omtp.org/api/pim.calendar.read" required="false"/>
+    <feature name="http://bondi.omtp.org/api/pim.calendar.write" required="false"/>
+    
+    <feature name="http://bondi.omtp.org/api/pim.task.read" required="false"/>
+    <feature name="http://bondi.omtp.org/api/pim.task.write" required="false"/>
+    
+    <feature name="http://bondi.omtp.org/api/filesystem.read" required="false"/>
+    <feature name="http://bondi.omtp.org/api/filesystem.write" required="false"/>
+    
+    <feature name="http://bondi.omtp.org/api/applauncher.launch" required="false"/>
+    
+    <feature name="http://bondi.omtp.org/api/geolocation.position" required="false"/>
+    
+    <feature name="http://bondi.omtp.org/api/appconfig.get" required="false"/>
+    <feature name="http://bondi.omtp.org/api/appconfig.set" required="false"/>
+    
+    <feature name="http://bondi.omtp.org/api/gallery.read" required="false"/>
+ 
+ 
+    <feature name="http://bondi.omtp.org/api/devicestatus.get" required="false"/>
+    <feature name="http://bondi.omtp.org/api/devicestatus.set" required="false"/>
+    <feature name="http://bondi.omtp.org/api/devicestatus.list" required="false"/>
+    
+    <icon src="icon.png">icon.png</icon>
+    <width>458</width>
+    <height>545</height>
+    <id>SOALMEULMUAPPDAILYBRI002</id>
+    <version>0.43</version>
+    <title>Daily briefing</title>
+    <content src="index.html"/> 
+    <author href="http://www.samsung.com">Samsung</author>
+</widget>

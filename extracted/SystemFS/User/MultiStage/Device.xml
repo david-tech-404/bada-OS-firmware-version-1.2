@@ -1,0 +1,102 @@
+<?xml version="1.0"?>
+<SDP version="0.9" domain="Particular">
+  <Device>
+    <ModelName      value="GT-S8500"/>
+    <BaseModelName  value="GT-S8500"/>
+    <ProjectName  value="Lismore"/>
+    <FriendlyName  value="Lismore"/>
+    <ProductLineup value="HHP"/>
+    <OS value="" />
+    <TargetMarket value= "Europe" />
+    <Platform value="BADA" lab="Suwon"/>
+    <Language value= "English" />
+    <LCD>
+      <Type value="WVGA"/>
+      <Width  value="480"/>
+      <Height value="800"/>
+      <Color value="16000000"/>
+    </LCD>
+    <Operator value="" />
+    <ConnectModes>
+      <USB>
+      <ConnectMode name="PCLink" value= "MODEM">
+      	<SupportApp>
+	        <Phonebook/>
+	        <Memo/>
+	        <Calendar/>
+	        <MessageManager/>
+		<MessageSender /> 
+	        <FileManagement/>
+	        <FirmwareUpdate/>
+	        <AppStore/>
+	      </SupportApp>
+      </ConnectMode>
+
+      <ConnectMode name="MediaDevice" value= "MTP">
+      	<SupportApp>
+      		<FileManagement/>
+      		<AppStore/>
+        </SupportApp>		
+      </ConnectMode>
+
+      <ConnectMode name="RemovableDisk" value= "UMS">
+      	<SupportApp>
+      		<FileManagement/>
+        </SupportApp>		
+      </ConnectMode>
+      </USB>
+      
+      <Bluetooth>
+       <ConnectMode name="PCLink" value= "MODEM" BT_Profile= "SPP">
+         <SupportApp>
+           <Phonebook/>
+           <Memo/>
+           <Calendar/>
+           <MessageManager/>
+           <MessageSender />
+           <FileManagement/>
+         </SupportApp>
+       </ConnectMode> 
+      
+       <ConnectMode name="PCLink" value= "MODEM" BT_Profile= "DUN">
+         <SupportApp>
+           <InternetConnector/>
+         </SupportApp>
+       </ConnectMode>
+      </Bluetooth>
+
+    </ConnectModes>
+
+    <SIM>
+      <SupportDualSim value="FALSE" />
+    </SIM>
+    <TwoNumber value="FALSE"/>
+    <Storage>
+      <SupportExternal value="TRUE"/>
+    </Storage>
+    <TimeCoordinate value="GTC"/>
+    <DST value="TRUE"/>
+
+    <MediaSync value="FALSE"/>
+    <BackupRestore value="FALSE"/>
+    <FirmwareUpdate value="TRUE"/>
+    <VID value=""/>
+    <PID value=""/>
+
+    <QuickFixes> 
+        <EnableCalendar value="TRUE"/> 
+        <ModelDB>
+            <Property name="BatchProcess" value="PhonebookCreate,PhonebookUpdate,PhonebookDelete,ScheduleCreate,ScheduleDelete"/>
+        </ModelDB>
+    </QuickFixes> 
+
+    <TimeZoneDB>
+        <DefaultFolder>
+            <System value="/SystemFS/ZoneInfo"/> 
+        </DefaultFolder>
+    </TimeZoneDB>
+
+    <MacSupport value="TRUE"/>
+    <NotifySyncStatus accessibility="all" value="TRUE"/>
+  </Device>
+</SDP>

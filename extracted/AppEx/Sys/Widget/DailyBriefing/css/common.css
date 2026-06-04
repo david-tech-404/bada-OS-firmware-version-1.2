@@ -1,0 +1,174 @@
+@charset "utf-8";
+
+/*
+Samsung network publishing Team
+Author : Seung Kyu Kim 090714
+Modify : Yoon Jee Youn 100405
+*/
+
+
+
+html, body, div, span, applet, object, iframe,h1, h2, h3, h4, h5, h6, p, blockquote, pre,a, abbr, acronym, address, big, cite, code,del, dfn, em, font, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,b, u, i, center,dl, dt, dd, ol, ul, li,fieldset, form, label, legend,table, caption, tbody, tfoot, thead, tr, th, td {	margin: 0;	padding: 0;	border: 0;	background: transparent;}
+p, li, ul, ol { margin:0; padding:0; }
+ol, ul {list-style: none;}
+table { border-collapse: collapse; border-spacing: 0;}
+em { font-style:normal; }
+
+
+
+
+/* IDLE */
+.infoalarm .idle_blank { width:458px; height:545px; overflow:hidden; background:url('../images/common/idle_blank.png') 8px 0 no-repeat;}
+.infoalarm .idle_blank2 { width:458px; height:408px; overflow:hidden; background:url('../images/common/idle_blank2.png') 8px 0 no-repeat;}
+
+
+.infoalarm{ width:458px; /*height:532px;*/height:545px;}
+.infoalarm .idle { position:relative; width:451px; padding-left:7px;}
+.infoalarm .idle .btn_setting {position:absolute; bottom:-13px; right:8px; width:68px; height:54px; z-index:999;}
+.infoalarm .idle .btn_refresh {position:absolute; top:0; right:0;  width:53px; height:55px; z-index:999;}
+.infoalarm .top { position:relative; width:100%; height:54px; background:url('../images/common/bg_top.png') no-repeat;}
+.infoalarm .top p { position:absolute; top:0; left:9px; width:352px; text-align:left; color:#fff; font:bold 34px GP_Latin; line-height:64px; }
+
+.infoalarm .content { width:444px; }
+.infoalarm .first { width:100%; height:137px; background:url('../images/common/bg1.png') no-repeat;  }
+.infoalarm .second { width:100%; height:137px; background:url('../images/common/bg2.png') no-repeat;  }
+.infoalarm .third { width:100%; height:137px; background:url('../images/common/bg3.png') no-repeat;  }
+.infoalarm .fourth { width:100%; height:67px; background:url('../images/common/bg4.png') no-repeat;  }
+.infoalarm .thirdRound { width:100%; height:68px; background:url('../images/common/bg3_2.png') no-repeat;  }
+
+.infoalarm .aw, .infoalarm  .yf, .infoalarm  .ap { position:relative; width:100%; height:137px; overflow:hidden; }
+
+.infoalarm .logo { position:absolute; top:10px; left:10px; }
+.infoalarm .date { position:absolute; top:10px; right:15px; text-align:right; color:#e6e6e6; font:normal 20px GP_Latin; line-height:18px; }
+
+.infoalarm .aw dl {clear:both; width:100%; margin:28px 0 0 0; overflow:hidden; }
+.infoalarm .aw dl dt { float:left; width:150px; height:110px; }
+.infoalarm .aw dl dd { float:left; width:278px; height:110px;  overflow:hidden;}
+.infoalarm .aw dl dd p { margin:16px 0 1px 0px; text-align:left;/*margin:8px 0 5px 0; text-align:center;*/  color:#fff; font:normal 26px GP_Latin; line-height:26px;}
+.infoalarm .aw dl dd div { float:left; /*width:110px;*/  font:normal 30px GP_Latin; /*line-height:56px;*/ }
+.infoalarm .aw dl dd div.high { text-align:right; margin:14px 0 0px;}
+.infoalarm .aw dl dd div.high span { padding:0 24px 0 0; color:#ff7e00; margin-right:2px;}
+.infoalarm .aw dl dd div.low {text-align:right; margin:14px 0 0;}
+.infoalarm .aw dl dd div.low span { padding:0 24px 0 0; color:#00b4ff;   }
+.infoalarm .aw dl dd span.line { float:left; display:block; width:15px; text-align:center; }
+.infoalarm .aw dl dd span.line img { margin:16px 0 0 0; }
+
+/* ߰ 100211 */
+.infoalarm .aw dl dd div.current {float:right;text-align:right; font-size:68px; color:#fff; padding:0px 35px 0 0; margin-top:-11px;}
+.infoalarm .aw dl dd.cel div.current { background:url('../images/common/ic_c2.png') right 13px no-repeat;}
+.infoalarm .aw dl dd.fah div.current { background:url('../images/common/ic_f2.png') right 13px no-repeat;}
+
+
+.infoalarm .aw dl dd.cel div.high span { background:url('../images/common/ic_c_high2.png') right 3px no-repeat;  }
+.infoalarm .aw dl dd.cel div.low span { background:url('../images/common/ic_c_low2.png') right 3px no-repeat;  }
+.infoalarm .aw dl dd.fah div.high span { background:url('../images/common/ic_f_high2.png') right 3px no-repeat;  }
+.infoalarm .aw dl dd.fah div.low span { background:url('../images/common/ic_f_low2.png') right 3px no-repeat;  }
+
+/*
+.infoalarm .aw dl dd.cel div.high span { background:url('../images/common/ic_c_high.png') right 10px no-repeat;  }
+.infoalarm .aw dl dd.cel div.low span { background:url('../images/common/ic_c_low.png') right 10px no-repeat;  }
+.infoalarm .aw dl dd.fah div.high span { background:url('../images/common/ic_f_high.png') right 10px no-repeat;  }
+.infoalarm .aw dl dd.fah div.low span { background:url('../images/common/ic_f_low.png') right 10px no-repeat;  }
+*/
+
+.infoalarm .yf dl { width:412px; height:53px; margin:40px auto 0; overflow:hidden; }
+.infoalarm .yf dl dt { float:left; width:180px; height:53px; font:normal 40px GP_Latin; line-height:46px; color:#fff; }
+.infoalarm .yf dl dd { float:left; width:217px; height:48px; margin:2px 0 0 15px; overflow:hidden; font:normal 26px GP_Latin; line-height:22px; }
+.infoalarm .yf dl dd p { margin:0 0 1px 21px; padding:0 0 0 28px; width:168px;}
+.infoalarm .yf dl dd span { position:absolute; top:65px; right:12px; width:196px; height:50px; overflow:hidden;}
+.infoalarm .yf dl dd span table { width:100%; height:50px; }
+.infoalarm .yf dl dd span table tr td { font:normal 24px GP_Latin; line-height:22px; color:#fff; vertical-align:top;}
+
+
+.infoalarm .yf dl.up dd p { color:#00dd00; background:url('../images/common/ic_up.png') 0 4px no-repeat;}
+.infoalarm .yf dl.down dd p { color:#e61600; background:url('../images/common/ic_down.png') 0 4px no-repeat;  }
+.infoalarm .yf dl.equal dd p { padding:0; color:#e61600; background:url('../images/common/ic_equal.png') right no-repeat;  }
+.infoalarm .yf dl.noChange dd p { padding:0; color:#a1a1a1;  }
+.infoalarm .yf dl.nodata dd p { padding:0; color:#fff; text-align:left;}
+
+.infoalarm .quote { position:absolute; bottom:3px; left:15px; width:192px; height:43px; padding:0 0 0 45px; color:#fff; font:normal 24px GP_Latin; line-height:43px; background:url('../images/common/btn_quote_off.png') no-repeat;  } 
+.infoalarm .quote.on { color:#fff; background:url('../images/common/btn_quote_on.png') no-repeat;  }
+
+.infoalarm .ap dl { width:395px; height:87px; margin:40px 0 0 15px ;overflow:hidden; }
+.infoalarm .ap dl dt { float:left; width:117px; height:87px; text-align:center; background:url('../images/common/bg_thumb.png') no-repeat;  }
+.infoalarm .ap dl dt img { margin:1px 0 0 0; }
+.infoalarm .ap dl dd { float:left; width:268px; height:87px ;margin:0 0 0 0px;}
+.infoalarm .ap dl dd p { color:#ff9600; font:normal 34px GP_Latin; line-height:30px; margin:0 0 3px 0;   }
+.infoalarm .ap dl dd span { color:#fff; font:normal 24px GP_Latin; line-height:26px;   }
+.infoalarm .ap dl dt.none { display:none;}
+.infoalarm .ap dl dd.none { float:left; width:395px; height:87px; }
+
+.infoalarm .ap dl.txt_data dt img{display:none;}
+.infoalarm .ap dl.txt_data dd{width:385px;}
+
+.infoalarm .schedule { position:relative; width:417;  overflow:hidden; }
+.infoalarm .schedule span.ic_sched { float:left; display:block; width:42px; height:67px; background:url('../images/common/ic_sched.png') 15px 18px no-repeat;  }
+.infoalarm .schedule div.data { float:left; /*width:352px;*/ margin:23px 0 0 10px;  color:#fff; font:normal 26px GP_Latin; line-height:18px;  }
+
+.infoalarm .schedule .infoalram_time {float:left; font-size:26px; color:#cbf430; line-height:19px; float:left; padding-right:4px;}
+.infoalarm .schedule .infoalram_time em{font-size:28px; color:#fff; }
+.infoalarm .schedule .infoalram_text {float:left; font-size:24px; color:#fff; /*height:67px; line-height:19px; float:left; padding-right:4px;*/}
+
+.infoalarm .networkError { position:absolute; top:25px; left:0; width:100%; height:110px;  }
+.infoalarm .networkError table { width:100%; height:110px;   }
+.infoalarm .networkError table tr td { padding:0 20px; text-align:center; font:normal 22px GP_Latin; line-height:22px; color:#fff; }
+.infoalarm .networkError table tr td img { display:block; }
+
+.infoalarm .NoData { position:absolute; top:25px; left:0; width:100%; height:110px;  }
+.infoalarm .NoData table { width:100%; height:110px;   }
+.infoalarm .NoData table tr td { padding:0 20px; text-align:center; font:normal 24px GP_Latin; line-height:24px; color:#fff; }
+.infoalarm .NoData table tr td img { display:block; }
+
+.infoalarm .NoData2 { position:absolute; top:0; left:0; width:100%; height:70px;   }
+.infoalarm .NoData2 table { width:100%; height:70px;   }
+.infoalarm .NoData2 table tr td { padding:0 20px 0 50px ; text-align:left; font:normal 24px GP_Latin; line-height:24px; color:#fff; }
+.infoalarm .NoData2 table tr td img { display:block; }
+
+.infoalarm .noContent { width:444px; height:478px; background:url('../images/common/bg_nocont.png') no-repeat;  overflow:hidden;}
+.infoalarm .noContent tr td { padding:0 30px;text-align:center; font:normal 24px GP_Latin; line-height:24px; color:#fff; }
+
+
+/* Main Layout */
+.infoalarm .wrapper { position:relative; width:480px; height:762px; }
+.infoalarm .header { position:relative; width:100%; height:77px; background:url('../images/common/bg_header.png') top repeat-x; background-color:rgb(80,80,80); }
+.infoalarm .header div { position:absolute; bottom:0; left:0; width:100%; height:77px; background:url('../images/common/bg_header2.png') no-repeat;}
+.infoalarm .header div img { margin:17px 0  0 20px; }
+.infoalarm .header p { height:28px;  padding:34px 23px 0; font:bold 26px GP_Latin; color:#fff; line-height:26px ; overflow:hidden;  }
+
+.infoalarm .cont { width:100%; height:611px; background:url('../images/common/bg_cont.png') repeat; overflow:auto; overflow-x:hidden; overflow-y:auto; }
+
+/*setting*/
+.infoalarm .list { height:611px;  }
+.infoalarm .list p.noCity { padding:35px 0 10px 25px; font:normal 34px GP_Latin; line-height:34px; color:#fff;   }
+.infoalarm .list ul { width:100%; }
+.infoalarm .list ul li { width:100%;  height:98px; background:url('../images/common/bg_list_off.png') repeat-x; overflow:hidden;}
+.infoalarm .list ul li.on { background:url('../images/common/bg_list_on.png') repeat-x; }
+.infoalarm .list ul li dl { width:435px; margin:20px 0 0 25px; overflow:hidden; }
+.infoalarm .list ul li dl dt { float:left; width:360px; height:35px; margin:12px 15px 0 0; font:normal 34px GP_Latin; line-height:34px; color:#fff; overflow:hidden; }
+.infoalarm .list ul li dl dt span { margin:0; padding:0 0 0 11px;  font:normal 34px GP_Latin; line-height:34px; color:#fff;  ; background:url('../images/common/ic_temp3.png') left 2px no-repeat;}
+.infoalarm .list ul li dl dd { float:left; width:60px; text-align:right; }
+.infoalarm .list ul li p { padding:15px 0 10px 25px; font:normal 34px GP_Latin; line-height:34px; color:#fff;  }
+.infoalarm .list ul li span { margin:0 0 0 25px;  font:normal 22px GP_Latin; line-height:22px; color:#ffae00; }
+.infoalarm .list ul li span img { vertical-align:top; margin:1px 1px 0 0;}
+
+/*widget setting*/
+.infoalarm .list li.type2 p{padding:33px 0 0px 25px !important; height:64px; font:normal 34px GP_Latin; line-height:34px; color:#fff;}
+
+/* SoftKey*/
+.infoalarm .softkey2 { width:480px; height:74px; font:normal 34px GP_Latin; color:#fff; line-height:36px  }
+.infoalarm .softkey2 span.none { color:#666666;}
+.infoalarm .softkey2 span { display:table-cell; height:inherit; width:inherit; vertical-align:middle;  color:#fff; overflow:hidden; text-align:center;  }
+.infoalarm .softkey2 span.btn1 { width:396px; background:url('../images/common/bg_softkey2_1_off.png') no-repeat; }
+.infoalarm .softkey2 span.btn1.on{ background:url('../images/common/bg_softkey2_1_on.png') no-repeat; color:#83b0d0; }
+.infoalarm .softkey2 span.btn2 { width:84px;background:url('../images/common/bg_softkey_back_off.png') no-repeat; }
+.infoalarm .softkey2 span.btn2.on{ background:url('../images/common/bg_softkey_back_on.png') no-repeat; color:#83b0d0; }
+
+ /* loading */
+.infoalarm .loading { position:absolute; z-index:99999; top:50%; left:50%; margin:-22px 0 0 -22px; width:60px; height:60px; text-align:center; overflow:hidden;}
+.infoalarm .loading img { text-align:center; padding:2px 0 0 0;}
+
+
+.blackLayer { display:none ; position:absolute; left:0; top:0; width:100%; height:100%; background: url("../images/common/layer_black.png") repeat; }
+
+

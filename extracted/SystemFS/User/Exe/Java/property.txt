@@ -1,0 +1,12 @@
+Count = 1
+MidletName = SDC Generic Player
+ClassName = Digicont
+Connect = -1
+Folder = 1
+Silent = 0
+BufferPlay = 1
+BtHeadset = 0
+SubLcd = 2
+Landscape = 0
+Platform = 1
+BGM = 0

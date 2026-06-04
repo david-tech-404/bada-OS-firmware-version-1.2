@@ -1,0 +1,37 @@
+@charset "utf-8";
+ /*
+Samsung network publishing Team 
+Author : Bae Sun 20100108
+*/
+
+/* Type Selector */
+* {margin:0;padding:0;}
+body{margin:0;padding:0;}
+div,table, th, td, input{margin:0;padding:0;}
+img {border:medium none;}
+
+/* idle */
+#idle {
+display:none;
+position:relative;
+width:253px;
+height:73px;
+padding:21px 0 0 82px;
+background:url('../images/idle/bg_idle.png') no-repeat;
+}
+
+#bgInput {
+	height:52px;width:160px;background:none;background:url('../images/txt_search.png') no-repeat 5px 18px;
+}
+
+#btn {
+	width:65px;vertical-align:top;
+}
+
+#input_box {
+	width:145px;
+	height:43px;
+	font-family:GP_Latin;font-size:30px;line-height:24px;color:#000;
+	border:0;
+	background:transparent;
+}

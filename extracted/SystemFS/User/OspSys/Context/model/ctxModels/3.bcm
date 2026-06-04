@@ -1,0 +1,36 @@
+osp.cm.proximity 01CCA5B4-48BA-415e-8202-EB7BA8BEBE0F
+1
+9
+Proximity
+0
+http://context.ospproject.ad/osp/cm/app1/device
+3
+(null) http://www.w3.org/2001/XMLSchema
+pre-defined http://context.ospproject.ad/osp/cm/1.0.0/pre-defined
+device http://context.ospproject.ad/osp/cm/app1/device
+0
+1
+osp_cm_proximity_01CCA5B4-48BA-415e-8202-EB7BA8BEBE0F_proximity proximity
+2
+proximity.bOn osp_cm_proximity_01CCA5B4-48BA-415e-8202-EB7BA8BEBE0F_proximity bOn_0 0 0
+proximity.timestamp osp_cm_proximity_01CCA5B4-48BA-415e-8202-EB7BA8BEBE0F_proximity timestamp_1 0 0
+3
+proximity 10
+Proximity http://context.ospproject.ad/osp/cm/app1/device
+0
+0
+2
+bOn
+timestamp
+bOn 0
+1
+proximity
+2
+6 1
+8 0
+0
+timestamp 0
+1
+proximity
+0
+0

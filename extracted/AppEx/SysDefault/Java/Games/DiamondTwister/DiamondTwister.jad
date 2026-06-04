@@ -1,0 +1,39 @@
+MIDlet-Name: DiamondTwister
+MIDlet-Version: 7.9.9
+MIDlet-Vendor: Gameloft SA
+MIDlet-Description: This addictive, precious puzzle will mesmerize you!
+MIDlet-1: DiamondTwister, /i.png, GloftDITW
+MIDlet-Permissions: javax.wireless.messaging.sms.send,javax.microedition.io.Connector.sms
+MIDlet-Icon: /i.png
+MIDlet-Jar-URL: DiamondTwister.jar
+MIDlet-Jar-Size: 1959610
+MIDlet-Data-Size: 1024
+PLATFORM: GSM_EUROPE
+MULTI: true
+MAXSMSSEND: 2
+SERIAL: A14620496173DiamondTwisterGLTDIA
+TNBVERSION: 7.10.1_UI2.0
+DemoTime: 90000
+TOUCHSCREEN: true
+NUMPAD: true
+MIDlet-Touch-Support: true
+MIDlet-Scaleup-Support: false
+MVIBRATE: true
+VIBRATIONTIME: 100
+IGPSUPPORT: 238,244,242,240,222,208,262,214
+MIDLET-FULLVERSION-URL: http://ingameads.gameloft.com/admin/?from=C305&game=DITW&op=SFCE&game_type=DM
+IGP-PROMOS: BLB2=BLB2;BUB2=BUB2;BRC3=BRC3;
+IGP-WN: MMN2=MMN2_WN;DOG2=DOG2_WN;MHM2=MHM2_WN;POPZ=POPZ_WN;
+IGP-BS: RF10=RF10_BS;MPL2=MPL2_BS;CSIV=CSIV_BS;GRT2=GRT2_BS;
+IGP-CATEGORIES: WN=WN;BS=BS;PROMO=0;OP=OP;
+URL-TEMPLATE-GAME: http://ingameads.gameloft.com/admin/?from=C305&op=SFCE&game=XXXX&game_type=DM&emb=1&ver=2.1
+URL-OPERATOR: http://ingameads.gameloft.com/admin/?from=C305&op=SFCE&game_type=DM&emb=1&ver=2.1
+URL-PT: 0
+IGP-VERSION: 2.1
+NEEDEXPIRE: false
+FPSPAUSE: true
+SFCLOGO: false
+Splash-Screen-Image: /splash.png
+RETURNGSM: GSM_AFRICA-GSM_MDASIA
+OPTIMIZELIB: true
+SCROLLSPEED: 9

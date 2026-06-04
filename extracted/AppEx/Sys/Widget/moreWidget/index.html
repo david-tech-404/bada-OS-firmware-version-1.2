@@ -1,0 +1,247 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko">
+<head>
+<title>MORE Widgets</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<script src="" language=javascript> </script>
+<link rel="stylesheet" type="text/css" href="css/common.css" />
+<link rel="stylesheet" type="text/css" href="css/notification.css"/>
+<link rel="stylesheet" type="text/css" href="css/popup.css"/>
+<script src="js/navi.js" type="text/javascript"></script>
+<script src="js/common.js" type="text/javascript"></script>
+<script src="js/httpRequest.js" type="text/javascript"></script>
+<script src="js/user.js" type="text/javascript"></script>
+<script src="js/stringUtil.js" type="text/javascript"></script>
+<script src="js/message.js" type="text/javascript"></script>
+<script src="js/config.js" type="text/javascript"></script>
+<script src="js/notification.js" type="text/javascript"></script>
+</head>
+
+<body onload="pageInit();">
+
+<!-- idle width:340px; height:420px;  -->
+<div id="idle" class="idle" style="display:none;">
+	<div class="idleTop"><img src="images/common/logo.png" /><span><strong><script>document.write(GetMessage("MORE"));</script></strong> <script>document.write(GetMessage("Widgets"));</script></span></div>
+	<!-- content start -->
+	<dl>
+		<dt onclick="navi.go('settingCategory')"><img src="images/icon/ic_idle01.png" /></dt>
+		<dd onclick="navi.go('settingCategory')"><table><tr><td id="idleTitle01"><script>document.write(GetMessage("Category"));</script></td></tr></table></dd>
+		<dt onclick="goMain('top',0)"><img src="images/icon/ic_idle02.png" /></dt>
+		<dd onclick="goMain('top',0)"><table><tr><td id="idleTitle02"><script>document.write(GetMessage("Top Recommended"));</script></td></tr></table></dd>
+		<dt onclick="goMain('most',0)"><img src="images/icon/ic_idle03.png" /></dt>
+		<dd onclick="goMain('most',0)"><table><tr><td id="idleTitle03"><script>document.write(GetMessage("Most Downloaded"));</script></td></tr></table></dd>
+		<dt onclick="goMain('latest',0)"><img src="images/icon/ic_idle04.png" /></dt>
+		<dd onclick="goMain('latest',0)"><table><tr><td id="idleTitle04"><script>document.write(GetMessage("Latest"));</script></td></tr></table></dd>
+	</dl>
+	<!-- content end -->
+	<div class="idleBotm">
+		<div class="bgInput"><input type="text" id="idleSearchWord"/></div>
+		<div class="btn"><img src="images/common/bg_idle_search.png" onclick="gosearchwidthsetFlag()"/></div>
+	</div>
+</div>
+
+<!-- category -->
+<div id="category" class="warpper">
+    <div class="header">
+        <div id="categoryImg" class="categoryImg"></div>
+        <div id="categoryTitle" class="h_title">
+        </div>
+        <div id="categoryTotal" class="topBook">0</div>
+    </div>
+    <!-- list -->
+    <ul id="categoryList0">
+    </ul>
+    <!-- page -->
+    <div class="footer">
+        <div id="categoryList" class="page"></div>
+        <div class="btnBack" onclick="navi.back();"></div>
+    </div>
+</div>
+
+<!-- Search -->
+<div id="search" class="warpper">
+    <div class="header">
+        <div class="search">
+            <div class="bgInput"><input type="text" id="searchWord"/></div>
+            <div class="btn"><img src="images/common/btn_search.png" onclick="gosearchwidthsetFlag()"/></div>
+        </div>
+        <div id="searchTotal" class="topBook">0</div>
+    </div>
+    <!-- list -->
+    <ul id="searchList0">
+    </ul>
+    <!-- page -->
+    <div class="footer">
+        <div id="searchList" class="page"></div>
+        <div class="btnBack" onclick="navi.back();"></div>
+    </div>
+</div>
+
+<!-- main -->
+<div id="main" class="warpper">
+    <div class="header">
+        <div class="categoryImg"><img id="main_top" src=""/></div>
+        <div id="mainTitleTop" class="to_title">
+            <table><tr><td><script>document.write(GetMessage("Top Recommended"));</script></td></tr></table>
+        </div>
+    </div>
+    <!-- list -->
+    <ul id="mainList0">
+    </ul>
+    <!-- page -->
+    <div class="footer">
+        <div id="mainList" class="page"></div>
+        <div class="btnBack" onclick="navi.back();"></div>
+    </div>
+</div>
+
+<!-- settingCategory -->
+<div id="settingCategory" class="category">
+	<div class="cate_header"><span><script>document.write(GetMessage("Category"));</script></span></div>
+	<ul>
+		<li onmouseup="pressReverseBtn(this);" onclick="selectCategory('0');">
+        <table><tr><td class="ic01"><script>document.write(GetMessageMultiLine("All"));</script></td></tr></table></li>
+		<li onmouseup="pressReverseBtn(this);" onclick="selectCategory('1');">
+        <table><tr><td class="ic02"><script>document.write(GetMessageMultiLine("Weather"));</script></td></tr></table></li>
+		<li onmouseup="pressReverseBtn(this);" onclick="selectCategory('182');">
+        <table><tr><td class="ic03"><script>document.write(GetMessageMultiLine("News"));</script></td></tr></table></li>
+		<li onmouseup="pressReverseBtn(this);" onclick="selectCategory('69');">
+        <table><tr><td class="ic04"><script>document.write(GetMessageMultiLine("Tools"));</script></td></tr></table></li>
+		<li onmouseup="pressReverseBtn(this);" onclick="selectCategory('72');">
+        <table><tr><td class="ic05"><script>document.write(GetMessageMultiLine("Entertainment"));</script></td></tr></table></li>
+		<li onmouseup="pressReverseBtn(this);" onclick="selectCategory('70');">
+        <table><tr><td class="ic06"><script>document.write(GetMessageMultiLine("Search"));</script></td></tr></table></li>
+		<li onmouseup="pressReverseBtn(this);" onclick="selectCategory('68');">
+        <table><tr><td class="ic07"><script>document.write(GetMessageMultiLine("Sport"));</script></td></tr></table></li>
+		<li onmouseup="pressReverseBtn(this);" onclick="selectCategory('181');">
+        <table><tr><td class="ic08"><script>document.write(GetMessageMultiLine("Others"));</script></td></tr></table></li>
+	</ul>
+	<div class="cate_footer">
+		<div class="cate_btnBack" onclick="navi.goWithDelay('idle',600)"></div>
+	</div>
+</div>
+
+<!--  블랙 레이어 Loading-->
+<div id="blankLayer"></div>
+
+<!-- popup -->
+<!--  width:350px;  세로는 가변 -->
+<div class="popup" id="networkerror">
+	<table class="popTxt1">
+	<tr><td id="networkerrorMsg"><script>document.write(GetMessage("Network connection Error"));</script></td></tr>
+	</table>
+	<div class="popBtn1">
+		<div onmouseup="pressReverseBtn(this)" onclick="retry();"><p><script>document.write(GetMessage("Retry"));</script></p></div>
+		<div onmouseup="pressReverseBtn(this)" onclick="goCancelNetWorkError();"><p><script>document.write(GetMessage("Cancel"));</script></p></div>
+	</div>
+</div>
+
+<div class="popup" id="accesserror">
+    <table class="popTxt1">
+    <tr><td><script>document.write(GetMessage("Please check your network access"));</script></td></tr>
+    </table>
+    <div class="popBtn2">
+        <div onmouseup="pressReverseBtn(this)" onclick="goCancelAccessError();"><p><script>document.write(GetMessage("OK"));</script></p></div>
+    </div>
+</div>
+
+<div class="popup" id="msgError">
+    <table class="popTxt1">
+    <tr><td><script>document.write(GetMessage("Please insert SIM for Verification."));</script></td></tr>
+    </table>
+    <div class="popBtn2">
+        <div onmouseup="pressReverseBtn(this)" onclick="goCancelMsgError();"><p><script>document.write(GetMessage("OK"));</script></p></div>
+    </div>
+</div>
+ 
+<div class="popup" id="refresh">
+    <table class="popTxt1">
+    <tr><td id="popup_refresh_txt"><img src="images/popup/ic_refresh.gif" /><script>document.write(GetMessage("Refresh"));</script></td></tr>
+    </table>
+    <div class="popBtn2">
+        <div onmouseup="pressReverseBtn(this)" onclick="goCancel();"><p><script>document.write(GetMessage("Cancel"));</script></p></div>
+    </div>
+</div>
+
+<div class="popup" id="sizeError">
+    <table class="popTxt1">
+    <tr><td><script>document.write(GetMessage("Phone memory full. Delete some items."));</script></td></tr>
+    </table>
+    <div class="popBtn2">
+        <div onmouseup="pressReverseBtn(this)" onclick="goOkSizeError();"><p><script>document.write(GetMessage("OK"));</script></p></div>
+    </div>
+</div>
+
+<div class="popup" id="blankError">
+    <table class="popTxt1">
+    <tr><td><script>document.write(GetMessage("Please input the word that you would like to search"));</script></td></tr>
+    </table>
+    <div class="popBtn2">
+        <div onmouseup="pressReverseBtn(this)" onclick="goCancelBlankError();"><p><script>document.write(GetMessage("OK"));</script></p></div>
+    </div>
+</div>
+
+<div class="popup" id="wordError">
+    <table class="popTxt1">
+    <tr><td><script>document.write(GetMessage("Please do not use symbols"));</script></td></tr>
+    </table>
+    <div class="popBtn2">
+        <div onmouseup="pressReverseBtn(this)" onclick="goCancelWordErrorr();"><p><script>document.write(GetMessage("OK"));</script></p></div>
+    </div>
+</div>
+
+
+<!-- Notification_blankLayer -->
+<div id="notification_blankLayer" style="display: none;">&nbsp;</div> 
+
+
+<!-- Notification_loading -->
+<div id="notification_loading_pop" class="noti_wrap" style="display: none;">
+    <span class="noti_top">&nbsp;</span>
+    <div class="noti_loading"><table><tr><td id="notificetionLoadingContents">&nbsp;</td></tr></table></div>
+    <span class="noti_bottom">&nbsp;</span>
+</div>
+
+
+<!-- Notification_notice -->
+<div class="noti_wrap" id="notification_notice_pop" style="display: none;">
+    <div class="noti_header" id="notificationNoticeHeader">
+        <p id="notificationNoticeTitle">&nbsp;</p>
+    </div>
+    <div class="noti_cont">
+        <p id="notificationNoticeContents"><span id="notificationNoticeDetails"></span></p>
+    </div>
+    <div class="noti_softkey">
+        <span class="noti_download"></span>
+        <span class="noti_back" id="notificationNoticeBtnOk" onmouseup="pressReverseBtn(this);" onclick="Notification.okNotifyPopup();"></span>
+    </div>
+</div>
+
+
+<!-- Notification_update -->
+<div class="noti_wrap" id="notification_update_pop" style="display: none;">
+    <div class="noti_header" id="notificationUpdateHeader">
+        <p id="notificationUpdateTitle">&nbsp;</p>
+    </div>
+    <div class="noti_cont">
+        <p id="notificationUpdateContents"></p>
+    </div>
+    <div class="noti_softkey">
+        <span class="noti_download" id="notificationUpdateBtnOk" onmouseup="pressReverseBtn(this);" onclick="Notification.okVersionPopup();">Download</span>
+        <span class="noti_back" id="notificationUpdateBtnCancel" onmouseup="pressReverseBtn(this);" onclick="Notification.cancelVersionPopup();"></span>
+    </div>
+</div>
+
+
+<!-- Notification_expire -->
+<div class="noti_expired" id="notification_expire_pop" style="display: none;">
+    <table>
+        <tr>
+            <td id="notificationExpireContents">&nbsp;</td>
+        </tr>
+    </table>
+</div>
+
+
+</body>
+</html>

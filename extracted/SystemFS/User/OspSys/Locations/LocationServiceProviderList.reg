@@ -1,0 +1,10 @@
+#LocationServiceProviderList
+0=GeocodingServiceProvider.spc
+1=MapServiceProvider.spc
+2=RouteServiceProvider.spc
+3=DirectoryServiceProvider.spc
+#DefaultProvider
+Map= 
+Geocoding= 
+Route= 
+Directory= 

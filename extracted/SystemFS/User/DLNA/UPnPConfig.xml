@@ -1,0 +1,54 @@
+<UPnPConfig>
+<WebServerPort>5215</WebServerPort>
+<UPnPServerPort>5216</UPnPServerPort>
+<HTTPTCPServerPort>7676</HTTPTCPServerPort>
+<HTTPUDPServerPort>24234</HTTPUDPServerPort>
+<HTTPMulticastServerPort>1900</HTTPMulticastServerPort>
+<HTTPMulticastEventServerPort>7900</HTTPMulticastEventServerPort>
+<HTTPStreamingPort>7679</HTTPStreamingPort>
+<OsVersion>SHP</OsVersion>
+<ProductVersion>Samsung</ProductVersion>
+ <ProfileList>
+    <Profile>
+      <ProfileType>Device</ProfileType>
+      <DeviceType>MediaServer:1</DeviceType>    
+      <ProfileName>DMS</ProfileName>
+      <ProfileDescPath>/User/DLNA/DMS/xml</ProfileDescPath>
+    </Profile>
+    <Profile>
+      <ProfileName>DMC</ProfileName>
+      <ProfileDescPath>/User/DLNA/DMC</ProfileDescPath>
+    </Profile>
+    <Profile>
+      <ProfileType>CP</ProfileType>
+      <DeviceType>MediaServer:1</DeviceType>
+      <ProfileName>MSCP</ProfileName>
+      <ProfileDescPath>/User/DLNA/DMC/MSCP/xml</ProfileDescPath>
+    </Profile>
+    <Profile>
+      <ProfileType>CP</ProfileType>
+      <DeviceType>MediaRenderer:1</DeviceType>
+      <ProfileName>MRCP</ProfileName>
+      <ProfileDescPath>/User/DLNA/DMC/MRCP/xml</ProfileDescPath>
+    </Profile>
+    <Profile>
+      <ProfileName>GenericDeviceProfile</ProfileName>
+      <ProfileDescPath>/User/DLNA/GenericDeviceProfile/xml</ProfileDescPath>
+    </Profile>
+    <Profile>
+      <ProfileType>CP</ProfileType>
+      <DeviceType>GenericCP</DeviceType>
+      <ProfileName>GenericCPProfile</ProfileName>
+      <ProfileDescPath>/User/DLNA/GenericCPProfile/xml</ProfileDescPath>
+    </Profile>
+ </ProfileList>
+<DescFileName>ServerDeviceDescription.xml</DescFileName>
+<CacheControlTime>1800</CacheControlTime>
+<TTL>2</TTL>
+<MaxAge>1810</MaxAge>
+<AutoAuthenticate>0</AutoAuthenticate>
+<SHARED-MEDIA-FOLDER-PATH>/Media/Others/_Temporary_DLNA</SHARED-MEDIA-FOLDER-PATH>
+<MEDIA-DB-FILEPATH>EMPTY</MEDIA-DB-FILEPATH>
+<DefaultContainer>7</DefaultContainer>
+<THUMBNAIL_TEMP_DIR>/User/Mass/Dlna</THUMBNAIL_TEMP_DIR>
+</UPnPConfig>

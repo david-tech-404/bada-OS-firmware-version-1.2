@@ -1,0 +1,166 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<title>Wave37</title>
+	<link rel="stylesheet" type="text/css" href="css/common.css"/>
+
+	<script src="js/message.js" type="text/javascript"></script>
+	<script src="js/config.js" type="text/javascript"></script>
+	<script src="js/script.js" type="text/javascript"></script>
+	<script src="js/loadscript.js" type="text/javascript"></script>
+	<script src="js/view.js" type="text/javascript"></script>
+	<script src="js/popup.js" type="text/javascript"></script>
+	<script src="js/httpRequest.js" type="text/javascript"></script>
+</head>
+
+<body onload="loadUserJS()">
+
+<div id="divMain">
+  <div class="grid">
+  	<div id="refreshAnimationBackup" class="refresh_0"></div>
+    <div id="refreshAnimation" class="refresh_1" onclick="onBtnRefresh();"></div>
+    <div id="refresh_dis" class="refresh_dis" ></div>
+    <div class="head_title" id="lblHeaderTitle" ></div>
+  	<div id="updatedNumber" class="update_num">(0)</div>
+	<div class="textbox" onclick="onBtnToStatusUpdate();">
+		<p id="lblStatusUpdate"></p>
+	</div>
+  
+	<div id="content" class="content">
+        <div id="divRegister" class="empty" onclick="onClickToMyAccount();"></div> 
+        <div id="divNewsfeed" class="links"></div>
+        <div id="showMore" class="btn_more" onclick="onBtnShowMore();"></div>
+		<div id="loading" class="loading">
+			<div class="msg_text">
+				<img id="loadingImg" src="./images/00_processing_processing_ani_bg.png"/>
+				<div id="loadingText" class="loading_text"></div>
+			</div>
+	    </div>
+    </div>
+    <div class="setting" onclick="onBtnSettingMain();"></div>
+    <div id="settingNew" class="icon_new" onclick="onBtnSettingMain();"></div>
+    <div id="settingDis" class="icon_dis" ></div>
+  </div>
+</div>
+ 
+<!--Status Update-->
+<div id="divUpdate">
+    <div class="update_title">
+        <div id="lblHeaderStatusUpdate" class="update_text"></div>
+        <div id="btnClose" class="btn_close" onclick="onBtnUpdateClose();"></div>
+    </div>
+    <div class="status_bg">
+        <div id="iconBg" class="wgt_sel_area">
+            <div id="facebookIcon" class="fb_icon" onclick="onBtnToggleIcon(this.id);">
+            	<div id="fcheck" class="sp_check"></div>
+            </div>
+			<div id="myspaceIcon" class="ms_icon" onclick="onBtnToggleIcon(this.id);">
+				<div id="mcheck" class="sp_check"></div>
+			</div>
+			<div id="twitterIcon" class="twitter_icon" onclick="onBtnToggleIcon(this.id);">
+				<div id="tcheck" class="sp_check"></div>
+			</div>
+        </div>
+        <div id="infoTxt" class="info_text"></div>
+    	<div id="updateBg" class="updatebg">
+    		<textarea id="updateText" rows="2" maxlength="700"></textarea>
+		</div>
+    	<div id="updateBtn" class="btn_update" onclick="onBtnUpdateStatus();"></div>
+	</div>
+</div>
+
+<!--View Comment-->
+<div id="divComment">
+	<div class="update_title">
+		<div id="commentNumber" class="update_text"></div>
+		<div class="btn_close" onclick="onBtnCommentClose();"></div>
+	</div>
+	<div id="commentContent" class="full_content">
+		<div id="divCommentList" class="full_links"></div>
+		<!--div id="commentShowMore" class="list_btn" onclick="onBtnCommentShowMore();"></div-->
+		<div id="commentShowMore" class="list_btn">
+			<div id="lblCommentShowMore" class="lbl_msg"></div>
+		</div>
+		<div id="commentLoading" class="comment_loading">
+			<div class="msg_text">
+				<img id="commentLoadingImg" src="./images/00_processing_processing_ani_bg.png"/>
+				<div id="commentLoadingText" class="commentLoading_text"></div>
+			</div>
+		</div>
+	</div>
+	<div class="softkey">
+		<div id="writeComment" class="btn" onclick="onClickAddComment(g_commentSP, g_commentID, g_commentType, g_commentName, g_commentActorID);"></div>
+	</div>
+</div>
+
+<div id="Dim_V"></div>
+<div id="Dim_S"></div>
+<div id="Dim_C"></div>
+
+<!--  Common Popup -->
+<div id="commonPopup" class="Btn02Popup">
+	<div id="commonPopupTop" class="popup_top">
+    	<div id="popupMsg" class="msg_02"></div>
+   		<div id="1btn" class="pop_btn_01"></div>
+    	<div id="2btn" class="pop_btn">
+            <div id="2btn1" class="btn_01"></div>
+            <div id="2btn2" class="btn_02"></div>
+   		</div>
+    </div>
+ 	<div id="commonPopupBottom" class="popup_bottom"></div>
+</div>
+
+<!--  Settings Popups -->
+<div id="divDisplaySetting" class="lis02Btn02Popup" >
+	<div id="divDisplaySettingBody" class="popup_top"></div>
+    <div class="popup_bottom"></div>
+</div>
+
+<div id="settingPopup" class="list03Btn01Popup" >
+	<div class="popup_top">
+    	<h3 id="lblHeaderSettings"></h3>
+        <ul>
+          <li id="lblAutoRefresh" onclick="onBtnSettingMenu(1);"></li>
+          <li id="lblServiceOnOff" onclick="onBtnSettingMenu(2);"></li>
+          <li id="lblUpdate" ></li>
+        </ul>
+      	<div id="lblSettingCancel" class="pop_btn_01" onclick="onBtnSettingsCancle();"></div>
+    </div>
+    <div class="popup_bottom"></div>
+</div>
+
+<div id="divRefreshPopup" class="RefreshPopup" >
+	<div class="popup_top">
+    	<h3 id="lblAutoRefreshHeader"></h3>
+        <ul>
+        	<li onclick="onBtnSelectAutoRefresh('0');">
+            	<div id="lblAutoRefreshOpt0" class="msg"></div>
+                <div id="rdoBtnAutoRefresh_0" class="radio" ><img src="images/popup/winset_button_on.png" /></div>
+            </li>
+            <li onclick="onBtnSelectAutoRefresh('1');">
+            	<div id="lblAutoRefreshOpt1" class="msg"></div>
+                <div id="rdoBtnAutoRefresh_1" class="radio" ></div>
+            </li>
+             <li onclick="onBtnSelectAutoRefresh('2');">
+            	<div id="lblAutoRefreshOpt2" class="msg"></div>
+                <div id="rdoBtnAutoRefresh_2" class="radio" ></div>
+            </li>
+             <li onclick="onBtnSelectAutoRefresh('3');">
+            	<div id="lblAutoRefreshOpt3" class="msg"></div>
+                <div id="rdoBtnAutoRefresh_3" class="radio" ></div>
+            </li>
+             <li onclick="onBtnSelectAutoRefresh('4');">
+            	<div id="lblAutoRefreshOpt4" class="msg"></div>
+                <div id="rdoBtnAutoRefresh_4" class="radio" ></div>
+            </li>
+        </ul>
+        <div class="pop_btn">
+            <div id="lblAutoRefreshBtn1" class="btn_01" onclick="onBtnAutoRefreshOk();">Ok</div>
+            <div id="lblAutoRefreshBtn2" class="btn_02" onclick="onBtnSettingsCancle();">Cancel</div>
+        </div>
+    </div>
+    <div class="popup_bottom"></div>
+</div>
+</body>
+</html>

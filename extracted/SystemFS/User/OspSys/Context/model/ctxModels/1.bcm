@@ -1,0 +1,52 @@
+osp.cm.gps 3409CA01-D24A-4e2b-B333-82DB9041C3C3
+1
+8
+GPS Data
+0
+http://context.ospproject.ad/osp/cm/app1/device
+3
+(null) http://www.w3.org/2001/XMLSchema
+pre-defined http://context.ospproject.ad/osp/cm/1.0.0/pre-defined
+device http://context.ospproject.ad/osp/cm/app1/device
+0
+1
+osp_cm_gps_3409CA01-D24A-4e2b-B333-82DB9041C3C3_location location
+4
+location.latitude osp_cm_gps_3409CA01-D24A-4e2b-B333-82DB9041C3C3_location latitude_0 2 0
+location.longitude osp_cm_gps_3409CA01-D24A-4e2b-B333-82DB9041C3C3_location longitude_1 2 0
+location.altitude osp_cm_gps_3409CA01-D24A-4e2b-B333-82DB9041C3C3_location altitude_2 2 0
+location.timestamp osp_cm_gps_3409CA01-D24A-4e2b-B333-82DB9041C3C3_location timestamp_3 0 0
+5
+location 10
+Location http://context.ospproject.ad/osp/cm/app1/device
+0
+0
+4
+latitude
+longitude
+altitude
+timestamp
+latitude 1
+1
+location
+2
+6 90
+8 -90
+0
+longitude 1
+1
+location
+2
+6 180
+8 -180
+0
+altitude 1
+1
+location
+0
+0
+timestamp 0
+1
+location
+0
+0

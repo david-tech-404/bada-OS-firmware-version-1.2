@@ -1,0 +1,45 @@
+@charset "utf-8";
+
+/*
+Samsung network publishing Team
+Author : Seung Kyu Kim 2010.01.13
+*/
+
+html, body, div, span, applet, object, iframe,h1, h2, h3, h4, h5, h6, p, blockquote, pre,a, abbr, acronym, address, big, cite, code,del, dfn, em, font, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,b, u, i, center,dl, dt, dd, ol, ul, li,fieldset, form, label, legend,table, caption, tbody, tfoot, thead, tr, th, td {	margin: 0;	padding: 0;	border: 0;	background: transparent; }
+p, li, ul, ol { margin:0; padding:0; }
+ol, ul {list-style: none; }
+table { border-collapse: collapse; border-spacing: 0; }
+em { font-style:normal; }
+
+
+/* popup */
+.popWrapper { position:absolute; left:0; top:0; width:100%;height:100%; background: url("../images/popup/blankLayer.png") repeat; }
+
+.popup { position:absolute; width:224px; height:272px; overflow:hidden; background:url('../images/popup/pop_bg.png') no-repeat; display:none;}
+.popTxt1 { width:186px; height:153px; margin:16px 0 15px 17px;  }
+.popTxt1 tr td { vertical-align:middle; font:normal 26px GT_EU; color:#000; text-align:center; line-height:26px; }
+.popTxt1 tr td img{ vertical-align:top; margin:-12px 0 0 0; }
+
+.popTxt2 { width:186px; height:234px; margin:16px 0 0 17px; }
+.popTxt2 tr td { vertical-align:middle; font:normal 26px GT_EU; color:#000; text-align:center; line-height:26px; }
+
+.popBtn1 { width:200px; height:68px; padding:10px 0 0 10px; margin:0 0 0 5px; background:url('../images/popup/pop_bg_btn.png') no-repeat; overflow: hidden; }
+.popBtn1 div { float:left; width:88px; height:61px; padding:0 3px; margin:0 3px 0 0;  background:url('../images/popup/pop_btn_off.png') no-repeat; overflow:hidden;}
+.popBtn1 div.on { background:url('../images/popup/pop_btn_on.png') no-repeat;}
+.popBtn1 div p { display:table-cell; height:inherit; width:inherit; vertical-align:middle; text-align:center; font:normal 26px GT_EU; color:#000;  line-height:22px; }
+.popBtn1 div p.twoLine { font:normal 24px GT_EU; color:#000;  line-height:24px; }
+
+.popBtn2 { width:210px; height:78px; margin:0 0 0 5px; background:url('../images/popup/pop_bg_btn.png') no-repeat; overflow: hidden; }
+.popBtn2 div { width:94px; height:61px; margin:10px 0 0 58px; background:url('../images/popup/pop_btn_off.png') no-repeat;}
+.popBtn2 div.on {  background:url('../images/popup/pop_btn_on.png') no-repeat;}
+.popBtn2 div p { display:table-cell; height:inherit; width:inherit; vertical-align:middle; text-align:center; font:normal 26px GT_EU; color:#000;  line-height:22px; }
+.popBtn2 div p.twoLine { font:normal 24px GT_EU; color:#000;  line-height:24px; }
+
+
+
+
+
+
+
+

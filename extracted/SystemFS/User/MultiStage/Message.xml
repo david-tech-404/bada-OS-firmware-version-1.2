@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SDP version="0.9">
+  <Message>
+    <SMSViewer>
+      <IsCanItemDelete value="true"/>
+    </SMSViewer>
+    <MMSViewer>
+      <IsCanItemDelete value="true"/>
+    </MMSViewer>
+    <SMSSender>
+      <SenderMaxReceiver value="10"/>
+      <SenderMaxContent value="160"/>
+      <SenderMaxSendToNumberLength value="0"/>
+      <DataField>
+        <SupplySender value="false"/>
+        <MultipleRecipents value="true"/>
+      </DataField>
+    </SMSSender>
+    <MMSSender/>
+    <SaveToDraft/>
+    <SupportBox>
+      <SupportInbox value="true"/>
+      <SupportSentbox value="true"/>
+      <SupportQueuedbox value="false"/>
+      <SupportDraftbox value="true"/>
+    <SupportMyFolder value="true"/>
+    </SupportBox>
+  </Message>
+</SDP>

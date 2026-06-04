@@ -1,0 +1,624 @@
+
+<NXP_RCV_TX>		1
+1		# OperatingMode
+0		# Mute
+1		# BD_OperatingMode
+250		# BulkDelay
+1		# VOL_OperatingMode
+6		# VOL_Gain
+1		# HPF_OperatingMode
+200		# MIC_HPF_CornerFreq
+1		# HF_OperatingMode
+
+0		# EQ_OperatingMode
+32		# EQ_ControlParams.EQ_Length
+0		# EQ_ControlParams.EQ_CoefFormat
+1		# HF_ControlParams.OperatingMode
+0		# HF_ControlParams.SampleRate
+2		# HF_ControlParams.SourceFormat
+31		# HF_ControlParams.MODE
+
+0		# HF_ControlParams.TUNING_MODE
+8192		# HF_ControlParams.InputGain
+2048		# HF_ControlParams.OutputGain
+128		# HF_ControlParams.NLMS_taps
+1		# HF_ControlParams.NLMS_preset_coefs
+8192		# HF_ControlParams.NLMS_two_alpha
+1024		# HF_ControlParams.NLMS_erl
+767		# HF_ControlParams.NLMS_offset
+32767		# HF_ControlParams.NLMS_limit
+
+15000		# HF_ControlParams.DENS_tail_alpha
+8000		# HF_ControlParams.DENS_tail_portion
+256		# HF_ControlParams.DENS_gamma_e_low
+512		# HF_ControlParams.DENS_gamma_e_high
+256		# HF_ControlParams.DENS_gamma_e_dt
+14000		# HF_ControlParams.DENS_gamma_e_alpha
+280		# HF_ControlParams.DENS_gamma_n
+8230		# HF_ControlParams.DENS_limit_ns
+8192		# HF_ControlParams.DENS_CNI_Gain
+256		# HF_ControlParams.DENS_NL_atten
+
+32		# HF_ControlParams.PCD_taps
+64		# HF_ControlParams.PCD_erl
+20480		# HF_ControlParams.PCD_threshold
+64		# HF_ControlParams.PCD_minimum_erl
+16384		# HF_ControlParams.PCD_erl_step
+4096		# HF_ControlParams.PCD_gamma_e_rescue)
+16384		# HF_ControlParams.SPDET_far
+16384		# HF_ControlParams.SPDET_mic
+32767		# HF_ControlParams.SPDET_x_clip
+512		# HF_ControlParams.DENS_spdet_near
+
+<NXP_RCV_RX>		1
+1		# OperatingMode
+0		# Mute
+1		# VOL_OperatingMode
+0		# VOL_Gain
+1		# FENS_OperatingMode
+1		# NLPP_OperatingMode
+1		# VC_OperatingModen
+0		# EQ_OperatingMode
+32767		# NLPP_Limit
+
+200			# NLPP_ControlParams.NLPP_HPF_CornerFreq
+32		# EQ_ControlParams.EQ_Length
+0		# EQ_ControlParams.EQ_CoefFormat
+1		# VC_ControlParams.OperatingMode
+255		# VC_ControlParams.mode
+1286		# VC_ControlParams.Gain_Lin_Max
+10000		# VC_ControlParams.Noise_Sensitivity
+16384		# VC_ControlParams.AVL_Target_level_lin
+
+256		# VC_ControlParams.AVL_MinGainLin
+8192		# VC_ControlParams.AVL_MaxGainLin
+512		# VC_ControlParams.AVL_NominalGain
+12055		# VC_ControlParams.AVL_Attack
+32604		# VC_ControlParams.AVL_Release
+32441		# VC_ControlParams.AVL_ReleaseMax
+23170		# VC_ControlParams.AVL_Limit_MaxOutputLin
+4096		# VC_ControlParams.SpDetect_Threshold
+1		# FENS_ControlParams.OperatingMode
+8230		# FENS_ControlParams.FENS_limit_NS
+
+<NXP_SPK_TX>		1
+1		# OperatingMode
+0		# Mute
+1		# BD_OperatingMode
+260		# BulkDelay
+1		# VOL_OperatingMode
+8			# VOL_Gain
+1		# HPF_OperatingMode
+500		# MIC_HPF_CornerFreq
+1		# HF_OperatingMode
+
+0		# EQ_OperatingMode
+32		# EQ_ControlParams.EQ_Length
+0		# EQ_ControlParams.EQ_CoefFormat
+1		# HF_ControlParams.OperatingMode
+0		# HF_ControlParams.SampleRate
+2		# HF_ControlParams.SourceFormat
+159		# HF_ControlParams.MODE
+
+0		# HF_ControlParams.TUNING_MODE
+8192		# HF_ControlParams.InputGain
+2048		# HF_ControlParams.OutputGain
+128		# HF_ControlParams.NLMS_taps
+2		# HF_ControlParams.NLMS_preset_coefs
+8192		# HF_ControlParams.NLMS_two_alpha
+1024		# HF_ControlParams.NLMS_erl
+776		# HF_ControlParams.NLMS_offset
+32767		# HF_ControlParams.NLMS_limit
+
+9000		# HF_ControlParams.DENS_tail_alpha
+7000		# HF_ControlParams.DENS_tail_portion
+256		# HF_ControlParams.DENS_gamma_e_low
+512			# HF_ControlParams.DENS_gamma_e_high
+256		# HF_ControlParams.DENS_gamma_e_dt
+8000		# HF_ControlParams.DENS_gamma_e_alpha
+280		# HF_ControlParams.DENS_gamma_n
+8230		# HF_ControlParams.DENS_limit_ns
+8192		# HF_ControlParams.DENS_CNI_Gain
+512			# HF_ControlParams.DENS_NL_atten
+
+32		# HF_ControlParams.PCD_taps
+64		# HF_ControlParams.PCD_erl
+12000		# HF_ControlParams.PCD_threshold
+64		# HF_ControlParams.PCD_minimum_erl
+16668		# HF_ControlParams.PCD_erl_step
+1024		# HF_ControlParams.PCD_gamma_e_rescue
+16384		# HF_ControlParams.SPDET_far
+16384		# HF_ControlParams.SPDET_mic
+1		# HF_ControlParams.SPDET_x_clip
+512		# HF_ControlParams.DENS_spdet_near
+
+<NXP_SPK_RX>		1
+1		# OperatingMode
+0		# Mute
+1		# VOL_OperatingMode
+1		# VOL_Gain
+1		# FENS_OperatingMode
+1		# NLPP_OperatingMode
+1		# VC_OperatingModen
+0		# EQ_OperatingMode
+32767		# NLPP_Limit
+
+500			# NLPP_ControlParams.NLPP_HPF_CornerFreq
+32		# EQ_ControlParams.EQ_Length
+0		# EQ_ControlParams.EQ_CoefFormat
+1		# VC_ControlParams.OperatingMode
+26		# VC_ControlParams.mode
+512			# VC_ControlParams.Gain_Lin_Max
+0		# VC_ControlParams.Noise_Sensitivity
+26000		# VC_ControlParams.AVL_Target_level_lin
+
+128			# VC_ControlParams.AVL_MinGainLin
+2048		# VC_ControlParams.AVL_MaxGainLin
+512		# VC_ControlParams.AVL_NominalGain
+12055		# VC_ControlParams.AVL_Attack
+31957		# VC_ControlParams.AVL_Release
+31168		# VC_ControlParams.AVL_ReleaseMax
+28000		# VC_ControlParams.AVL_Limit_MaxOutputLin
+4096		# VC_ControlParams.SpDetect_Threshold
+1		# FENS_ControlParams.OperatingMode
+5230		# FENS_ControlParams.FENS_limit_NS
+
+<NXP_EAR_TX>		1
+1		# OperatingMode
+0		# Mute
+1		# BD_OperatingMode
+260		# BulkDelay
+1		# VOL_OperatingMode
+6		# VOL_Gain
+1		# HPF_OperatingMode
+200		# MIC_HPF_CornerFreq
+1 		# HF_OperatingMode
+
+1		# EQ_OperatingMode
+32		# EQ_ControlParams.EQ_Length
+0		# EQ_ControlParams.EQ_CoefFormat
+1		# HF_ControlParams.OperatingMode
+0		# HF_ControlParams.SampleRate
+2		# HF_ControlParams.SourceFormat
+31		# HF_ControlParams.MODE
+
+0		# HF_ControlParams.TUNING_MODE
+8192		# HF_ControlParams.InputGain
+2048		# HF_ControlParams.OutputGain
+128		# HF_ControlParams.NLMS_taps
+1		# HF_ControlParams.NLMS_preset_coefs
+8192		# HF_ControlParams.NLMS_two_alpha
+1024		# HF_ControlParams.NLMS_erl
+767		# HF_ControlParams.NLMS_offset
+32767		# HF_ControlParams.NLMS_limit
+
+6000		# HF_ControlParams.DENS_tail_alpha
+4000		# HF_ControlParams.DENS_tail_portion
+256		# HF_ControlParams.DENS_gamma_e_low
+512			# HF_ControlParams.DENS_gamma_e_high
+256			# HF_ControlParams.DENS_gamma_e_dt
+6000		# HF_ControlParams.DENS_gamma_e_alpha
+280		# HF_ControlParams.DENS_gamma_n
+8230		# HF_ControlParams.DENS_limit_ns
+16384		# HF_ControlParams.DENS_CNI_Gain
+256			# HF_ControlParams.DENS_NL_atten
+
+32		# HF_ControlParams.PCD_taps
+64		# HF_ControlParams.PCD_erl
+20480		# HF_ControlParams.PCD_threshold
+64		# HF_ControlParams.PCD_minimum_erl
+16384		# HF_ControlParams.PCD_erl_step
+4096		# HF_ControlParams.PCD_gamma_e_rescue
+16384		# HF_ControlParams.SPDET_far
+16384		# HF_ControlParams.SPDET_mic
+32767 		# HF_ControlParams.SPDET_x_clip
+512		# HF_ControlParams.DENS_spdet_near
+
+<NXP_EAR_RX>		1
+1		# OperatingMode
+0		# Mute
+1		# VOL_OperatingMode
+2	            # VOL_Gain
+1		# FENS_OperatingMode
+1		# NLPP_OperatingMode
+1		# VC_OperatingModen
+0		# EQ_OperatingMode
+32767 		# NLPP_Limit
+
+400			# NLPP_ControlParams.NLPP_HPF_CornerFreq
+32		# EQ_ControlParams.EQ_Length
+0		# EQ_ControlParams.EQ_CoefFormat
+1		# VC_ControlParams.OperatingMode
+26			# VC_ControlParams.mode
+512 		# VC_ControlParams.Gain_Lin_Max
+10000		# VC_ControlParams.Noise_Sensitivity
+16384		# VC_ControlParams.AVL_Target_level_lin
+
+128			# VC_ControlParams.AVL_MinGainLin
+512 		# VC_ControlParams.AVL_MaxGainLin
+512		# VC_ControlParams.AVL_NominalGain
+12055		# VC_ControlParams.AVL_Attack
+32604		# VC_ControlParams.AVL_Release
+32441		# VC_ControlParams.AVL_ReleaseMax
+32767		# VC_ControlParams.AVL_Limit_MaxOutputLin
+4096		# VC_ControlParams.SpDetect_Threshold
+1		# FENS_ControlParams.OperatingMode
+5230 		# FENS_ControlParams.FENS_limit_NS
+
+<NXP_BTH_TX>		1
+1		# OperatingMode
+0		# Mute
+1		# BD_OperatingMode
+320		# BulkDelay
+1		# VOL_OperatingMode
+3		# VOL_Gain
+1		# HPF_OperatingMode
+200		# MIC_HPF_CornerFreq
+1 		# HF_OperatingMode
+
+0		# EQ_OperatingMode
+32		# EQ_ControlParams.EQ_Length
+0		# EQ_ControlParams.EQ_CoefFormat
+1		# HF_ControlParams.OperatingMode
+0		# HF_ControlParams.SampleRate
+2		# HF_ControlParams.SourceFormat
+159		# HF_ControlParams.MODE
+
+0		# HF_ControlParams.TUNING_MODE
+8192		# HF_ControlParams.InputGain
+2048		# HF_ControlParams.OutputGain
+200		# HF_ControlParams.NLMS_taps
+2		# HF_ControlParams.NLMS_preset_coefs
+8192		# HF_ControlParams.NLMS_two_alpha
+1024		# HF_ControlParams.NLMS_erl
+767		# HF_ControlParams.NLMS_offset
+32767		# HF_ControlParams.NLMS_limit
+
+12000		# HF_ControlParams.DENS_tail_alpha
+10000		# HF_ControlParams.DENS_tail_portion
+256		# HF_ControlParams.DENS_gamma_e_low
+512		# HF_ControlParams.DENS_gamma_e_high
+256		# HF_ControlParams.DENS_gamma_e_dt
+16000		# HF_ControlParams.DENS_gamma_e_alpha
+280		# HF_ControlParams.DENS_gamma_n
+8230		# HF_ControlParams.DENS_limit_ns
+11468		# HF_ControlParams.DENS_CNI_Gain
+512		# HF_ControlParams.DENS_NL_atten
+
+32		# HF_ControlParams.PCD_taps
+64		# HF_ControlParams.PCD_erl
+8000		# HF_ControlParams.PCD_threshold
+64		# HF_ControlParams.PCD_minimum_erl
+16684		# HF_ControlParams.PCD_erl_step
+512		# HF_ControlParams.PCD_gamma_e_rescue
+16384		# HF_ControlParams.SPDET_far
+16384		# HF_ControlParams.SPDET_mic
+1 		# HF_ControlParams.SPDET_x_clip
+512		# HF_ControlParams.DENS_spdet_near
+
+<NXP_BTH_RX>		1
+1		# OperatingMode
+0		# Mute
+1		# VOL_OperatingMode
+0		# VOL_Gain
+1		# FENS_OperatingMode
+1		# NLPP_OperatingMode
+0		# VC_OperatingModen
+0		# EQ_OperatingMode
+32767 		# NLPP_Limit
+
+200		# NLPP_ControlParams.NLPP_HPF_CornerFreq
+32		# EQ_ControlParams.EQ_Length
+0		# EQ_ControlParams.EQ_CoefFormat
+1		# VC_ControlParams.OperatingMode
+26		# VC_ControlParams.mode
+512		# VC_ControlParams.Gain_Lin_Max
+0		# VC_ControlParams.Noise_Sensitivity
+11686		# VC_ControlParams.AVL_Target_level_lin
+
+64		# VC_ControlParams.AVL_MinGainLin
+1024		# VC_ControlParams.AVL_MaxGainLin
+512		# VC_ControlParams.AVL_NominalGain
+12055		# VC_ControlParams.AVL_Attack
+32604		# VC_ControlParams.AVL_Release
+32441		# VC_ControlParams.AVL_ReleaseMax
+23170		# VC_ControlParams.AVL_Limit_MaxOutputLin
+4096		# VC_ControlParams.SpDetect_Threshold
+1		# FENS_ControlParams.OperatingMode
+8230 		# FENS_ControlParams.FENS_limit_NS
+
+<NXP_EAR_EQ>		1
+4096		# EAR_Tx_EQ_coefs[0]
+0		# EAR_Tx_EQ_coefs[1]
+0		# EAR_Tx_EQ_coefs[2]
+0		# EAR_Tx_EQ_coefs[3]
+0		# EAR_Tx_EQ_coefs[4]
+0		# EAR_Tx_EQ_coefs[5]
+0		# EAR_Tx_EQ_coefs[6]
+0		# EAR_Tx_EQ_coefs[7]
+
+0		# EAR_Tx_EQ_coefs[8]
+0		# EAR_Tx_EQ_coefs[9]
+0		# EAR_Tx_EQ_coefs[10]
+0		# EAR_Tx_EQ_coefs[11]
+0		# EAR_Tx_EQ_coefs[12]
+0		# EAR_Tx_EQ_coefs[13]
+0		# EAR_Tx_EQ_coefs[14]
+0		# EAR_Tx_EQ_coefs[15]
+
+0		# EAR_Tx_EQ_coefs[16]
+0		# EAR_Tx_EQ_coefs[17]
+0		# EAR_Tx_EQ_coefs[18]
+0		# EAR_Tx_EQ_coefs[19]
+0		# EAR_Tx_EQ_coefs[20]
+0		# EAR_Tx_EQ_coefs[21]
+0		# EAR_Tx_EQ_coefs[22]
+0		# EAR_Tx_EQ_coefs[23]
+
+0		# EAR_Tx_EQ_coefs[24]
+0		# EAR_Tx_EQ_coefs[25]
+0		# EAR_Tx_EQ_coefs[26]
+0		# EAR_Tx_EQ_coefs[27]
+0		# EAR_Tx_EQ_coefs[28]
+0		# EAR_Tx_EQ_coefs[29]
+0		# EAR_Tx_EQ_coefs[30]
+0		# EAR_Tx_EQ_coefs[31]
+
+<NXP_RCV_EQ>		1
+4096		# RCV_Tx_EQ_coefs[0]
+0		# RCV_Tx_EQ_coefs[1]
+0		# RCV_Tx_EQ_coefs[2]
+0		# RCV_Tx_EQ_coefs[3]
+0		# RCV_Tx_EQ_coefs[4]
+0		# RCV_Tx_EQ_coefs[5]
+0		# RCV_Tx_EQ_coefs[6]
+0		# RCV_Tx_EQ_coefs[7]
+
+0		# RCV_Tx_EQ_coefs[8]
+0		# RCV_Tx_EQ_coefs[9]
+0		# RCV_Tx_EQ_coefs[10]
+0		# RCV_Tx_EQ_coefs[11]
+0		# RCV_Tx_EQ_coefs[12]
+0		# RCV_Tx_EQ_coefs[13]
+0		# RCV_Tx_EQ_coefs[14]
+0		# RCV_Tx_EQ_coefs[15]
+
+0		# RCV_Tx_EQ_coefs[16]
+0		# RCV_Tx_EQ_coefs[17]
+0		# RCV_Tx_EQ_coefs[18]
+0		# RCV_Tx_EQ_coefs[19]
+0		# RCV_Tx_EQ_coefs[20]
+0		# RCV_Tx_EQ_coefs[21]
+0		# RCV_Tx_EQ_coefs[22]
+0		# RCV_Tx_EQ_coefs[23]
+
+0		# RCV_Tx_EQ_coefs[24]
+0		# RCV_Tx_EQ_coefs[25]
+0		# RCV_Tx_EQ_coefs[26]
+0		# RCV_Tx_EQ_coefs[27]
+0		# RCV_Tx_EQ_coefs[28]
+0		# RCV_Tx_EQ_coefs[29]
+0		# RCV_Tx_EQ_coefs[30]
+0		# RCV_Tx_EQ_coefs[31]
+
+<NXP_SPK_EQ>		1
+4096		# SPK_Tx_EQ_coefs[0]
+0		# SPK_Tx_EQ_coefs[1]
+0		# SPK_Tx_EQ_coefs[2]
+0		# SPK_Tx_EQ_coefs[3]
+0		# SPK_Tx_EQ_coefs[4]
+0		# SPK_Tx_EQ_coefs[5]
+0		# SPK_Tx_EQ_coefs[6]
+0		# SPK_Tx_EQ_coefs[7]
+
+0		# SPK_Tx_EQ_coefs[8]
+0		# SPK_Tx_EQ_coefs[9]
+0		# SPK_Tx_EQ_coefs[10]
+0		# SPK_Tx_EQ_coefs[11]
+0		# SPK_Tx_EQ_coefs[12]
+0		# SPK_Tx_EQ_coefs[13]
+0		# SPK_Tx_EQ_coefs[14]
+0		# SPK_Tx_EQ_coefs[15]
+
+0		# SPK_Tx_EQ_coefs[16]
+0		# SPK_Tx_EQ_coefs[17]
+0		# SPK_Tx_EQ_coefs[18]
+0		# SPK_Tx_EQ_coefs[19]
+0		# SPK_Tx_EQ_coefs[20]
+0		# SPK_Tx_EQ_coefs[21]
+0		# SPK_Tx_EQ_coefs[22]
+0		# SPK_Tx_EQ_coefs[23]
+
+0		# SPK_Tx_EQ_coefs[24]
+0		# SPK_Tx_EQ_coefs[25]
+0		# SPK_Tx_EQ_coefs[26]
+0		# SPK_Tx_EQ_coefs[27]
+0		# SPK_Tx_EQ_coefs[28]
+0		# SPK_Tx_EQ_coefs[29]
+0		# SPK_Tx_EQ_coefs[30]
+0		# SPK_Tx_EQ_coefs[31]
+
+<NXP_BTH_EQ>		1
+4096		# BTH_Tx_EQ_coefs[0]
+0		# BTH_Tx_EQ_coefs[1]
+0		# BTH_Tx_EQ_coefs[2]
+0		# BTH_Tx_EQ_coefs[3]
+0		# BTH_Tx_EQ_coefs[4]
+0		# BTH_Tx_EQ_coefs[5]
+0		# BTH_Tx_EQ_coefs[6]
+0		# BTH_Tx_EQ_coefs[7]
+
+0		# BTH_Tx_EQ_coefs[8]
+0		# BTH_Tx_EQ_coefs[9]
+0		# BTH_Tx_EQ_coefs[10]
+0		# BTH_Tx_EQ_coefs[11]
+0		# BTH_Tx_EQ_coefs[12]
+0		# BTH_Tx_EQ_coefs[13]
+0		# BTH_Tx_EQ_coefs[14]
+0		# BTH_Tx_EQ_coefs[15]
+
+0		# BTH_Tx_EQ_coefs[16]
+0		# BTH_Tx_EQ_coefs[17]
+0		# BTH_Tx_EQ_coefs[18]
+0		# BTH_Tx_EQ_coefs[19]
+0		# BTH_Tx_EQ_coefs[20]
+0		# BTH_Tx_EQ_coefs[21]
+0		# BTH_Tx_EQ_coefs[22]
+0		# BTH_Tx_EQ_coefs[23]
+
+0		# BTH_Tx_EQ_coefs[24]
+0		# BTH_Tx_EQ_coefs[25]
+0		# BTH_Tx_EQ_coefs[26]
+0		# BTH_Tx_EQ_coefs[27]
+0		# BTH_Tx_EQ_coefs[28]
+0		# BTH_Tx_EQ_coefs[29]
+0		# BTH_Tx_EQ_coefs[30]
+0		# BTH_Tx_EQ_coefs[31]
+
+<NXP_EAR_REQ>		1
+4096		# EAR_Rx_EQ_coefs[0]
+0		# EAR_Rx_EQ_coefs[1]
+0		# EAR_Rx_EQ_coefs[2]
+0		# EAR_Rx_EQ_coefs[3]
+0		# EAR_Rx_EQ_coefs[4]
+0		# EAR_Rx_EQ_coefs[5]
+0		# EAR_Rx_EQ_coefs[6]
+0		# EAR_Rx_EQ_coefs[7]
+
+0		# EAR_Rx_EQ_coefs[8]
+0		# EAR_Rx_EQ_coefs[9]
+0		# EAR_Rx_EQ_coefs[10]
+0		# EAR_Rx_EQ_coefs[11]
+0		# EAR_Rx_EQ_coefs[12]
+0		# EAR_Rx_EQ_coefs[13]
+0		# EAR_Rx_EQ_coefs[14]
+0		# EAR_Rx_EQ_coefs[15]
+
+0		# EAR_Rx_EQ_coefs[16]
+0		# EAR_Rx_EQ_coefs[17]
+0		# EAR_Rx_EQ_coefs[18]
+0		# EAR_Rx_EQ_coefs[19]
+0		# EAR_Rx_EQ_coefs[20]
+0		# EAR_Rx_EQ_coefs[21]
+0		# EAR_Rx_EQ_coefs[22]
+0		# EAR_Rx_EQ_coefs[23]
+
+0		# EAR_Rx_EQ_coefs[24]
+0		# EAR_Rx_EQ_coefs[25]
+0		# EAR_Rx_EQ_coefs[26]
+0		# EAR_Rx_EQ_coefs[27]
+0		# EAR_Rx_EQ_coefs[28]
+0  		# EAR_Rx_EQ_coefs[29]
+0  	        # EAR_Rx_EQ_coefs[30]
+0  		# EAR_Rx_EQ_coefs[31]
+
+<NXP_RCV_REQ>		1
+4096		# RCV_Rx_EQ_coefs[0]
+0		# RCV_Rx_EQ_coefs[1]
+0		# RCV_Rx_EQ_coefs[2]
+0		# RCV_Rx_EQ_coefs[3]
+0		# RCV_Rx_EQ_coefs[4]
+0		# RCV_Rx_EQ_coefs[5]
+0		# RCV_Rx_EQ_coefs[6]
+0		# RCV_Rx_EQ_coefs[7]
+
+0		# RCV_Rx_EQ_coefs[8]
+0		# RCV_Rx_EQ_coefs[9]
+0		# RCV_Rx_EQ_coefs[10]
+0		# RCV_Rx_EQ_coefs[11]
+0		# RCV_Rx_EQ_coefs[12]
+0		# RCV_Rx_EQ_coefs[13]
+0		# RCV_Rx_EQ_coefs[14]
+0		# RCV_Rx_EQ_coefs[15]
+
+0		# RCV_Rx_EQ_coefs[16]
+0		# RCV_Rx_EQ_coefs[17]
+0		# RCV_Rx_EQ_coefs[18]
+0		# RCV_Rx_EQ_coefs[19]
+0		# RCV_Rx_EQ_coefs[20]
+0		# RCV_Rx_EQ_coefs[21]
+0		# RCV_Rx_EQ_coefs[22]
+0		# RCV_Rx_EQ_coefs[23]
+
+0		# RCV_Rx_EQ_coefs[24]
+0		# RCV_Rx_EQ_coefs[25]
+0		# RCV_Rx_EQ_coefs[26]
+0		# RCV_Rx_EQ_coefs[27]
+0		# RCV_Rx_EQ_coefs[28]
+0		# RCV_Rx_EQ_coefs[29]
+0		# RCV_Rx_EQ_coefs[30]
+0		# RCV_Rx_EQ_coefs[31]
+
+<NXP_SPK_REQ>		1
+4096		# SPK_Rx_EQ_coefs[0]
+0		# SPK_Rx_EQ_coefs[1]
+0		# SPK_Rx_EQ_coefs[2]
+0		# SPK_Rx_EQ_coefs[3]
+0		# SPK_Rx_EQ_coefs[4]
+0		# SPK_Rx_EQ_coefs[5]
+0		# SPK_Rx_EQ_coefs[6]
+0		# SPK_Rx_EQ_coefs[7]
+
+0		# SPK_Rx_EQ_coefs[8]
+0		# SPK_Rx_EQ_coefs[9]
+0		# SPK_Rx_EQ_coefs[10]
+0		# SPK_Rx_EQ_coefs[11]
+0		# SPK_Rx_EQ_coefs[12]
+0		# SPK_Rx_EQ_coefs[13]
+0		# SPK_Rx_EQ_coefs[14]
+0		# SPK_Rx_EQ_coefs[15]
+
+0		# SPK_Rx_EQ_coefs[16]
+0		# SPK_Rx_EQ_coefs[17]
+0		# SPK_Rx_EQ_coefs[18]
+0		# SPK_Rx_EQ_coefs[19]
+0		# SPK_Rx_EQ_coefs[20]
+0		# SPK_Rx_EQ_coefs[21]
+0		# SPK_Rx_EQ_coefs[22]
+0		# SPK_Rx_EQ_coefs[23]
+
+0		# SPK_Rx_EQ_coefs[24]
+0		# SPK_Rx_EQ_coefs[25]
+0		# SPK_Rx_EQ_coefs[26]
+0		# SPK_Rx_EQ_coefs[27]
+0		# SPK_Rx_EQ_coefs[28]
+0  		# SPK_Rx_EQ_coefs[29]
+0  	        # SPK_Rx_EQ_coefs[30]
+0  		# SPK_Rx_EQ_coefs[31]
+
+<NXP_BTH_REQ>		1
+4096		# BTH_Rx_EQ_coefs[0]
+0		# BTH_Rx_EQ_coefs[1]
+0		# BTH_Rx_EQ_coefs[2]
+0		# BTH_Rx_EQ_coefs[3]
+0		# BTH_Rx_EQ_coefs[4]
+0		# BTH_Rx_EQ_coefs[5]
+0		# BTH_Rx_EQ_coefs[6]
+0		# BTH_Rx_EQ_coefs[7]
+
+0		# BTH_Rx_EQ_coefs[8]
+0		# BTH_Rx_EQ_coefs[9]
+0		# BTH_Rx_EQ_coefs[10]
+0		# BTH_Rx_EQ_coefs[11]
+0		# BTH_Rx_EQ_coefs[12]
+0		# BTH_Rx_EQ_coefs[13]
+0		# BTH_Rx_EQ_coefs[14]
+0		# BTH_Rx_EQ_coefs[15]
+
+0		# BTH_Rx_EQ_coefs[16]
+0		# BTH_Rx_EQ_coefs[17]
+0		# BTH_Rx_EQ_coefs[18]
+0		# BTH_Rx_EQ_coefs[19]
+0		# BTH_Rx_EQ_coefs[20]
+0		# BTH_Rx_EQ_coefs[21]
+0		# BTH_Rx_EQ_coefs[22]
+0		# BTH_Rx_EQ_coefs[23]
+
+0		# BTH_Rx_EQ_coefs[24]
+0		# BTH_Rx_EQ_coefs[25]
+0		# BTH_Rx_EQ_coefs[26]
+0		# BTH_Rx_EQ_coefs[27]
+0		# BTH_Rx_EQ_coefs[28]
+0		# BTH_Rx_EQ_coefs[29]
+0		# BTH_Rx_EQ_coefs[30]
+0		# BTH_Rx_EQ_coefs[31]

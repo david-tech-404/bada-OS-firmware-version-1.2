@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget
+    id="SOALMENLENYAHOOSEARCH001"
+    modes="dock,application"
+    dockable="yes"
+    defaultmode="fullscreen"
+    version="0.08"
+    width="336"
+    height="94"
+    xmlns="http://www.w3.org/ns/widgets">
+    
+    <widgetname>Y! Search</widgetname>
+    <access network="true"/>
+    <description>
+        Y! Search
+    </description>
+    <icon src="icon.png">icon.png</icon>
+    <width>336</width>
+    <height>94</height>
+    <id>SOALMENLENYAHOOSEARCH001</id>
+    <version>0.08</version>
+    <title>Y! Search</title>
+    <content src="index.html"/> 
+</widget>
+
+
+

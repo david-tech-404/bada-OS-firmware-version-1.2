@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<widget
+    id="SOALMEULMUMOREWIDGET2001" 
+    modes="dock,application" 
+    dockable="yes" 
+    version="2.301" 
+    width="350" 
+    height="420" 
+    xmlns="http://www.w3.org/ns/widgets">
+    
+    <widgetname>MORE Widgets </widgetname>
+    <access network="true"/>
+    <description>MORE Widgets </description>
+    <icon src="icon.png">icon.png</icon>
+    <preview src="preview.png">preview.png</preview>
+    <width>350</width>
+    <height>420</height>
+    <id>SOALMEULMUMOREWIDGET2001</id>
+    <version>2.301</version>
+    <title>MORE Widgets </title>
+    <content src="index.html"/> 
+</widget>

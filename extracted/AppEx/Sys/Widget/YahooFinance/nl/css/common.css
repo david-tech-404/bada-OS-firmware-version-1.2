@@ -1,0 +1,10 @@
+@charset "utf-8";
+
+#main .btn1 { font-size: 28px; }
+#main .btn2 { font-size: 26px; }
+.popBtn div p { font-size:20px;}
+.popBtn div p { font-size:20px;}
+#volume { font-size:20px; }
+.chart .viewMid div.volume .txt { font-size:18px; }
+
+#networkerrorMsg { font-size: 19px; }

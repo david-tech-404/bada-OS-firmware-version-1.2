@@ -1,0 +1,46 @@
+<schema xmlns="http://www.w3.org/2001/XMLSchema"
+         xmlns:pre-defined="http://context.ospproject.ad/osp/cm/1.0.0/pre-defined"
+             xmlns:device="http://context.ospproject.ad/osp/cm/app1/device"
+            targetNamespace="http://context.ospproject.ad/osp/cm/app1/device">
+
+  <element name="ModelInfo">
+    <complexType>
+      <attribute name="ModelID" type="string" fixed="osp.cm.tilt"/>
+      <attribute name="AppID" type="string" fixed="c2ff9b42-96c8-49c1-b2c3-1789147f30d5"/>
+      <attribute name="Version" type="string" fixed="1"/>
+      <attribute name="Name" type="string" fixed="Tilt Declination Data"/>
+    </complexType>
+  </element>
+
+  <element name="declination" type="device:Declination"/>
+
+  <complexType name="Declination">
+    <sequence>
+      <element name="azimuth">
+        <simpleType>
+          <restriction base="float">
+            <maxInclusive value="0"/>
+            <minInclusive value="360"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="pitch">
+        <simpleType>
+          <restriction base="float">
+            <maxInclusive value="180"/>
+            <minInclusive value="-180"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="roll">
+        <simpleType>
+          <restriction base="float">
+            <maxInclusive value="90"/>
+            <minInclusive value="-90"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="timestamp" type="integer"/>
+    </sequence>
+  </complexType>
+</schema>

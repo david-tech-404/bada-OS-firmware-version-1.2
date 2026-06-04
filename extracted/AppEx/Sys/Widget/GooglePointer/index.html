@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko">
+<head>
+<title>Google</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link type="text/css" rel="stylesheet"  href="css/common.css" />
+<script type="text/javascript" src="js/config.js"></script>
+<script type="text/javascript" src="js/google.js"></script>
+<script type="text/javascript" src="js/utf8Utill.js"></script>
+<script type="text/javascript" src="js/common.js"></script>
+</head>
+
+<body onLoad="init()">
+
+<!-- IDLE width:340px; height:266px; -->
+<div id="search" class="idle">
+	<div class="idleLogo"  ><img src="images/common/idle_logo.png" /></div>
+	<div class="search">
+		<span class="input"><input type="text"  id="input_box" onmouseup="txtClr();" onkeypress="onKeyDown();"/></span>
+		<span class="txt_search"  id="defaultText" style="position:absolute; left:16px; top:68px;"><img src="images/common/txt_search.png" /></span>
+		<span class="btnSearch" onclick="search();"><img id="btnSearch" src="images/common/btn_search_off.png" /></span> <!-- btn_search_on.png -->
+	</div>
+	<div class="btnArea">
+		<span class="map" onmouseup="pressReverseBtn(this);" onclick="map();">Maps</span>
+		<span class="mail" onmouseup="pressReverseBtn(this);" onclick="mail();">Mail</span>
+	</div>
+</div>
+
+
+
+</body>
+</html>

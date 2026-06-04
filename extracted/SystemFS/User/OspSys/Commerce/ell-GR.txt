@@ -1,0 +1,26 @@
+﻿IDS_SAPPS_BODY_CREDIT_CARD
+Πιστωτική κάρτα
+IDS_SAPPS_BODY_EMAIL
+Email
+IDS_SAPPS_BODY_ID
+Αναγνωριστικό
+IDS_SAPPS_BODY_PASSWORD
+Κωδικός πρόσβασης
+IDS_SAPPS_BODY_PAYMENT_METHOD
+Μέθοδος πληρωμής
+IDS_SAPPS_BUTTON_CYBERCASH
+Ηλεκτρονική πληρωμή
+IDS_SAPPS_BUTTON_PREPAID_CARD 
+Προπληρωμένη κάρτα
+IDS_SAPPS_HEADER_PHONE_BILL
+Λογαριασμός τηλεφώνου
+IDS_SAPPS_POP_INVALID_EMAIL_ADDRESS
+Μη έγκυρη διεύθυνση email
+IDS_SAPPS_POP_INVALID_PASSWORD
+Λάθος κωδικός
+IDS_SAPPS_SK_CANCEL
+Άκυρο
+IDS_SAPPS_SK_OK
+OK
+IDS_SAPPS_SK3_PURCHASE
+Αγορά

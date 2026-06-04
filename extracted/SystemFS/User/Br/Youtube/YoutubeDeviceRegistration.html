@@ -1,0 +1,66 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<script type="text/javascript">
+		
+		var	request;
+		
+		function process()
+		{
+			var	url = "https://www.google.com/youtube/accounts/registerDevice";
+			var param = widget.youtube.getDeviceRegistrationParam();
+			openURL(url+"?"+param);
+		}		
+
+		function openURL( url )
+		{
+			if (window.ActiveXObject) {
+				try {
+					request = new ActiveXObject("Msxml2.XMLHTTP");
+				} catch(e) {
+					try {
+						request = new ActiveXObject("Microsoft.XMLHTTP");
+					} catch(e1) { 
+						request = null; 
+					}
+				}
+			} else if (window.XMLHttpRequest) {
+				request = new XMLHttpRequest();
+			} 
+			
+			if ( !request )
+				return;
+			
+			var param = widget.youtube.getDeviceRegistrationParam();
+			
+			request.onreadystatechange = handleResponse;
+			request.open( "POST", url );
+			request.send( param );
+		}	
+		
+		function handleResponse()
+		{
+			if ( request.readyState == 4 ) 
+			{
+				if ( request.status == 200 ) 
+				{
+					var keyDeviceID = "DeviceId=";
+					var keyDeviceKey = "DeviceKey=";
+					var str = request.responseText;
+					var strArray = str.split("\n");
+					var deviceId = strArray[0].substr(keyDeviceID.length);
+					var deviceKey = strArray[1].substr(keyDeviceKey.length);
+
+					widget.youtube.setDeviceRegistrationResult( deviceId, deviceKey );
+					
+					location.replace("./YoutubeStreaming.html");
+				} 
+			}
+		}		
+				
+	</script>	
+</head>
+
+<body onload="process();" >
+</body>
+</html>	

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<capability version="1.0">
+<camera_info name="WebCam Vista (VFW)" ver="1.0.1.6784" id="0">
+</camera_info>
+<range>
+<preview_resolution>
+<value resolution="176x144" fps="15"></value>
+<value resolution="320x240" fps="15"></value>
+<value resolution="352x288" fps="15"></value>
+<value resolution="592x480" fps="15"></value>
+<value resolution="640x480" fps="15"></value>
+<default resolution="320x240" fps="15"></default>
+</preview_resolution>
+<capture_resolution>
+<value resolution="176x144" superfine="1048571" fine="1060001" normal="2048571" ></value>
+<value resolution="320x240" superfine="1048572" fine="1060002" normal="2048572" ></value>
+<value resolution="640x480" superfine="1048573" fine="1060003" normal="2048573" ></value>
+<default resolution="640x480" superfine="1048574" fine="1060004" normal="2048574" ></default>
+</capture_resolution>
+<recording_resolution>
+<value resolution="176x144" fps="15"></value>
+<value resolution="320x240" fps="15"></value>
+<value resolution="640x480" fps="15"></value>
+<default resolution="320x240" fps="15"></default>
+</recording_resolution>
+<FPS>
+<value>5</value>
+<value>7</value>
+<value>10</value>
+<value>15</value>
+<default>15</default>
+</FPS>
+<preview_format>
+<type>RGB565</type>
+<type>YUV420</type>
+<default>RGB565</default>
+</preview_format>
+<capture_format>
+<type>JPEG</type>
+<type>RGB565</type>
+<default>JPEG</default>
+</capture_format>
+<recording_format>
+<type>RGB565</type>
+<type>YUV420</type>
+<default>YUV420</default>
+</recording_format>
+<focus>
+<default>none</default>
+</focus>
+<effect>
+<default>none</default>
+</effect>
+<effectshot>
+<default>none</default>
+</effectshot>
+<quality>
+<type>normal</type>
+<default>normal</default>
+</quality>
+<whitebalance>
+<default>none</default>
+</whitebalance>
+<aperture>
+<default>none</default>
+</aperture>
+<scenemode>
+<default>none</default>
+</scenemode>
+<metering>
+<default>none</default>
+</metering>
+<shutterspeed>
+<default>none</default>
+</shutterspeed>
+<iso>
+<default>none</default>
+</iso>
+<flash>
+<default>none</default>
+</flash>
+<saturationlevel>
+<type>none</type>
+<default>defaultval</default>
+</saturationlevel>
+<contrastlevel>
+<type>none</type>
+<default>defaultval</default>
+</contrastlevel>
+<sharpnesslevel>
+<type>none</type>
+<default>defaultval</default>
+</sharpnesslevel>
+<zoomtype>
+<default>none</default>
+</zoomtype>
+<scanlinedegree>
+<type>deg0</type>
+<default>deg0</default>
+</scanlinedegree>
+<captureinterval>
+<value>100</value>
+</captureinterval>
+<zoomlevel>
+<min>0</min>
+<max>0</max>
+<step>0</step>
+</zoomlevel>
+<blurlevel>
+<min>0</min>
+<max>0</max>
+<step>0</step>
+</blurlevel>
+</range>
+<feature>
+<WDR>
+<mode>unsupported</mode>
+</WDR>
+<antishake>
+<mode>unsupported</mode>
+</antishake>
+<zoom>
+<mode>unsupported</mode>
+</zoom>
+<facedetection>
+<mode>unsupported</mode>
+</facedetection>
+<objecttracking>
+<mode>unsupported</mode>
+</objecttracking>
+<continuousfocus>
+<mode>unsupported</mode>
+</continuousfocus>
+<blur>
+<mode>unsupported</mode>
+</blur>
+<autoiris>
+<mode>unsupported</mode>
+</autoiris>
+<contrast>
+<mode>supported</mode>
+</contrast>
+<saturation>
+<mode>unsupported</mode>
+</saturation>
+<sharpness>
+<mode>unsupported</mode>
+</sharpness>
+<exposure>
+<mode>unsupported</mode>
+</exposure>
+<brightness>
+<mode>supported</mode>
+</brightness>
+<nightmode>
+<mode>unsupported</mode>
+</nightmode>
+</feature>
+</capability>

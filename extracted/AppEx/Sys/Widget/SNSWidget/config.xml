@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<widget id="0x10000e97" version="0.15" height="564" width="455" xmlns="http://www.w3.org/ns/widgets">
+	<name xml:lang="ko">SNS 업데이트</name>
+	<name xml:lang="en">Feeds and Updates</name>
+	<name xml:lang="cs">Zdroje a aktualizace</name>
+	<name xml:lang="da">Feeds og opdateringer</name>
+	<name xml:lang="nl">Feeds en updates</name>
+	<name xml:lang="fi">Syötteet ja päivitykset</name>
+	<name xml:lang="fr">Flux et mises à jour</name>
+	<name xml:lang="de">Feeds und Aktualisierung</name>
+	<name xml:lang="el">Τροφοδοσίες και ενημέρωση</name>
+	<name xml:lang="hu">Információk és frissítések</name>
+	<name xml:lang="it">Notifiche e aggiornamenti</name>
+	<name xml:lang="no">Feeder og oppdateringer</name>
+	<name xml:lang="pl">Kanały i aktualizacja</name>
+	<name xml:lang="pt">Feeds e actualizações</name>
+	<name xml:lang="sk">Informačné kanály a aktualizácie</name>
+	<name xml:lang="es">Noticias y actualizaciones</name>
+	<name xml:lang="sv">Feeds och uppdateringar</name>
+	<name xml:lang="tr">Kaynaklar ve güncellemeler</name>
+	<name xml:lang="ga">Fothaí agus nuashonruithe</name>
+	<name>Feeds and Updates</name>
+	<title>Feeds and Updates</title>
+	<description>Feeds and Updates</description>
+	<icon src="icon.png"></icon>
+	<content src="index.html"/>
+	<access network="true"></access>
+</widget>

@@ -1,0 +1,13 @@
+Count = 1
+MidletName = Vodafone live!
+ClassName = ODPStub
+Connect = -1
+Folder = 0
+Silent = 0
+BufferPlay = 0
+MusicApps = 0
+Platform = 0
+PauseApp = 0
+ResumePopup = 1
+SubLcd = 0
+NoSilentPopup = 1

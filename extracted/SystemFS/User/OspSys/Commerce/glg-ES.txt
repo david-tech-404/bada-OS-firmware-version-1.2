@@ -1,0 +1,26 @@
+﻿IDS_SAPPS_BODY_CREDIT_CARD
+Tarxeta de crédito
+IDS_SAPPS_BODY_EMAIL
+Correo electrónico
+IDS_SAPPS_BODY_ID
+ID
+IDS_SAPPS_BODY_PASSWORD
+Contrasinal
+IDS_SAPPS_BODY_PAYMENT_METHOD
+Método de pago
+IDS_SAPPS_BUTTON_CYBERCASH
+Ciberdiñeiro
+IDS_SAPPS_BUTTON_PREPAID_CARD 
+Tarxeta prepago
+IDS_SAPPS_HEADER_PHONE_BILL
+Factura de teléfono
+IDS_SAPPS_POP_INVALID_EMAIL_ADDRESS
+Enderezo de correo electrónico non válido
+IDS_SAPPS_POP_INVALID_PASSWORD
+Contrasinal incorrecto
+IDS_SAPPS_SK_CANCEL
+Cancelar
+IDS_SAPPS_SK_OK
+Aceptar
+IDS_SAPPS_SK3_PURCHASE
+Compra

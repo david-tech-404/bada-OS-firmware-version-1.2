@@ -1,0 +1,35 @@
+@charset "utf-8";
+
+/*
+Samsung network publishing Team
+Author : Heejin Park 100208
+*/
+
+
+
+html, body, div, span, applet, object, iframe,h1, h2, h3, h4, h5, h6, p, blockquote, pre,a, abbr, acronym, address, big, cite, code,del, dfn, em, font, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,b, u, i, center,dl, dt, dd, ol, ul, li,fieldset, form, label, legend,table, caption, tbody, tfoot, thead, tr, th, td, input { margin: 0; padding: 0; border: 0; background: transparent; }
+body, input { font-family:GP_Latin; font-weight:normal; }
+p, li, ul, ol, dl { margin:0; padding:0; }
+ol, ul, dl { list-style: none; }
+table { border-collapse: collapse; border-spacing: 0;}
+em { font-style:normal; }
+input { border:none;}
+
+
+/* idle */
+.idle { position: relative; width: 341px; height: 226px; background: url('../images/common/idle_bg.png') no-repeat 0 0; overflow: hidden;}
+.idleLogo { text-align: center; width: 337px;padding: 6px 0 3px 0;}
+
+.search {width: 337px; height:72px;}
+.search span {float: left;  margin-top: 5px;}
+.search .input { width: 269px; height: 60px; margin-left: 8px; background: url('../images/common/bg_input_search.png') no-repeat 0 0;}
+.search .input input {width: 254px; height: 39px; font-size: 27px;line-height: 39px; color: #fff; padding: 0 3px; margin: 10px 0 0 4px;}
+.search .btnSearch {width: 54px; height: 60px; margin-left: 2px;}
+
+.btnArea {clear: both; width: 337px; height: 94px; margin-left: 6px;}
+.btnArea span {float: left; width: 164px; height: 94px; font-size: 22px; color: #fff; text-align: center; line-height: 142px;}
+.btnArea .map {background: url('../images/common/btn_map_off.png') no-repeat;}
+.btnArea .mail {background: url('../images/common/btn_mail_off.png') no-repeat;  margin-left: 1px;}
+.btnArea .map.on {background: url('../images/common/btn_map_on.png') no-repeat; color: #575757;}
+.btnArea .mail.on {background: url('../images/common/btn_mail_on.png') no-repeat; color: #575757; }

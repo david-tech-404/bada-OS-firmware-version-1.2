@@ -1,0 +1,8 @@
+<!-- Kastor OpenGL|ES 2.x default shaders -->
+<shader>
+  <subshader type="solidvertex" format="0x8C0A"  src="solid.vertex.bin"/>
+  <subshader type="solidfragment" format="0x8C0A" src="solid.fragment.bin"/>
+  <subshader type="imagevertex" format="0x8C0A"  src="image.vertex.bin"/>
+  <subshader type="imagefragment"  format="0x8C0A" src="image.fragment.bin"/>
+  <subshader type="a8fragment" format="0x8C0A"   src="a8.bin"/>
+</shader>

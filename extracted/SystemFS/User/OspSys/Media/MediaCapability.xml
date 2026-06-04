@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<MediaCapability version="1.0">
+  <AudioIn>
+    <SampleRate>
+      <value>8000</value>
+      <value>11025</value>
+      <value>22050</value>
+      <value>32000</value>
+      <value>44100</value>
+      <value>48000</value>
+    </SampleRate>
+	  <SampleType>
+		  <value>PCM_U8</value>
+		  <value>PCM_S16_LE</value>
+	  </SampleType>
+  </AudioIn>
+
+  <AudioOut>
+    <CountMax>64</CountMax>
+    <SampleRate>
+      <value>8000</value>
+      <value>11025</value>
+      <value>22050</value>
+      <value>32000</value>
+      <value>44100</value>
+      <value>48000</value>
+    </SampleRate>
+    <SampleType>
+		  <value>PCM_U8</value>
+		  <value>PCM_S16_LE</value>
+	  </SampleType>
+  </AudioOut>
+
+  <AudioRecorder>
+    <Format>
+      <value>AMR</value>
+      <value>WAV</value>
+    </Format>    
+  </AudioRecorder>
+
+  <Camera>  
+    <Primary>
+     
+      <Direction>Back</Direction>     
+
+      <Rotation>90</Rotation>
+
+      <SupportBrightness>true</SupportBrightness>
+      <SupportContrast>true</SupportContrast>
+      <SupportExposure>true</SupportExposure>
+
+      <ZoomType>
+        <value>DIGITAL</value>
+      </ZoomType>
+      
+    </Primary>
+
+    <Secondary>
+      <Direction>Front</Direction>
+
+      <Rotation>0</Rotation>
+
+      <SupportBrightness>false</SupportBrightness>
+      <SupportContrast>false</SupportContrast>
+      <SupportExposure>false</SupportExposure>
+
+    </Secondary>
+  </Camera>
+
+  <Player>
+    <AudioCodec>
+      <value>MP3</value>
+      <value>AAC</value>
+      <value>AAC+</value>
+      <value>EAAC+</value>
+      <value>AMR-NB</value>
+      <value>WMA</value>
+      <value>MIDI</value>
+      <value>PCM</value>
+    </AudioCodec>
+    <CountMax>10</CountMax>
+    <Protocol>
+      <value>RTSP</value>
+      <value>HTTP</value>
+    </Protocol>
+    <VideoCodec>
+      <value>MPEG4</value>
+      <value>H.263</value>
+      <value>H.264</value>
+      <value>VC-1</value>
+    </VideoCodec>
+    <VideoHeight>1280</VideoHeight>
+    <VideoWidth>720</VideoWidth>
+  </Player>
+
+  <VideoRecorder>
+    <AudioCodec>
+      <value>AMR</value>
+    </AudioCodec>
+    
+    <Format>
+      <value>MP4</value>
+      <value>3GP</value>
+    </Format>
+
+    <VideoCodec>
+      <value>MPEG4SP</value>
+      <value>H.263</value>
+    </VideoCodec>
+  </VideoRecorder>
+
+</MediaCapability>

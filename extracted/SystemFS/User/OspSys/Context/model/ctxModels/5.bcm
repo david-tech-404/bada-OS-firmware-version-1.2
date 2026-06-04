@@ -1,0 +1,196 @@
+osp.cm.weather bf0246c0-1420-11de-8c30-0800200c9a66
+1
+12
+Weather Data
+0
+http://context.ospproject.ad/osp/cm/app1/device
+3
+(null) http://www.w3.org/2001/XMLSchema
+pre-defined http://context.ospproject.ad/osp/cm/1.0.0/pre-defined
+device http://context.ospproject.ad/osp/cm/app1/device
+0
+1
+osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo weatherInfo
+21
+weatherInfo.location osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo location_3 3 64
+weatherInfo.weatherIcon osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo weatherIcon_2 0 0
+weatherInfo.temperature osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo temperature_0 0 0
+weatherInfo.temperatureFeelLike osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo temperatureFeelLike_14 2 0
+weatherInfo.dewPoint osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo dewPoint_13 0 0
+weatherInfo.humidity osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo humidity_1 0 0
+weatherInfo.pressure osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo pressure_7 2 0
+weatherInfo.windSpeed osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo windSpeed_5 0 0
+weatherInfo.windDirection osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo windDirection_6 3 64
+weatherInfo.date osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo date_4 3 64
+weatherInfo.pressureCondition osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo pressureCondition_8 3 64
+weatherInfo.uvIndex osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo uvIndex_9 0 0
+weatherInfo.uvCondition osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo uvCondition_10 3 64
+weatherInfo.maxTemperature osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo maxTemperature_11 0 0
+weatherInfo.minTemperature osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo minTemperature_12 0 0
+weatherInfo.sunriseTime osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo sunriseTime_15 3 64
+weatherInfo.sunsetTime osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo sunsetTime_16 3 64
+weatherInfo.moonIcon osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo moonIcon_17 0 0
+weatherInfo.weatherText osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo weatherText_18 3 64
+weatherInfo.updateTime osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo updateTime_19 3 64
+weatherInfo.timestamp osp_cm_weather_bf0246c0_1420_11de_8c30_0800200c9a66_weatherInfo timestamp_20 0 0
+22
+weatherInfo 10
+WeatherInfo http://context.ospproject.ad/osp/cm/app1/device
+0
+0
+21
+location
+weatherIcon
+temperature
+temperatureFeelLike
+dewPoint
+humidity
+pressure
+windSpeed
+windDirection
+date
+pressureCondition
+uvIndex
+uvCondition
+maxTemperature
+minTemperature
+sunriseTime
+sunsetTime
+moonIcon
+weatherText
+updateTime
+timestamp
+location 3
+1
+weatherInfo
+1
+0 64
+0
+weatherIcon 0
+1
+weatherInfo
+2
+6 47
+8 0
+0
+temperature 1
+1
+weatherInfo
+0
+0
+temperatureFeelLike 1
+1
+weatherInfo
+2
+6 100
+8 0
+0
+dewPoint 1
+1
+weatherInfo
+2
+6 100
+8 -100
+0
+humidity 1
+1
+weatherInfo
+2
+6 100
+8 0
+0
+pressure 1
+1
+weatherInfo
+2
+6 100
+8 0
+0
+windSpeed 1
+1
+weatherInfo
+2
+6 100
+8 0
+0
+windDirection 3
+1
+weatherInfo
+1
+0 64
+0
+date 3
+1
+weatherInfo
+1
+0 64
+0
+pressureCondition 3
+1
+weatherInfo
+1
+0 64
+0
+uvIndex 0
+1
+weatherInfo
+2
+6 100
+8 0
+0
+uvCondition 3
+1
+weatherInfo
+1
+0 64
+0
+maxTemperature 1
+1
+weatherInfo
+2
+6 100
+8 -100
+0
+minTemperature 1
+1
+weatherInfo
+2
+6 100
+8 -100
+0
+sunriseTime 3
+1
+weatherInfo
+1
+0 64
+0
+sunsetTime 3
+1
+weatherInfo
+1
+0 64
+0
+moonIcon 0
+1
+weatherInfo
+2
+6 100
+8 0
+0
+weatherText 3
+1
+weatherInfo
+1
+0 64
+0
+updateTime 3
+1
+weatherInfo
+1
+0 64
+0
+timestamp 0
+1
+weatherInfo
+0
+0

@@ -1,0 +1,32 @@
+MIDlet-Name: TetrisRefresh
+MIDlet-Version: 7.9.2
+MIDlet-Vendor: Electronic Arts, Inc.
+MIDlet-Icon: icon.png
+MIDlet-Jar-URL: TetrisRefresh.jar
+MIDlet-Jar-Size: 852704
+MIDlet-Data-Size: 2048
+MIDlet-1: TetrisRefresh, /icon.png, Tetris
+MIDxlet-Network: N
+MIDlet-Permissions: javax.wireless.messaging.sms.send,javax.microedition.io.Connector.sms
+MIDlet-Description: Tetris by Electronic Arts, Inc.
+JAMDAT-BUILD: 0.98.76.deenesfritpttrru.saLoire
+PLATFORM: GSM_EUROPE
+SERIAL: A13611778071TetrisRefreshELTTE3
+Content-Folder: Games
+Version-Tag: 0
+Browser-Launch-Enabled: 1
+MIDlet-Touch-Support: true
+MIDlet-Scaleup-Support: false
+MAXSMSSEND: 2
+EXPIREDATE: 2014-12-30
+MULTI: true
+NUMPAD: true
+MVIBRATE: true
+VIBRATIONTIME: 100
+TNBVERSION: 7.10.1_UI2.0
+TOUCHSCREEN: true
+SFCLOGO: false
+Splash-Screen-Image: /splash.png
+RETURNGSM: GSM_AFRICA-GSM_MDASIA
+OPTIMIZELIB: true
+SCROLLSPEED: 9

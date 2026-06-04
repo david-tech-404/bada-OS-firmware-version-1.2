@@ -1,0 +1,188 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
+<head>
+<title>Daily briefing</title>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" href="css/common.css" media="screen,print" />
+<link rel="stylesheet" type="text/css" href="css/popup.css" />
+
+<script type="text/javascript" src="js/common.js"></script>
+<script type="text/javascript" src="js/config.js"></script>
+<script type="text/javascript" src="js/httpRequest.js"></script>
+<script type="text/javascript" src="js/navi.js"></script>
+<script type="text/javascript" src="js/message.js"></script>
+<script type="text/javascript" src="js/dateFormat.js"></script>
+<script type="text/javascript" src="js/user.js"></script>
+<script type="text/javascript" src="js/bondiApi.js"></script>
+<script type="text/javascript" src="js/responseDate.js"></script>
+<script type="text/javascript" src="js/cookie.js"></script>
+<script type="text/javascript" src="js/chart.js"></script>
+<script type="text/javascript" src="js/domTools.js"></script>
+
+</head>
+
+<body onload="pageInit();">
+
+<div class="infoalarm">
+
+    <div class="idle_blank" id="idleRefreshBg" style="display:none;position:absolute;z-index:9999"></div><!-- z-index 변경 : 100205 -->
+
+    <div class="idle" id="idle" style="display:none;">
+    	 <span class="btn_setting"><img src="images/common/btn_setting_off.png" onmouseup="pressReverseBtn(this);" onclick="goDailyApp('setting_0')" /></span>
+        <span class="btn_refresh"><img src="images/common/btn_refresh_off.png" onmouseup="pressReverseBtn(this);" onclick="idleStopLoad();" /></span>
+        <div class="top">
+        <p><script>document.write(GetMessage("Daily briefing"));</script></p>
+
+        </div>
+        <div class="content">
+            <!-- Content Start -->
+            <div class="first aw">
+                <div class="logo"><img src="images/common/logo_aw.png" /></div>
+                <div class="date" id="idleUpdateTime"></div>
+                <dl id="con_div_1" onclick="return;">
+                    <dt id="idleWeather"></dt>
+                    <dd class="cel" id="unit_type"> <!-- 화씨 class="fah" -->
+                        <p id="idleCityName">&nbsp;</p>
+						<div class="high"><span id="highInfo"></span></div>
+                        <span class="line"><img src="images/common/line2.png" /></span>
+                        <div class="low"><span id="lowInfo"></span></div>
+						<div class="current" id="currInfo"></div><!-- 추가 100211 -->
+                    </dd>                    
+                </dl>
+                <div class="NoData" id="message_div_1" style="display:block">
+                    <table onclick="goDailyApp('weathersearch');"><tr><td><script>document.write(GetMessage("No city selected."));</script></td></tr></table>
+                </div>
+                <div class="networkError" id="error_div_1" style="display:none">
+                    <table onclick="goDailyApp('weathersearch');"><tr><td><script>document.write(GetMessage("Network connection error."));</script></td></tr></table>
+                </div>
+    
+            </div>
+    
+            <div class="second yf" id="financeArea">
+                <div class="logo" id="yahoo_logo"><img src="images/common/logo_yf.png" /></div>
+                <div class="date" id="idleUpdateTimeYah"></div>
+    
+                <dl class="up" id="con_div_2" onclick="return;">  <!-- up / down /equal -->
+                
+                </dl>
+                <!-- Equal 일경우 &nbsp; 사용해서 공백 매꿔주세요
+                <dl class="equal">
+                    <dt>&nbsp;</dt>
+                    <dd>
+                        <p>&nbsp;</p>
+                        <span>&nbsp;</span>
+                    </dd>
+                </dl> -->
+    
+                <div class="networkError" style="display:none" id="error_div_2">
+                    <table onclick="goDailyApp('stocksearch');"><tr><td><script>document.write(GetMessage("Network connection error."));</script></td></tr></table>
+                </div>
+    
+                <div class="NoData" style="display:block" id="message_div_2">
+                    <table onclick="goDailyApp('stocksearch');"><tr><td><script>document.write(GetMessage("No items selected."));</script></td></tr></table>
+                </div>
+    
+                <div class="quote" id="quotesInfo" onmouseup="pressReverseBtn(this);" style="display:none;" onclick="goQuotesInfo();"><script>document.write(GetMessage("Quotes delayed."));</script></div>
+            </div>
+    
+            <div class="third ap" id="apArea">
+                <div class="logo" id="ap_logo"><img src="images/common/logo_ap.png" /></div>
+                <div class="date" id="idleUpdateTimeAp"></div>
+                <dl id="con_div_3">
+                	<!-- div id="test_cnt" style="color:#fff;"></div-->
+                    <!-- dt id="news_image" sytle="display:none;"></dt-->
+                    <dd id="ap_dd">
+                    </dd>
+                </dl>
+    
+                <div class="networkError" style="display:none" id="error_div_3">
+                    <table onclick="goDailyApp('news_0');"><tr><td><script>document.write(GetMessage("Network connection error."));</script></td></tr></table>
+                </div>
+    
+                <div class="NoData" style="display:block" id="message_div_3">
+                    <table onclick="goDailyApp('news_0');"><tr><td><script>document.write(GetMessage("No data"));</script></td></tr></table>
+                </div>
+    
+            </div>
+            <div class="fourth schedule" onclick="openDeviceApp();" id="scheduleArea">
+                <span class="ic_sched"></span>
+                <div  class="data" id="scheduleContent"></div>
+    
+                <div class="NoData2" style="display:block" id="message_div_4">
+                    <table><tr><td><script>document.write(GetMessage("No schedules"));</script></td></tr></table>
+                </div>
+            </div>
+    
+            <!-- Content End -->
+        </div>
+    </div>
+ 
+    <!-- width:450px; height:532px; -->
+    <div class="loading" id="idleRefresh" style="display:none;position:absolute;z-index:50"><img id="loadingImg" src="images/common/widget_info_alarm_loading_connect_01.png"></div>
+
+</div>
+
+<!-- blackLayer  -->
+<div id="refreshBg" class="blackLayer" style="display: none; position: absolute;">&nbsp;</div>
+
+<!-- idleBlankLayer  -->
+<div id="idleRefreshBg" class="idleBlankLayer" style="display: none; position: absolute;">&nbsp;</div>
+
+
+
+<!-- refresh popup -->
+   <div class="popup" id="refresh">
+       <table class="popTxt1">
+       <tr><td id="pop_refresh_txt"><img src="images/popup/ic_refresh.gif" /><script>document.write(GetMessage("Refreshing"));</script></td></tr>
+       </table>
+       <div class="popBtn2">
+           <div onmouseup="pressReverseBtn(this)" onclick="goCancel();"><p id="pop_refresh_cancel"><script>document.write(GetMessage("Cancel"));</script></p></div>
+       </div>
+   </div>
+
+<!-- network error popup -->
+<div class="popup" id="networkerror">
+    <table class="popTxt1">
+    <tr><td id="networkerrorMsg"><script>document.write(GetMessage("Network connection error."));</script></td></tr>
+    </table>
+    <div class="popBtn1">
+        <div onmouseup="pressReverseBtn(this)" onclick="retry();"><p id="pop_neterror_retry"><script>document.write(GetMessage("Retry"));</script></p></div>
+        <div onmouseup="pressReverseBtn(this)" onclick="goCancelNetWorkError();"><p id="pop_neterror_cancel"><script>document.write(GetMessage("Cancel"));</script></p></div>
+    </div>
+</div>
+
+<div class="popup" id="accnetworkerror">
+    <table class="popTxt1">
+    <tr><td id="accMsg"><script>document.write(GetMessage("Network connection error."));</script></td></tr>
+    </table>
+    <div class="popBtn1">
+        <div onmouseup="pressReverseBtn(this)" onclick="accRetry();" style="display: none;"><p id="pop_neterror_retry"><script>document.write(GetMessage("Retry"));</script></p></div>
+        <div onmouseup="pressReverseBtn(this)" onclick="hideRefreshOrNetworkError('accnetworkerror');" style="display: none;"><p id="pop_neterror_cancel"><script>document.write(GetMessage("Cancel"));</script></p></div>
+    </div>
+</div>
+
+<!-- access error popup -->
+<div class="popup" id="accesserror" style="z-index:99999;">
+    <table class="popTxt1">
+    <tr><td id = "pop_accesserror_txt"><script>document.write(GetMessage("msg accesserror"));</script></td></tr>
+    </table>
+    <div class="popBtn">
+        <div onmouseup="pressReverseBtn(this)" onclick="goCancelAccessError();"><p><script>document.write(GetMessage("OK"));</script></p></div>
+    </div>
+</div>
+
+
+<!-- message popup -->
+<div class="popup" id="messagePopup">
+    <table class="popTxt2">
+        <tr><td id="messagePopupText"><script>document.write(GetMessage("Changed."));</script></td></tr>
+    </table>
+</div>
+
+<!--  블랙 레이어 Loading-->
+<div id="blankLayer"></div>
+   
+
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+
+
+
+<schema xmlns="http://www.w3.org/2001/XMLSchema"
+         xmlns:pre-defined="http://context.ospproject.ad/osp/cm/1.0.0/pre-defined"
+             xmlns:device="http://context.ospproject.ad/osp/cm/app1/device"
+            targetNamespace="http://context.ospproject.ad/osp/cm/app1/device">
+
+  <element name="ModelInfo">
+    <complexType>
+      <attribute name="ModelID" type="string" fixed="osp.cm.magnetic"/>
+      <attribute name="AppID" type="string" fixed="b54adc00-67f9-11d9-9669-0800200c9a66"/>
+      <attribute name="Version" type="string" fixed="1"/>
+      <attribute name="Name" type="string" fixed="Magnetic Field Data"/>
+    </complexType>
+  </element>
+
+  <element name="magneticField" type="device:MagneticField"/>
+
+  <complexType name="MagneticField">
+    <sequence>
+      <element name="x">
+        <simpleType>
+          <restriction base="float">
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="y">
+        <simpleType>
+          <restriction base="float">
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="z">
+        <simpleType>
+          <restriction base="float">
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="timestamp" type="integer"/>
+    </sequence>
+  </complexType>
+</schema>

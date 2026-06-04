@@ -1,0 +1,42 @@
+<security>
+ <protectionDomain name='defaultDomain' identifier='1'>
+  <certificate name='cert1'>MIICqzCCAhQCCQDpSdwZT2ZgZTANBgkqhkiG9w0BAQUFADCBmTELMAkGA1UEBhMCSlAxDjAMBgNVBAgTBVRva3lvMRAwDgYDVQQHEwdDaGl5b2RhMRcwFQYDVQQKEw5BQ0NFU1MgQ08uLExURDEMMAoGA1UECxQDUiZEMRowGAYDVQQDExFhaXNzLmFjY2Vzcy5jby5qcDElMCMGCSqGSIb3DQEJARYWeWFzdUBhaXNzLmFjY2Vzcy5jby5qcDAeFw0wODAyMDQwOTM2NDFaFw0xODAyMDEwOTM2NDFaMIGZMQswCQYDVQQGEwJKUDEOMAwGA1UECBMFVG9reW8xEDAOBgNVBAcTB0NoaXlvZGExFzAVBgNVBAoTDkFDQ0VTUyBDTy4sTFREMQwwCgYDVQQLFANSJkQxGjAYBgNVBAMTEWFpc3MuYWNjZXNzLmNvLmpwMSUwIwYJKoZIhvcNAQkBFhZ5YXN1QGFpc3MuYWNjZXNzLmNvLmpwMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCg6BxzIoa5W+9P5SbE372G1xhUEG55QNVrA2pWaOcm+WqNIdEv4XS62P+c3LPqcE+im0XHtgmqFZLdewKUw8dD9v3jifyVRg17GRFRr1lgEHLOvQiu1hoO/Jxz86qy71vq4J9mtpoxoE4tWfMZfmrFfZHnTE+oWtIKWGDG1Gh2jQIDAQABMA0GCSqGSIb3DQEBBQUAA4GBAGB95BR8KOEXrRI7ZRzf0SJaLELzEa9+uFvbd0NLZE+w/26JExnX8R/DKw2rMTmk4j+FKU15ImXKcIsHqpFD3VUC1aCfiztU6la0j791oyT+geYsuDhzlhJAjeVNPUTJFo2ZOMjS3u1lkJCz5t0uVLWw3skDFBLHCIwQBfi5cqOm</certificate>
+ </protectionDomain>
+ <protectionDomain name='dummyDomain' identifier='0'>
+  <certificate name='cert0'>MIIDLjCCApegAwIBAgIJAPKr5o7QXj0bMA0GCSqGSIb3DQEBBQUAMG4xCzAJBgNVBAYTAkpQMQ4wDAYDVQQIEwVUb2t5bzETMBEGA1UEBxMKQ2hpeW9kYS1rdTEZMBcGA1UEChMQQUNDRVNTIENPLiwgTFRELjEfMB0GA1UECxQWUmVzZWFyY2ggJiBEZXZlbG9wbWVudDAeFw0wODAyMDUxMzQxMjlaFw0xODAyMDIxMzQxMjlaMG4xCzAJBgNVBAYTAkpQMQ4wDAYDVQQIEwVUb2t5bzETMBEGA1UEBxMKQ2hpeW9kYS1rdTEZMBcGA1UEChMQQUNDRVNTIENPLiwgTFRELjEfMB0GA1UECxQWUmVzZWFyY2ggJiBEZXZlbG9wbWVudDCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEAxsKqlPiZMTSotfcz9/Dlw9ICYyp4kQ/opSMdKnFNVK4+nOYAcjdt0JZuQnfqcGlwJIqi5DOiSeElqufD2Qi0JhlTIzHzUL+38i1rlySoHinEyy2Hz3qBAfASqWgU2l2sqPnP3swnRKmOrJSBXQEvAHf3kf78nzofJQGqx+rajqUCAwEAAaOB0zCB0DAdBgNVHQ4EFgQUWdz6rpY6uKSBOD60sspQj1uQJeMwgaAGA1UdIwSBmDCBlYAUWdz6rpY6uKSBOD60sspQj1uQJeOhcqRwMG4xCzAJBgNVBAYTAkpQMQ4wDAYDVQQIEwVUb2t5bzETMBEGA1UEBxMKQ2hpeW9kYS1rdTEZMBcGA1UEChMQQUNDRVNTIENPLiwgTFRELjEfMB0GA1UECxQWUmVzZWFyY2ggJiBEZXZlbG9wbWVudIIJAPKr5o7QXj0bMAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEFBQADgYEAtDWR3MigXBDgv3aeEnf8mu8IlHXh/WHP4k0smUaY6jr4zWKNrjh1Jt5gDn+9unWeUUWH7TqICH+mSOqR0Uo+ej2SijRK2AL/EUXx9ftJ98m3fmmqFPGGsoh/s9UIB+JDsJVkONSceGq3qaJNGU5wic5AgzRguJ3DwtHqyYxaY9o=</certificate>
+ </protectionDomain>
+ 
+ <functionGroup name='sysInfo' permission='allow'>
+  <javascript class='SysInfo' />
+  <javascript class='SysInfoNetwork' /> 
+  <javascript class='SysInfoSIM' />   
+ </functionGroup>
+ <functionGroup name='call' permission='allow'>
+  <javascript class='Call' />
+ </functionGroup>
+  <functionGroup name='window' permission='allow'>
+  <javascript class='Window' />
+ </functionGroup>
+   <functionGroup name='error' permission='allow'>
+  <javascript class='Error' />
+ </functionGroup>
+  <functionGroup name='application' permission='allow'>
+  <javascript class='Application' />
+ </functionGroup>
+ 
+ <policy protectionDomain='defaultDomain'>
+  <functionGroup name='sysInfo' permission='allow' />
+ </policy> 
+ <policy protectionDomain='defaultDomain'>
+  <functionGroup name='call' permission='allow' />
+ </policy> 
+ <policy protectionDomain='defaultDomain'>
+  <functionGroup name='window' permission='allow' />
+ </policy> 
+ <policy protectionDomain='defaultDomain'>
+  <functionGroup name='error' permission='allow' />
+ </policy> 
+ <policy protectionDomain='defaultDomain'>
+  <functionGroup name='application' permission='allow' />
+ </policy>  
+</security>

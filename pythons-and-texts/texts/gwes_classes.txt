@@ -1,0 +1,103 @@
+Clases GWES unicas: 101
+
+GWES::CAppConfirmMode
+GWES::CAppContext
+GWES::CAppHInstanceMgr
+GWES::CAppHInstanceMgrImpL
+GWES::CAppInstanceStub
+GWES::CAppMainContext
+GWES::CAppMgr
+GWES::CAppMgrImpL
+GWES::CAppMgrPlusStub
+GWES::CAppMutexMgr
+GWES::CAppScenarioStub
+GWES::CAppSubContext
+GWES::CClassFactory
+GWES::CLinkedList<GWES
+GWES::CListIterator<GWES
+GWES::CListNode<GWES
+GWES::CMainWindow
+GWES::CPtr<GWES
+GWES::CPtrCheckingPolicyAssertCheck<GWES
+GWES::CPtrOwnershipPolicyRefCounted<GWES
+GWES::CPtrStoragePolicyDefault<GWES
+GWES::CReverseListIterator<GWES
+GWES::CRootWindow
+GWES::CServer
+GWES::CWinDebugParam
+GWES::CWinHandleGenerator
+GWES::CWinMgr
+GWES::CWinMgrImpl
+GWES::CWinStub
+GWES::CWindow
+GWES::CWmFocusEventAdaptor
+GWES::CWmFocusListener
+GWES::CWmKeyEventAdaptor
+GWES::CWmKeyListener
+GWES::CWmListBase
+GWES::CWmListItem
+GWES::CWmListObject
+GWES::CWmListener
+GWES::CWmTouchEventAdaptor
+GWES::CWmTouchListener
+GWES::CWmUtility
+GWES::CWmWindow
+GWES::CWmWindowEventAdaptor
+GWES::CWmWindowListener
+GWES::CWmWindowManager
+GWES::CWmWindowProc
+GWES::CWsTimerAdaptor
+GWES::MessageWithReply<Tuple0, Tuple0>
+GWES::MessageWithReply<Tuple0, Tuple1<int&> >
+GWES::MessageWithReply<Tuple1<AmAppID>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple1<WmScreen>, Tuple1<WmWindowS&> >
+GWES::MessageWithReply<Tuple1<char const*>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple1<int>, Tuple1<AmAppID&> >
+GWES::MessageWithReply<Tuple1<int>, Tuple1<AmAppShowState&> >
+GWES::MessageWithReply<Tuple1<int>, Tuple1<AmAppType&> >
+GWES::MessageWithReply<Tuple1<int>, Tuple1<AmConfirmPopupButtonStyle&> >
+GWES::MessageWithReply<Tuple1<int>, Tuple1<char const*&> >
+GWES::MessageWithReply<Tuple1<int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple1<int>, Tuple1<tagWMBITMAP*&> >
+GWES::MessageWithReply<Tuple1<int>, Tuple1<unsigned short*&> >
+GWES::MessageWithReply<Tuple1<int>, Tuple2<AmNotifyInfo*&, int&> >
+GWES::MessageWithReply<Tuple1<int>, Tuple2<void*&, int&> >
+GWES::MessageWithReply<Tuple1<unsigned short>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple1<unsigned short>, Tuple1<unsigned short&> >
+GWES::MessageWithReply<Tuple2<AmAppID, int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple2<WmWindowS*, WmScreen>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple2<int, AmConfirmPopupButtonStyle>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple2<int, AmNotifyPriority>, Tuple2<AmNotifyState&, int&> >
+GWES::MessageWithReply<Tuple2<int, WmScreen>, Tuple1<WmWindowS&> >
+GWES::MessageWithReply<Tuple2<int, WmScreen>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple2<int, int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple2<int, int>, Tuple2<int&, int&> >
+GWES::MessageWithReply<Tuple2<int, unsigned short*>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple2<int, void*>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple2<unsigned short, unsigned short>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple3<AmAppID, WmEvent, int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple3<int, WmEvent, int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple3<int, WmScreen, WmWinDebugParam*>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple3<int, WmScreen, int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple3<int, int, int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple3<int, tagWMBITMAP*, int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple4<AmAppID, int, int, int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple4<AmAppID, int, tagWMBITMAP*, int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple4<int, int, int, int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple4<int, int, tagWMBITMAP*, int>, Tuple1<int&> >
+GWES::MessageWithReply<Tuple6<int, unsigned int, unsigned long, unsigned long, unsigned long, void*>, Tuple1<int&> >
+GWES::PrintAppCallback(unsigned long)
+GWES::WmGetWinMgr(WmScreen)
+GWES::WmGrpDirectScreen
+GWES::WmGrpDirectScreenMgr
+GWES::__CWinDebug
+GWES::__CWinMgr
+GWES::__WmCreateWinMgr(WmScreen)
+GWES::__WmDestroyWinMgr(WmScreen)
+GWES::__WmWinServerSetHistoryInfo(GWES
+GWES::__rw_list_iter<GWES
+GWES::__rw_new_capacity<std
+GWES::list<GWES
+GWES::operator!=(GWES
+GWES::operator!=<std
+GWES::reverse_iterator<std

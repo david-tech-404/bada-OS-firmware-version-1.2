@@ -1,0 +1,37 @@
+<schema xmlns="http://www.w3.org/2001/XMLSchema"
+         xmlns:pre-defined="http://context.ospproject.ad/osp/cm/1.0.0/pre-defined"
+             xmlns:device="http://context.ospproject.ad/osp/cm/app1/device"
+            targetNamespace="http://context.ospproject.ad/osp/cm/app1/device">
+
+  <element name="ModelInfo">
+    <complexType>
+      <attribute name="ModelID" type="string" fixed="osp.cm.accel"/>
+      <attribute name="AppID" type="string" fixed="DC3C35E0-5902-42b2-AC47-34FABF9C5A6D"/>
+      <attribute name="Version" type="string" fixed="1"/>
+      <attribute name="Name" type="string" fixed="Acceleration"/>
+    </complexType>
+  </element>
+
+  <element name="acceleration" type="device:Acceleration"/>
+
+  <complexType name="Acceleration">
+    <sequence>
+      <element name="x">
+        <simpleType>
+          <restriction base="float"/>
+        </simpleType>
+      </element>
+      <element name="y">
+        <simpleType>
+          <restriction base="float"/>
+        </simpleType>
+      </element>
+      <element name="z">
+        <simpleType>
+          <restriction base="float"/>
+        </simpleType>
+      </element>
+      <element name="timestamp" type="integer"/>
+    </sequence>
+  </complexType>
+</schema>

@@ -1,0 +1,401 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko">
+
+
+<head>
+	<title>Y! Finance clock</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<link type="text/css" rel="stylesheet" href="css/common.css" />
+    <link type="text/css" rel="stylesheet" href="css/popup.css" />
+	<script type="text/javascript" src="js/config.js"></script>
+	<script type="text/javascript" src="js/common.js"></script>
+	<script type="text/javascript" src="js/navi.js"></script>
+	<script type="text/javascript" src="js/httpRequest.js"></script>
+	<script type="text/javascript" src="js/domTools.js"></script>
+	<script type="text/javascript" src="js/dateFormat.js"></script>
+	<script type="text/javascript" src="js/message.js"></script>
+	<script type="text/javascript" src="js/user.js"></script>
+	<script type="text/javascript" src="js/chart.js"></script>
+
+</head>
+
+
+
+<body onload="pageInit();">
+
+	<!-- Idle width:407px; height:400px; -->
+    <div id="idle_blank" class="idle_blank" style="position:absolute; top:0; left:0; z-index:50;display:none;"></div>
+    
+	<div class="idleYahoo" id="idle" style="display: none;">
+		<div class="hybClock" id="idleClock">
+			<span class="yaDate" id="idleDate">&nbsp;</span>
+			<span class="txtMoney" id="idlePrice">&nbsp;</span>
+			<span class="txtNone" id="idleChange">&nbsp;</span>
+			<span class="txtNonePersent" id="idlePersent">&nbsp;</span>
+			<div class="yahoo" id="y_minute"><img src="images/common/ya_minute.png" /></div>
+			<div class="yahoo" id="y_hour"><img src="images/common/ya_hour.png" /></div> 
+			<div class="bgRefrash" id="idleRefresh" style="display: block;">
+				<div id="idleRefresh_img" class="icRefrah"></div>
+				<span class="yaLoading"><script>document.write(GetMessage("Loading..."));</script></span>
+			</div>
+		</div>
+        <div class="yyStok">
+            <div class="ystok">
+                <div class="box">
+                	<div class="conDate"  id="idleInfo"></div>
+					<div class="conTitle" onclick="" id="idleStockNameBtn"><span id="idleStockName">&nbsp;</span></div>
+					<div class="conNodata" onclick="navi.go('editSearch');" id="idleSelectStock"><table><tr><td><script>document.write(GetMessage("Select stock"));</script></td></tr></table></div>
+                    <div class="idle_btnRefrsh" id="idleRefreshBtn" onclick="getMarketData();">
+                    	<img id="idleRefreshIngImage" src="images/common/btn_yaRefrash_ing.gif" style="display: none;" />
+                    </div>
+                </div>
+                <div id="logo"></div>
+                <span class="yaArrowPrev" id="idlePrevBtn" onmousedown="pressReverseBtn(this);" onclick="displayIdle('prev');"></span>
+                <span class="yaArrowNext" id="idleNextBtn" onmousedown="pressReverseBtn(this);" onclick="displayIdle('next');"></span>
+            </div>
+        </div>
+	</div>
+	
+	
+	
+	<!-- main market list -->
+	<div class="wrapper" id="main" style="display: none;">
+		<div class="header" id="header1">
+			<div><span><script>document.write(GetMessage("Markets"));</script></span></div>
+		</div>
+		<div class="cont">
+			<div class="marketMid" id="marketList">&nbsp;</div>
+			<div class="idate3" id="updateTimeTxt" ><!-- <img src="images/common/ic_i_date.png" />09-01-2009 10:30 AM --></div>
+			<div class="idelay" onmousedown="pressReverseBtn(this);" onclick="openURL(WidgetConfig.APIs['delayedquotes']);"><img src="images/common/ic_i_delay_off.png" />Quotes delayed.</div>
+		</div>
+		<div class="softkey2">
+			<span id="mainRefreshBtn" class="btn1" onmousedown="toggleMainContextMenu('off');pressReverseBtn(this);" onclick="getMarketData();"><script>document.write(GetMessage("Refresh"));</script></span>
+			<span class="btn2" onmousedown="toggleMainContextMenu('off');pressReverseBtn(this);" onclick="goAddStock();"><script>document.write(GetMessage("Add"));</script></span>
+			<span class="btn3" id="mainContextMenuBtn" onclick="toggleMainContextMenu();"><script>document.write(GetMessage("More"));</script></span>
+			<!-- <span class="btn4" onmousedown="toggleMainContextMenu('off');pressReverseBtn(this);" onclick="navi.go('idle');"></span> -->
+            <span class="btn4" onmousedown="toggleMainContextMenu('off');pressReverseBtn(this);" onclick="mainBack.goBack();"></span>
+		</div>
+		<div class="menu" id="mainContextMenu" style="display: none;">
+			<ul>
+				<li class="" onmousedown="pressReverseBtn(this);" onclick="navi.go('deleteStock');"><script>document.write(GetMessage("Delete"));</script></li>
+				<li class="" onmousedown="pressReverseBtn(this);" onclick="navi.go('changeOrders');"><script>document.write(GetMessage("Change orders"));</script></li>
+				<li class="" onmousedown="pressReverseBtn(this);" onclick="navi.go('setting');"><script>document.write(GetMessage("Settings"));</script></li>
+			</ul>
+		</div>
+		<div class="blackLayerM" id="mainContextMenuBlind" onclick="toggleMainContextMenu('off');" style="display: none;"></div>
+	</div>
+	
+	
+	<!-- market detail -->
+	<div class="wrapper" id="detail" style="display: none;">
+		<div class="header" id="header2">
+			<div><img src="images/common/logo.png" onclick="openURL( WidgetConfig.APIs.home );" /></div>
+		</div>
+		<!-- Content : Start -->
+		<div class="cont">
+			<div class="elect">
+				<div class="etop" id="detailHeader">
+					<div>&nbsp;<p>Hongkong Nasdaq</p><!-- todo --></div>
+					<span class="arrowPrev on" onclick=""></span>
+					<span class="arrowNext" onclick=""></span>
+				</div>
+				<div class="ebotm" id="detailChangeBox">
+					<div id="detailPrice"></div>
+					<dl>
+						<dt>&nbsp;</dt>
+						<dd id="detailChangeValue"></dd>
+						<dt>&nbsp;</dt>
+						<dd id="detailChangePercent"></dd>
+					</dl>
+				</div>
+			</div>
+			<div class="highNow">
+				<div class="hnLeft">
+					<dl class="highLow">
+						<dt><script>document.write(GetMessage("High"));</script></dt>
+                        <dt><script>document.write(GetMessage("Low"));</script></dt>
+                        <dt id="volume"><script>document.write(GetMessage("Volume"));</script></dt>
+						<dd class="green" id="detailHigh"></dd>
+						<dd class="blue" id="detailLow"></dd>
+						<dd id="detailVolume"></dd>
+					</dl>
+				</div>
+				<div class="btnNew" id="detailLink" onmousedown="pressReverseBtn(this);" onclick=""></div>
+			</div>
+			<div class="chart">
+				<ul id="detailTab">
+					<li class="" name="1d" id="detailTab1d" onclick="">1d</li>
+					<li class="" name="5d" id="detailTab5d" onclick="">5d</li>
+					<li class="" name="3m" id="detailTab3m" onclick="">3m</li>
+					<li class="" name="6m" id="detailTab6m" onclick="">6m</li>
+					<li class="" name="1y" id="detailTab1y" onclick="">1y</li>
+				</ul>
+				<div class="viewNodata" id="noChartView" style="display: none;">
+					<div id="noChartText"></div>
+				</div>
+				<div class="viewMid" id="chartView">
+					<div class="txtLeft" id="chartStanCost"></div>
+					<div class="imgRight" id="chartGraph"></div>
+					<div class="volume">
+						<div class="txt"><script>document.write(GetMessage("Volume"));</script></div>
+						<div class="volumeArea" id="chartVolume"><img src="images/common/x_chart_volume.png" /></div>
+					</div>
+					<div class="numArea" id="chartTime"></div>
+				</div>
+			</div>
+			<div class="idate" id="detailStockLoastUpdateTimeText">&nbsp;</div>
+			<div class="idelay" onmousedown="pressReverseBtn(this);" onclick="openURL(WidgetConfig.APIs['delayedquotes']);"><img src="images/common/ic_i_delay_off.png" />Quotes delayed.</div>
+		</div>
+		<!-- Content : End -->
+		<!-- softkey -->
+		<div class="softkey1">
+			<span class="btn1" id="detailStockRefreshBtn" onmousedown="pressReverseBtn(this);" onclick="goChartUpdate();"><script>document.write(GetMessage("Refresh"));</script></span>
+			<span class="btn2" id="detailStockMarketListBtn" onmousedown="pressReverseBtn(this);" onclick="navi.go('main');"><script>document.write(GetMessage("Market list"));</script></span>
+			<span class="btn3" id="detailStockBackBtn" onmousedown="pressReverseBtn(this);" onclick="goBackByPoint('main');"></span>
+		</div>
+	</div>
+	
+		
+	
+	<!-- Edit > Search -->
+	<div class="wrapper" id="editSearch" style="display: none;">
+		<div class="header" id="header8">
+			<div><span><script>document.write(GetMessage("Search"));</script></span></div>
+		</div>
+		<div class="serchInput">
+			<div><input type="text" id="editSearchText" value="" /></div><span id="editSearchBtnText" class="" onmousedown="pressReverseBtn(this);" onclick="searchStock();"><script>document.write(GetMessage("Search"));</script></span>
+		</div>
+		
+		<div class="contSearch" id="editSearchResult">&nbsp;</div>
+		
+		<div class="softkey3">
+			<span class="btn1" ></span>
+			<span class="btn2" onmousedown="pressReverseBtn(this);" onclick="goBackByPoint('main');"></span>
+		</div>
+	</div>
+	
+	
+	
+	<!-- market search -->
+	<div class="wrapper" id="search" style="display: none;">
+		<div class="header" id="header3">
+			<div><img src="images/common/logo.png" onclick="openURL( WidgetConfig.APIs.home );" /></div>
+		</div>
+		<!-- Content : Start -->
+		<div class="cont">
+			<div class="SearchView">
+				<div class="viewTab">
+					<ul>
+						<li onclick="navi.go('main')"><script>document.write(GetMessage("Markets"));</script></li>
+						<li class="on"><script>document.write(GetMessage("Search"));</script></li>
+					</ul>
+				</div>
+				<div class="searchMid">
+					<div class="serchInput">
+						<div><input type="text" id="searchMarketText" value="" /></div><span class="" onmousedown="pressReverseBtn(this);" onclick="searchStock();"><script>document.write(GetMessage("Search"));</script></span>
+					</div>
+					<div class="searchList" id="searchResult">&nbsp;</div>
+				</div>
+			</div>
+		</div>
+		<!-- Content : End -->
+		<!-- softkey -->
+		<div class="softkey3">
+			<span class="btn1"></span>
+			<span class="btn2" onclick="navi.go('main');"></span>
+		</div>
+	</div>
+	
+	
+	<!-- delete -->
+	<div class="wrapper" id="deleteStock" style="display: none;">
+		<div class="header" id="header4">
+			<div><span><script>document.write(GetMessage("Delete"));</script></span></div>
+		</div>
+		<!-- Content : Start -->
+		<div class="cont">
+			<div class="list" id="deleteStockList">&nbsp;</div>
+		</div>
+		<!-- Content : End -->
+		<!-- softkey -->
+		<div class="softkey3">
+			<span class="btn1 dim" id="deleteStockBtn"><script>document.write(GetMessage("Delete"));</script></span>
+			<span class="btn2" onmousedown="pressReverseBtn(this);" onclick="navi.go('main');"></span>
+		</div>
+	</div>
+	
+	
+	
+	<!-- Change orders -->
+	<div class="wrapper" id="changeOrders" style="display: none;">
+		<div class="header" id="header5">
+			<div><span><script>document.write(GetMessage("Change orders"));</script></span></div>
+		</div>
+		<!-- Content : Start -->
+		<div class="cont">
+			<div class="changeList" id="chageOrdersList"></div>
+		</div>
+		<!-- Content : End -->
+		<!-- softkey -->
+		<div class="softkey3">
+			<span class="btn1" onmousedown="pressReverseBtn(this);" onclick="changeOrders();"><script>document.write(GetMessage("Done"));</script></span>
+			<span class="btn2" onmousedown="pressReverseBtn(this);" onclick="cancelChangeOrders();"></span>
+		</div>
+	</div>
+	
+	
+	<!-- Settings -->
+	<div class="wrapper" id="setting" style="display: none;">
+		<div class="header" id="header6">
+			<div><span><script>document.write(GetMessage("Settings"));</script></span></div>
+		</div>
+		<!-- Content : Start -->
+		<div class="cont">
+			<div class="list">
+				<ul>
+					<li class="" onmousedown="pressReverseBtn(this);" onclick="navi.go('settingAutoRefresh');">
+						<dl>
+							<dt class="two"><script>document.write(GetMessage("Auto refresh"));</script><br/><span id="settingAutoRefreshTimeText">&nbsp;</span></dt>
+							<dd></dd>
+						</dl>
+					</li>
+					<li class="" onmousedown="pressReverseBtn(this);" onclick="toggleAutoScrollingSet();">
+						<dl>
+							<dt id="settingAutoScrollingText"><script>document.write(GetMessage("Auto scrolling"));</script></dt>
+							<dd id="settingAutoScrollingItem"><img src="images/common/ic_check.png" onclick="toggleAutoScrollingSet();" /></dd>
+						</dl>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<!-- Content : End -->
+		<!-- softkey -->
+		<div class="softkey3">
+			<span class="btn1" ></span>
+			<span class="btn2" onmousedown="pressReverseBtn(this);" onclick="navi.go('main');"></span>
+		</div>
+	</div>
+	
+	
+	<!-- setting Auto refresh -->
+	<div class="wrapper" id="settingAutoRefresh" style="display: none;">
+		<div class="header" id="header7">
+			<div><span><script>document.write(GetMessage("Auto refresh"));</script></span></div>
+		</div>
+		<!-- Content : Start -->
+		<div class="cont">
+			<div class="list">
+				<ul id="settingAutoRefreshList">
+					<li class="" name="0" onmousedown="pressReverseBtn(this);" onclick="selectAutoRefreshItem(0);">
+						<dl>
+							<dt><script>document.write(GetMessage("None"));</script></dt>
+							<dd><img src="images/common/ic_radio_off.png" onclick="" /></dd>
+						</dl>
+					</li>
+					<li class="" name="30" onmousedown="pressReverseBtn(this);" onclick="selectAutoRefreshItem(30);">
+						<dl>
+							<dt><script>document.write(GetMessage("Every 30 minutes"));</script></dt>
+							<dd><img src="images/common/ic_radio_off.png" onclick="" /></dd>
+						</dl>
+					</li>
+					<li class="" name="60" onmousedown="pressReverseBtn(this);" onclick="selectAutoRefreshItem(60);">
+						<dl>
+							<dt><script>document.write(GetMessage("Every 1 hour"));</script></dt>
+							<dd><img src="images/common/ic_radio_off.png" onclick="" /></dd>
+						</dl>
+					</li>
+					<li class="" name="180" onmousedown="pressReverseBtn(this);" onclick="selectAutoRefreshItem(180);">
+						<dl>
+							<dt><script>document.write(GetMessage("Every 3 hours"));</script></dt>
+							<dd><img src="images/common/ic_radio_off.png" onclick="" /></dd>
+						</dl>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<!-- Content : End -->
+		<!-- softkey -->
+		<div class="softkey3">
+			<span class="btn1" onmousedown="pressReverseBtn(this);" onclick="saveAutoRefreshTime();"><script>document.write(GetMessage("Done"));</script></span>
+			<span class="btn2" onmousedown="pressReverseBtn(this);" onclick="navi.go('setting');"></span>
+		</div>
+	</div>
+	
+	
+
+
+
+	<!-- blackLayer  -->
+	<div id="refreshBg" class="blackLayer" style="display: none; position: absolute;">&nbsp;</div>
+
+	<div id="refreshBg2" class="blackLayer2" style="display: none; position: absolute;">&nbsp;</div>
+	
+	<!-- idleBlankLayer  -->
+	<div id="idleRefreshBg" class="idleBlankLayer" style="display: none; position: absolute;">&nbsp;</div>
+
+
+	
+	<!-- refresh popup -->
+	<!--
+    <div class="popup" id="refresh">
+        <table class="popTxt1">
+        <tr><td class="refresh"><table><tr><td><img src="images/popup/ic_refresh.gif" /></td><td><script>document.write(GetMessage("Refreshing"));</script></td></tr></table></td></tr>
+        </table>
+        <div class="popBtn">
+            <div onmouseup="pressReverseBtn(this)" onclick="goCancel();"><p><script>document.write(GetMessage("Cancel"));</script></p></div>
+        </div>
+    </div>
+	-->
+
+	<div id="refresh" width="200px" height="50px"><table >
+		<tr><td><img src="images/common/ani00_bg.png" id="ani_refresh"></td><td><script>document.write(GetMessage("Refreshing"));</script></td></tr>
+	</table></div>
+	
+	<!-- network error popup -->
+	<div class="idle_blank_pop" id="idle_networkerror">
+	    <div class="popup" style="position:absolute; left:92px; top:69px; display: block;">
+	        <table class="popTxt2">
+	        <tr><td id="networkerrorMsg"><script>document.write(GetMessage("Network connection error"));</script></td></tr>
+	        </table>
+	    </div>
+    </div>
+    <div class="popup" id="networkerror">
+        <table class="popTxt2">
+        <tr><td id="networkerrorMsg"><script>document.write(GetMessage("Network connection error"));</script></td></tr>
+        </table>
+    </div>
+	
+	<!-- access error popup -->
+	<div class="idle_blank_pop" id="idle_accesserror">
+	    <div class="popup" style="position:absolute; left:92px; top:69px; display: block;">
+	        <table class="popTxt1">
+	        <tr><td><script>document.write(GetMessage("msg accesserror"));</script></td></tr>
+	        </table>
+	        <div class="popBtn">
+	            <div onmouseup="pressReverseBtn(this)" onclick="goCancelAccessError();"><p><script>document.write(GetMessage("OK"));</script></p></div>
+	        </div>
+	    </div>
+    </div>
+    <div class="popup" id="accesserror">
+        <table class="popTxt1">
+        <tr><td><script>document.write(GetMessage("msg accesserror"));</script></td></tr>
+        </table>
+        <div class="popBtn">
+            <div onmouseup="pressReverseBtn(this)" onclick="goCancelAccessError();"><p><script>document.write(GetMessage("OK"));</script></p></div>
+        </div>
+    </div>
+	
+	
+	<!-- message popup -->
+    <div class="popup" id="messagePopup">
+        <table class="popTxt2">
+            <tr><td id="messagePopupText"><script>document.write(GetMessage("Changed."));</script></td></tr>
+        </table>
+    </div>
+    
+    <!--  블랙 레이어 Loading-->
+    <div id="blankLayer"></div>
+    
+
+</body>
+</html>

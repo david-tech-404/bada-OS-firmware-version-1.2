@@ -1,0 +1,43 @@
+<schema xmlns="http://www.w3.org/2001/XMLSchema"
+         xmlns:pre-defined="http://context.ospproject.ad/osp/cm/1.0.0/pre-defined"
+             xmlns:device="http://context.ospproject.ad/osp/cm/app1/device"
+            targetNamespace="http://context.ospproject.ad/osp/cm/app1/device">
+
+  <element name="ModelInfo">
+    <complexType>
+      <attribute name="ModelID" type="string" fixed="osp.cm.gps"/>
+      <attribute name="AppID" type="string" fixed="3409CA01-D24A-4e2b-B333-82DB9041C3C3"/>
+      <attribute name="Version" type="string" fixed="1"/>
+      <attribute name="Name" type="string" fixed="GPS Data"/>
+    </complexType>
+  </element>
+
+  <element name="location" type="device:Location"/>
+
+  <complexType name="Location">
+    <sequence>
+      <element name="latitude">
+        <simpleType>
+          <restriction base="float">
+            <maxInclusive value="90"/>
+            <minInclusive value="-90"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="longitude">
+        <simpleType>
+          <restriction base="float">
+            <maxInclusive value="180"/>
+            <minInclusive value="-180"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="altitude">
+        <simpleType>
+          <restriction base="float"/>
+        </simpleType>
+      </element>
+      <element name="timestamp" type="integer"/>
+    </sequence>
+  </complexType>
+</schema>

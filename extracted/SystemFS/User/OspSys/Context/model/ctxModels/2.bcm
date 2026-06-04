@@ -1,0 +1,48 @@
+osp.cm.magnetic b54adc00-67f9-11d9-9669-0800200c9a66
+1
+19
+Magnetic Field Data
+0
+http://context.ospproject.ad/osp/cm/app1/device
+3
+(null) http://www.w3.org/2001/XMLSchema
+pre-defined http://context.ospproject.ad/osp/cm/1.0.0/pre-defined
+device http://context.ospproject.ad/osp/cm/app1/device
+0
+1
+osp_cm_magnetic_b54adc00_67f9_11d9_9669_0800200c9a66_magneticField magneticField
+4
+magneticField.x osp_cm_magnetic_b54adc00_67f9_11d9_9669_0800200c9a66_magneticField x_0 0 0
+magneticField.y osp_cm_magnetic_b54adc00_67f9_11d9_9669_0800200c9a66_magneticField y_1 0 0
+magneticField.z osp_cm_magnetic_b54adc00_67f9_11d9_9669_0800200c9a66_magneticField z_2 0 0
+magneticField.timestamp osp_cm_magnetic_b54adc00_67f9_11d9_9669_0800200c9a66_magneticField timestamp_3 0 0
+5
+magneticField 10
+MagneticField http://context.ospproject.ad/osp/cm/app1/device
+0
+0
+4
+x
+y
+z
+timestamp
+x 1
+1
+magneticField
+0
+0
+y 1
+1
+magneticField
+0
+0
+z 1
+1
+magneticField
+0
+0
+timestamp 0
+1
+magneticField
+0
+0

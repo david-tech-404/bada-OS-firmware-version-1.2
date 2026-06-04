@@ -1,0 +1,30 @@
+<schema xmlns="http://www.w3.org/2001/XMLSchema"
+         xmlns:pre-defined="http://context.ospproject.ad/osp/cm/1.0.0/pre-defined"
+             xmlns:device="http://context.ospproject.ad/osp/cm/app1/device"
+            targetNamespace="http://context.ospproject.ad/osp/cm/app1/device">
+
+  <element name="ModelInfo">
+    <complexType>
+      <attribute name="ModelID" type="string" fixed="osp.cm.proximity"/>
+      <attribute name="AppID" type="string" fixed="01CCA5B4-48BA-415e-8202-EB7BA8BEBE0F"/>
+      <attribute name="Version" type="string" fixed="1"/>
+      <attribute name="Name" type="string" fixed="Proximity"/>
+    </complexType>
+  </element>
+
+  <element name="proximity" type="device:Proximity"/>
+
+  <complexType name="Proximity">
+    <sequence>
+      <element name="bOn">
+        <simpleType>
+          <restriction base="integer">
+            <maxInclusive value="1"/>
+            <minInclusive value="0"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="timestamp" type="integer"/>
+    </sequence>
+  </complexType>
+</schema>

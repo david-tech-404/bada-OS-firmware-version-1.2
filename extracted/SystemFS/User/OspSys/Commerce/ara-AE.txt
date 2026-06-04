@@ -1,0 +1,26 @@
+﻿IDS_SAPPS_BODY_CREDIT_CARD
+بطاقة الائتمان
+IDS_SAPPS_BODY_EMAIL
+بريد إلكتروني
+IDS_SAPPS_BODY_ID
+هوية المستخدم
+IDS_SAPPS_BODY_PASSWORD
+كلمة المرور
+IDS_SAPPS_BODY_PAYMENT_METHOD
+طريقة الدفع
+IDS_SAPPS_BUTTON_CYBERCASH
+الدفع عبر الإنترنت
+IDS_SAPPS_BUTTON_PREPAID_CARD 
+بطاقة مدفوعة مقدما
+IDS_SAPPS_HEADER_PHONE_BILL
+فاتورة الهاتف
+IDS_SAPPS_POP_INVALID_EMAIL_ADDRESS
+عنوان البريد الإلكتروني غير صالح
+IDS_SAPPS_POP_INVALID_PASSWORD
+كلمة مرور غير صالحة
+IDS_SAPPS_SK_CANCEL
+إلغاء
+IDS_SAPPS_SK_OK
+موافق
+IDS_SAPPS_SK3_PURCHASE
+شراء

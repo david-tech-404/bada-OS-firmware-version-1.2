@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SDP version="1.1">
+
+  <Phonebook>
+    <SyncHistory value="TRUE"/>
+    <LastModifiedTime value="TRUE" />
+    <MaxItemCount value="65535" />
+    <GUITemplate value="TOUCHWIZ"/>
+    <DialChar value="+Pp*#"/>
+    
+    <PhotoSize>
+      <Width value="100"/>
+      <Height value="100"/>
+    </PhotoSize>
+    
+    <Enums>
+      <Enum name="TEL_TYPE" >
+        <Element type="Default" name="Mobile"/>
+        <Element type="Default" name="Mobile.Private"/>
+        <Element type="Default" name="Mobile.Business"/>
+        <Element type="Default" name="Landline"/>
+        <Element type="Default" name="Landline.Private"/>
+        <Element type="Default" name="Landline.Business"/>
+        <Element type="Default" name="Video"/>
+        <Element type="Default" name="Video.Private"/>
+        <Element type="Default" name="Video.Business"/>
+        <Element type="Default" name="Fax"/>
+        <Element type="Default" name="Fax.Private"/>
+        <Element type="Default" name="Fax.Business"/>
+        <Element type="Default" name="CarPhone"/>
+        <Element type="Default" name="Etc"/>
+        <Element type="Default" name="Pager"/>
+        <Element type="Default" name="DTMF"/>
+        <Element type="Internet" name="InternetPhone"/>
+        <Element type="Internet" name="InternetPhone.Private"/>
+        <Element type="Internet" name="InternetPhone.Business"/>
+        <Element type="PTT" name="PushToTalk"/>
+      </Enum>
+
+      <Enum name="MESSENGER_TYPE" >
+        <Element name="WindowsLive"/>
+        <Element name="Yahoo"/>
+        <Element name="GoogleTalk"/>
+        <Element name="Skype" />        
+        <Element name="Jabber"/>
+        <Element name="QQ"/>
+      </Enum>
+
+      <Enum name="GENERAL_TYPE">
+        <Element name="default"/>
+        <Element name="private"/>
+        <Element name="business"/>
+      </Enum>
+      
+      <Enum name="ADDRESS_TYPE">
+        <Element name="default"/>
+        <Element name="private"/>
+        <Element name="business"/>
+      </Enum>
+      
+    </Enums>
+
+    <DataField>
+      <Photo>
+        <PhotoType Type ="Image"/>
+      </Photo>
+
+      <Names>
+        <FirstName 	  type="String" CharSet="utf-8" MaxLength="50" />
+        <LastName 	  type="String" CharSet="utf-8" MaxLength="50" />        
+        <MiddleName 	type="String" CharSet="utf-8" MaxLength="50" />        
+        <TitleName 	  type="String" CharSet="utf-8" MaxLength="10" />
+        <SuffixName 	type="String" CharSet="utf-8" MaxLength="10" />
+      </Names>
+
+      <TelNumbers>        
+        <TelNumber Count="5">
+          <TelType 	Type="TEL_TYPE" value="Default"/>
+          <TelNum 	Type="String" CharSet="utf-8"	MaxLength="51" />
+        </TelNumber>
+        <TelNumber Count="2">
+          <TelType 	Type="TEL_TYPE" value="Internet"/>
+          <TelNum 	Type="String" CharSet="utf-8"	MaxLength="100" />
+        </TelNumber>
+        <TelNumber Count="1">
+          <TelType 	Type="TEL_TYPE" value="PTT"/>
+          <TelNum 	Type="String" CharSet="utf-8"	MaxLength="100" />
+        </TelNumber>
+      </TelNumbers>
+
+      <Emails>
+        <Email Count="4">
+          <EmailType Type="GENERAL_TYPE"/>
+          <EmailAddr Type="String" CharSet="utf-8" MaxLength="100" />
+        </Email>
+      </Emails>
+
+      <MessengerIDs>
+        <MessengerID count ="3">
+          <MessengerType Type ="MESSENGER_TYPE"/>
+          <MessengerAddr Type ="String" CharSet="utf-8" MaxLength="100" />
+        </MessengerID>
+      </MessengerIDs>
+
+      <Urls>
+        <Url count="2">
+          <UrlType Type ="GENERAL_TYPE"/>
+          <UrlAddr type="String" charset="utf-8" maxLength="100" />
+        </Url>
+      </Urls>
+
+      <Notes>
+        <Note count="1">
+          <Content type="String" charset="utf-8" maxLength="100" />
+        </Note>
+      </Notes>
+      
+      <Birthday	Type="DateTime" />
+      <Anniversary	Type="DateTime" />
+
+      <Organizations>
+        <Organization count="1">
+          <Department	type="String" charset="utf-8" maxLength="50" />
+          <Position   type="String" charset="utf-8" maxLength="50" />
+          <Company    type="String" charset="utf-8" maxLength="50" />
+        </Organization>
+      </Organizations>
+
+      <Addresses>
+        <Address count="2">
+          <AddrType 				type="ADDRESS_TYPE"/>
+          <Neighborhood 		type="String" charset="utf-8" maxLength="50" />
+          <PObox		        type="String" charset="utf-8" maxLength="20" />
+          <Street		        type="String" charset="utf-8" maxLength="50" />
+          <PostalCode	      type="String" charset="utf-8" maxLength="20" />
+          <City		          type="String" charset="utf-8" maxLength="50" />
+          <state		        type="String" charset="utf-8" maxLength="50" />
+          <country	        type="String" charset="utf-8" maxLength="20" />
+        </Address>
+      </Addresses>
+
+      <Assistant>
+        <Name 		  type="String" charset="utf-8" maxLength="50" />
+        <TelNumber  type="String" charset="utf-8" maxLength="50" />
+      </Assistant>
+
+      <Family>
+        <Spouse   type="String" charset="utf-8" maxLength="50" />
+        <Children type="String" charset="utf-8" maxLength="50" />
+      </Family>
+
+      <Nicknames>
+        <Nickname count="1">
+          <Name type="String" charset="utf-8" maxLength="50" />
+        </Nickname>
+      </Nicknames>
+    </DataField>
+  </Phonebook>
+
+  <PhonebookGroup>
+    <MaxItemCount value="31" />
+    	<MultiGroup value="true">
+    		<MaxCount value="10" />
+    	</MultiGroup>
+    <DataField>
+      <Name Type="String" Charset="utf-8" MaxLength="20"/>
+      <RingTone>
+        <Index	Type="Number"/>
+        <Path	Type="String"	Charset="utf-8"	MaxLength="255"/>
+      </RingTone>
+    </DataField>
+  </PhonebookGroup>
+</SDP>

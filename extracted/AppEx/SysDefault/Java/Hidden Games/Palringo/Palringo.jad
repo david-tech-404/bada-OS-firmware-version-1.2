@@ -1,0 +1,26 @@
+MIDlet-Jar-URL: Palringo.jar
+MIDlet-Jar-Size: 1407011
+MIDlet-Name: Palringo
+MIDlet-Vendor: Palringo
+MIDlet-Version: 2.3.10
+MIDlet-1: Palringo, /images/app_icon/app_icon.png, com.paxmodept.palringo.main.jme.JmeMain
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
+MIDlet-ScreenMode: PORTRAIT
+MIDlet-Landscape-Support: TRUE
+MIDlet-Input-Support: TRUE
+MIDlet-Input-Hide-Support: TRUE
+MIDlet-Touch-Support: TRUE
+MIDlet-Scaleup-Support: FALSE
+MVM-Pause-Background: FALSE
+MIDlet-GPS-HYBRID: TRUE
+Splash-Screen-Image: /images/splash_logo.png
+X-Pax-Build-Revision: 39503
+X-Pax-App-Identifier: 00100
+X-Pax-MultimediaEnabled: false
+X-Pax-Server-Addr: primary.palringo.com
+X-Pax-Server-Port: 443
+X-Pax-Available-Fonts: small,medium
+X-Pax-Default-Font: medium
+X-Pax-AllowStillCapture: false
+X-Pax-AllowAudioCapture: false

@@ -1,0 +1,324 @@
+<unsigned-policy>
+  <policy-set Id="SamsungPolicySet" Combine="deny-overrides">
+    <policy Id="SamsungOperatorWidgetsPolicy" Description="For Widgets downloaded from Operator Widget site">
+      <Target>
+        <Subject>
+          <Subject-Match Attr="key-root-trust" Func="glob">operator</Subject-Match>
+        </Subject>
+      </Target>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.calendar.read</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.calendar.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.contact.read</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.contact.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.task.read</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.task.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/appconfig.get</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/appconfig.set</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/devicestatus.list</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/applauncher.launch</Resource-Match>
+        </Condition>
+      </Rule> 
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/devicestatus.get</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/devicestatus.set</Resource-Match>
+        </Condition>
+      </Rule>
+	  <Rule Effect="permit">
+        <Condition Combine="or">
+		    <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/devicestatus.list</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/applauncher.launch</Resource-Match>
+        </Condition>
+      </Rule>	  
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/filesystem.read</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/filesystem.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/geolocation.position</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/gallery.read</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.sms.get</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.mms.get</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.email.get</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.call.get</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.email.getAccounts</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.email.send</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.email.attach</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.mms.send</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.mms.attach</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.sms.send</Resource-Match>
+        </Condition>
+      </Rule>	  
+	  <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.get</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.show</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.hide</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.capture</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.hide</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.record</Resource-Match>
+        </Condition>
+      </Rule>
+    </policy>
+    <policy Id="SamsungTrustedWidgetsPolicy" Description="For Widgets downloaded from Trusted Widget site">
+      <Target>
+        <Subject>
+          <Subject-Match Attr="key-root-trust" Func="glob">trusted</Subject-Match>
+        </Subject>
+      </Target>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.calendar.read</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.calendar.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.contact.read</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.contact.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.task.read</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.task.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/appconfig.get</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/appconfig.set</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/devicestatus.get</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/devicestatus.set</Resource-Match>
+        </Condition>
+      </Rule>
+	  <Rule Effect="permit">
+        <Condition Combine="or">
+		    <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/devicestatus.list</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/applauncher.launch</Resource-Match>
+        </Condition>
+      </Rule>	  
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/filesystem.read</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/filesystem.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/geolocation.position</Resource-Match>
+            <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/gallery.read</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.sms.get</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.mms.get</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.email.get</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.call.get</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.email.getAccounts</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.email.send</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.email.attach</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.mms.send</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.mms.attach</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.sms.send</Resource-Match>
+        </Condition>
+      </Rule>	  
+	  <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.get</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.show</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.hide</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.capture</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.hide</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.record</Resource-Match>
+        </Condition>
+      </Rule>
+    </policy>
+    <policy Id="SamsungWidgetsPolicy" Description="For Widgets downloaded from Samsung Widget site">
+      <Target>
+        <Subject>
+          <Subject-Match Attr="key-root-trust" Func="glob">samsung</Subject-Match>
+        </Subject>
+      </Target>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://samsung.widgets.com/database</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.calendar.read</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.calendar.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.contact.read</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.contact.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.task.read</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/pim.task.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/appconfig.get</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/appconfig.set</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/devicestatus.get</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/devicestatus.set</Resource-Match>
+        </Condition>
+      </Rule>
+	  <Rule Effect="permit">
+        <Condition Combine="or">
+		  <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/devicestatus.list</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/applauncher.launch</Resource-Match>
+        </Condition>
+      </Rule>	  
+      <Rule Effect="permit">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/filesystem.read</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/filesystem.write</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="permit">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/geolocation.position</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/gallery.read</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.sms.get</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.mms.get</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.email.get</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/commlog.call.get</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.email.getAccounts</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.email.send</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.email.attach</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.mms.send</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.mms.attach</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/messaging.sms.send</Resource-Match>
+        </Condition>
+      </Rule>	  
+	  <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.get</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.show</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.hide</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.capture</Resource-Match>
+        </Condition>
+      </Rule>
+      <Rule Effect="deny">
+        <Condition Combine="or">
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.hide</Resource-Match>
+          <Resource-Match Attr="device-cap" Func="glob">http://bondi.omtp.org/api/camera.record</Resource-Match>
+        </Condition>
+      </Rule>
+    </policy>  
+  </policy-set>
+</unsigned-policy>

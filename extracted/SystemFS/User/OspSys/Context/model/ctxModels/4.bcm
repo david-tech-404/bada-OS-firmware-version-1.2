@@ -1,0 +1,54 @@
+osp.cm.tilt c2ff9b42-96c8-49c1-b2c3-1789147f30d5
+1
+21
+Tilt Declination Data
+0
+http://context.ospproject.ad/osp/cm/app1/device
+3
+(null) http://www.w3.org/2001/XMLSchema
+pre-defined http://context.ospproject.ad/osp/cm/1.0.0/pre-defined
+device http://context.ospproject.ad/osp/cm/app1/device
+0
+1
+osp_cm_tilt_c2ff9b42-96c8-49c1-b2c3-1789147f30d5_declination declination
+4
+declination.azimuth osp_cm_tilt_c2ff9b42-96c8-49c1-b2c3-1789147f30d5_declination azimuth_0 2 0
+declination.pitch osp_cm_tilt_c2ff9b42-96c8-49c1-b2c3-1789147f30d5_declination pitch_1 2 0
+declination.roll osp_cm_tilt_c2ff9b42-96c8-49c1-b2c3-1789147f30d5_declination roll_2 2 0
+declination.timestamp osp_cm_tilt_c2ff9b42-96c8-49c1-b2c3-1789147f30d5_declination timestamp_3 0 0
+5
+declination 10
+Declination http://context.ospproject.ad/osp/cm/app1/device
+0
+0
+4
+azimuth
+pitch
+roll
+timestamp
+azimuth 1
+1
+declination
+2
+6 0
+8 360
+0
+pitch 1
+1
+declination
+2
+6 180
+8 -180
+0
+roll 1
+1
+declination
+2
+6 90
+8 -90
+0
+timestamp 0
+1
+declination
+0
+0
