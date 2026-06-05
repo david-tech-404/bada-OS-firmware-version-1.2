@@ -2,7 +2,7 @@
 
 Reverse engineering and reconstruction of Samsung Bada OS 1.2 for the GT-S8500 Wave.
 
-## ⚠️ Legal Notice
+## Legal Notice
 
 All original Bada OS components, libraries, trademarks, and assets are property of
 **Samsung Electronics Co., Ltd.** This project is a reverse engineering effort for
