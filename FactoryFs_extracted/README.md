@@ -1,18 +1,21 @@
-# Contenido extraído de FactoryFs_S8500_Open_Europe_Common.ffs
+# Content extracted from FactoryFs_S8500_Open_Europe_Common.ffs
 
-Extracción por firmas de archivo (sin parser completo de TFS4) desde el filesystem
-de fábrica del Wave. Todo verificado con `file`/`unzip` — son archivos reales y válidos.
+Extracted by file-signature carving (no full TFS4 parser) from the Wave's
+factory filesystem. Everything verified with `file`/`unzip` — these are real,
+valid files.
 
-| Carpeta | Cantidad | Tamaño | Contenido |
+| Folder | Count | Size | Content |
 |---|---|---|---|
-| png/  | 1094 | 8.6M  | Iconos y gráficos de UI (RGBA) |
-| jpeg/ | 1235 | 24M   | Fotos/wallpapers (algunos con metadata EXIF: "Adobe Photoshop CS3", abril 2010) |
-| wav/  | 10   | 1.8M  | Sonidos de sistema / ringtones (PCM 16-bit, 44.1kHz) |
-| elf/  | 5    | 9.0M  | Binarios/librerías ARM **sin stripear** (con símbolos de debug) |
-| zip/  | 11   | 12M   | Apps Java MIDlet (J2ME) — confirmado: Bada corría MIDlets además de apps OSP nativas |
+| png/  | 1094 | 8.6M  | UI icons and graphics (RGBA) |
+| jpeg/ | 1235 | 24M   | Photos/wallpapers (some with EXIF metadata: "Adobe Photoshop CS3", April 2010) |
+| wav/  | 10   | 1.8M  | System sounds / ringtones (16-bit PCM, 44.1kHz) |
+| elf/  | 5    | 9.0M  | **Unstripped** ARM binaries/libraries (with debug symbols) |
+| zip/  | 11   | 12M   | Java MIDlet apps (J2ME) — confirms Bada ran MIDlets alongside native OSP apps |
 
-`manifest.csv` tiene el offset exacto (inicio/fin) dentro del .ffs original de cada
-archivo extraído, por si hace falta volver a ubicarlos en el filesystem original.
+`manifest.csv` has the exact offset (start/end) within the original .ffs for
+each extracted file, in case they ever need to be relocated back into the
+original filesystem.
 
-Nota: los ELF se cortaron usando la tabla de secciones (e_shoff/e_shnum) cuando fue
-posible; si no, se usó el siguiente header ELF encontrado como límite aproximado.
+Note: ELF files were cut using the section header table (e_shoff/e_shnum)
+where possible; otherwise the next ELF header found was used as an
+approximate boundary.
