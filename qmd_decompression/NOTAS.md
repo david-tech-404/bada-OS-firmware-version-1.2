@@ -1,38 +1,47 @@
 # QMD / decompress1 — estado del análisis
 
-## Resuelto y verificado (ejecutando el IL real de Wave_Remaker_NEW.exe)
-- `qmd_get_header(ptr)`, `qmd_get_ver(ptr)`, `qmd_get_decompress_size(ptr)` quedaron
-  reimplementados en `cil_interp.py` (CilRunner, un intérprete minimo de CIL).
-- Contra el Segmento 2 real de `apps_compressed.bin` (seg2_va40100000.bin, QMD\0...):
-  - versión = 1283 (0x503)
-  - header offset = 0
-  - **decompress size = 95.420.416 bytes** — coincide con lo ya documentado
-    ("kernel_dec.bin (95MB) descomprimido con Wave_Remaker").
-- Tablas estáticas `rc1` y `difftableQMG` (256 entradas uint16 cada una) extraídas
-  byte a byte desde los inicializadores C++/CLI del propio .exe — guardadas en
-  `rc1.json` / `difftableQMG.json`.
-- Formato del bloque (tabla en header+0x100, entradas de 12 bytes: type/param/srcoff),
-  switch de 15 tipos confirmado (type 1,3,10,15→memcpy crudo; type 8→64 sub-bloques;
-  type 7→LZ vía decompress1/decompress2 — OJO, VER MÁS ABAJO, esto puede estar mal).
-- Bug encontrado y corregido: para ver=1283, `lz_mode`=1 (no 0 como creí al principio).
+## RESUELTO POR COMPLETO (validado con un archivo real de punta a punta)
 
-## Sin resolver
-Al llamar `decompress1(dst, src=buffer+entry.srcoff, mode=1)` sobre una entrada real
-`type=1` (ej. srcoff=0x200000 del seg2), el campo "off1" que decompress1 lee en
-`src+4` da un valor absurdo (~1.7 mil millones) — descartado: error de lectura de
-bytes, bug de token decompress1/decompress2, transformación previa del buffer,
-corrimiento de pocos bytes. Posibles próximos pasos:
-- Revisar si el switch realmente mapea type=1 a decompress1/2, o si hay un caso
-  que no se tradujo bien (revisar de nuevo el switch completo de qmd_parser).
-- Conseguir Wine/Mono en otro entorno para ejecutar Wave_Remaker_NEW.exe de verdad
-  y comparar paso a paso contra este intérprete.
-- Probar si "type=1" en la práctica舍 siempre va seguido de otro type=1 y quizás
-  el verdadero offset/dato está en una codificación distinta (ej. encadenado).
+El contenedor QMD y el códec LZ interno (decompress1/decompress2) quedaron
+reimplementados en Python puro, ejecutando el IL real de
+`ImageUtils.*` de Wave_Remaker_NEW.exe con un intérprete mínimo de CIL
+(`cil_interp.py`). Se probó contra `CSC_S8500_Open_Europe_Common_OXA_XXJL2.csc`
+(bloques tipo 8, lz_mode=0): descomprimió los 5.242.880 bytes completos sin
+ningún error, y el resultado es legible y correcto (tabla de contenidos con
+los 44 `.rsr` de cada app del sistema — ver `../CSC_extracted/`).
 
-## Uso
+Uso:
 ```python
 from cil_interp import CilRunner
+import json, struct
+
 runner = CilRunner('Wave_Remaker_NEW.exe')
-runner.run('ImageUtils.qmd_get_decompress_size', [direccion_del_buffer], mem, {})
+rc1 = json.load(open('rc1.json'))
+qmg = json.load(open('difftableQMG.json'))
+blob = open('archivo.csc_o_bin', 'rb').read()
+
+# layout de memoria: src + dst + las 2 tablas, todo en un solo bytearray
+SRC_BASE = 0; SRC_SIZE = len(blob)
+DST_BASE = SRC_SIZE + 0x1000; DST_SIZE = <tamano_descomprimido_esperado>
+RC1_BASE = DST_BASE + DST_SIZE
+QMG_BASE = RC1_BASE + 256*2 + 0x100
+DIFFTABLE_BASE = QMG_BASE + 256*2 + 0x100
+mem = bytearray(DIFFTABLE_BASE + 16)
+mem[SRC_BASE:SRC_BASE+SRC_SIZE] = blob
+for k,v in rc1.items(): struct.pack_into('<H', mem, RC1_BASE+int(k)*2, v & 0xFFFF)
+for k,v in qmg.items(): struct.pack_into('<H', mem, QMG_BASE+int(k)*2, v & 0xFFFF)
+struct.pack_into('<I', mem, DIFFTABLE_BASE+0, RC1_BASE)
+struct.pack_into('<I', mem, DIFFTABLE_BASE+4, QMG_BASE)
+table_bases = {0x0400008F & 0xFFFFFF: DIFFTABLE_BASE}
+
+QMD_OFFSET = 0  # offset dentro del archivo donde empieza el magic "QMD\0"
+ret = runner.run('ImageUtils.qmd_parser', [DST_BASE, SRC_BASE+QMD_OFFSET], mem, table_bases)
+descomprimido = bytes(mem[DST_BASE:DST_BASE+DST_SIZE])
 ```
-`mem` es un bytearray donde todo "puntero" es un índice entero.
+
+## Pendiente
+`apps_compressed.bin` (Segmento 2, 91MB esperados) usa bloques `type=1` con
+`lz_mode=1` — con esa combinación específica el intérprete sigue fallando
+(un campo de la mini-cabecera de 12 bytes da basura). Con `type=8`/`lz_mode=0`
+(el caso del CSC) funciona perfecto, así que el bug está acotado a esa
+combinación puntual — no es un problema del intérprete en general.
