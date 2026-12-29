@@ -1,13 +1,3 @@
-"""
-Interprete minimo de CIL (.NET IL) para ejecutar los metodos ImageUtils.decompress1 /
-decompress2 de Wave_Remaker_NEW.exe directamente sobre un buffer de memoria simulado,
-sin necesitar un runtime .NET real.
-
-Modelo de memoria: un unico bytearray grande ("mem"). Todo "puntero" en el codigo
-original (arg0=dst, arg1=src, ldsflda de las tablas estaticas) es simplemente un
-entero = indice dentro de ese bytearray. Esto replica fielmente la aritmetica de
-punteros sin seguridad (unsafe) que usa el C#/C++-CLI original.
-"""
 import struct
 import dnfile
 from dncil.cil.body.reader import CilMethodBodyReaderBase
@@ -23,9 +13,9 @@ class Reader(CilMethodBodyReaderBase):
         self.pos = 0
 
     def read(self, n):
-        d = self.pe.get_data(self.pos, n)
+        data = self.pe.get_data(self.pos, n)
         self.pos += n
-        return d
+        return data
 
     def tell(self):
         return self.pos
@@ -61,22 +51,27 @@ class CilRunner:
                 return row
         return None
 
+    def get_body(self, name):
+        if name not in self._body_cache:
+            row = self.get_method_row(name)
+            self.reader.seek(row.Rva)
+            self._body_cache[name] = CilMethodBody(self.reader)
+        return self._body_cache[name]
+
     def _rid_to_name(self, rid):
-        if rid not in getattr(self, '_rid_cache', {}):
-            if not hasattr(self, '_rid_cache'):
-                self._rid_cache = {}
+        if not hasattr(self, '_rid_cache'):
+            self._rid_cache = {}
+        if rid not in self._rid_cache:
             row = self.md.MethodDef.rows[rid - 1]
             n = row.Name.value if hasattr(row.Name, 'value') else row.Name
             if isinstance(n, bytes):
                 n = n.decode(errors='replace')
-            # memcpy es RVA 0 (metodo externo/pinvoke)
             if row.Rva == 0:
                 n = 'memcpy'
             self._rid_cache[rid] = n
         return self._rid_cache[rid]
 
     def _count_params(self, name):
-        # para los helpers que necesitamos: todos toman exactamente 1 parametro (int ptr)
         counts = {
             'ImageUtils.qmd_get_header': 1,
             'ImageUtils.qmd_get_ver': 1,
@@ -87,23 +82,13 @@ class CilRunner:
         }
         return counts.get(name, 1)
 
-    def get_body(self, name):
-        if name not in self._body_cache:
-            row = self.get_method_row(name)
-            self.reader.seek(row.Rva)
-            self._body_cache[name] = CilMethodBody(self.reader)
-        return self._body_cache[name]
-
     def run(self, name, args, mem, table_bases, max_steps=200_000_000):
-        """Ejecuta el metodo `name` con argumentos enteros `args` sobre el
-        bytearray `mem`. `table_bases` es un dict token_rid -> direccion base
-        en `mem` para resolver ldsflda de campos estaticos (las tablas)."""
         body = self.get_body(name)
         insns = body.instructions
         by_offset = {insn.offset: idx for idx, insn in enumerate(insns)}
 
         args = list(args)
-        n_locals = 32  # suficiente holgura; locals no usados quedan en 0
+        n_locals = 32
         locs = [0] * n_locals
 
         def s32(x):
@@ -204,6 +189,11 @@ class CilRunner:
                 tok = insn.operand
                 rid = tok.value & 0xFFFFFF if isinstance(tok, Token) else tok & 0xFFFFFF
                 stack.append(table_bases[rid])
+            elif op == 'switch':
+                targets = insn.operand
+                n = stack.pop()
+                if 0 <= n < len(targets):
+                    nextip = by_offset[targets[n]]
             elif op.startswith('br') or op.startswith('bne') or op.startswith('beq') \
                     or op.startswith('bgt') or op.startswith('bge') or op.startswith('blt') \
                     or op.startswith('ble'):
@@ -239,11 +229,6 @@ class CilRunner:
                     }[op]
                     if cond:
                         nextip = by_offset[target]
-            elif op == 'switch':
-                targets = insn.operand
-                n = stack.pop()
-                if 0 <= n < len(targets):
-                    nextip = by_offset[targets[n]]
             elif op == 'call':
                 tok = insn.operand
                 rid = tok.value & 0xFFFFFF if isinstance(tok, Token) else tok & 0xFFFFFF

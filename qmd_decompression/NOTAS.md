@@ -1,47 +1,37 @@
-# QMD / decompress1 — estado del análisis
+# QMD / decompress1 — RESUELTO POR COMPLETO
 
-## RESUELTO POR COMPLETO (validado con un archivo real de punta a punta)
+El contenedor QMD y el códec LZ interno (`decompress1`) están reimplementados
+en Python puro (`cil_interp.py`, un intérprete mínimo de CIL que ejecuta el
+IL real de `ImageUtils.*` de Wave_Remaker_NEW.exe — no hace falta Windows
+ni Wine).
 
-El contenedor QMD y el códec LZ interno (decompress1/decompress2) quedaron
-reimplementados en Python puro, ejecutando el IL real de
-`ImageUtils.*` de Wave_Remaker_NEW.exe con un intérprete mínimo de CIL
-(`cil_interp.py`). Se probó contra `CSC_S8500_Open_Europe_Common_OXA_XXJL2.csc`
-(bloques tipo 8, lz_mode=0): descomprimió los 5.242.880 bytes completos sin
-ningún error, y el resultado es legible y correcto (tabla de contenidos con
-los 44 `.rsr` de cada app del sistema — ver `../CSC_extracted/`).
+**Verificado byte a byte contra una descompresión real** hecha con el
+Wave_Remaker original: 0 diferencias en los 95.420.416 bytes completos
+de Segmento 2 de `apps_compressed.bin`. Ver `../apps_compressed_FULLY_DECOMPRESSED/`.
 
-Uso:
+## El bug que lo bloqueaba (ya resuelto)
+El campo `srcoff` de cada entrada de la tabla de bloques QMD es relativo al
+**inicio del archivo completo** que se le pasa a `bada_decompress`/
+`qmd_parser` — NO relativo a dónde vive el magic `"QMD\0"` en sí (que está
+en el offset 0x40000 dentro del archivo). Antes sumaba ese 0x40000 de más
+en cada cuenta, lo que hacía que la mini-cabecera de 12 bytes de cada bloque
+comprimido se leyera en la posición equivocada.
+
+## Uso (ver `full_decode.py` para el ejemplo completo y resumible)
 ```python
 from cil_interp import CilRunner
-import json, struct
-
 runner = CilRunner('Wave_Remaker_NEW.exe')
-rc1 = json.load(open('rc1.json'))
-qmg = json.load(open('difftableQMG.json'))
-blob = open('archivo.csc_o_bin', 'rb').read()
-
-# layout de memoria: src + dst + las 2 tablas, todo en un solo bytearray
-SRC_BASE = 0; SRC_SIZE = len(blob)
-DST_BASE = SRC_SIZE + 0x1000; DST_SIZE = <tamano_descomprimido_esperado>
-RC1_BASE = DST_BASE + DST_SIZE
-QMG_BASE = RC1_BASE + 256*2 + 0x100
-DIFFTABLE_BASE = QMG_BASE + 256*2 + 0x100
-mem = bytearray(DIFFTABLE_BASE + 16)
-mem[SRC_BASE:SRC_BASE+SRC_SIZE] = blob
-for k,v in rc1.items(): struct.pack_into('<H', mem, RC1_BASE+int(k)*2, v & 0xFFFF)
-for k,v in qmg.items(): struct.pack_into('<H', mem, QMG_BASE+int(k)*2, v & 0xFFFF)
-struct.pack_into('<I', mem, DIFFTABLE_BASE+0, RC1_BASE)
-struct.pack_into('<I', mem, DIFFTABLE_BASE+4, QMG_BASE)
-table_bases = {0x0400008F & 0xFFFFFF: DIFFTABLE_BASE}
-
-QMD_OFFSET = 0  # offset dentro del archivo donde empieza el magic "QMD\0"
-ret = runner.run('ImageUtils.qmd_parser', [DST_BASE, SRC_BASE+QMD_OFFSET], mem, table_bases)
-descomprimido = bytes(mem[DST_BASE:DST_BASE+DST_SIZE])
+# parsear la tabla de bloques en header_offset + 0x100 (header_offset se
+# obtiene con qmd_get_header(0) sobre el ARCHIVO COMPLETO, no un recorte)
+# por cada entrada: type/param/srcoff, donde srcoff es offset ABSOLUTO
+# desde el inicio del archivo completo.
 ```
 
-## Pendiente
-`apps_compressed.bin` (Segmento 2, 91MB esperados) usa bloques `type=1` con
-`lz_mode=1` — con esa combinación específica el intérprete sigue fallando
-(un campo de la mini-cabecera de 12 bytes da basura). Con `type=8`/`lz_mode=0`
-(el caso del CSC) funciona perfecto, así que el bug está acotado a esa
-combinación puntual — no es un problema del intérprete en general.
+Los tipos de bloque:
+- type en {1,3,10,15}: copia directa (memcpy), tamaño = param
+- type 8: subtabla de 64 entradas de 16 bits (tamaño/"run" por sub-bloque);
+  run==0x1000 significa "sin comprimir" (copia directa), cualquier otro
+  valor dispara una llamada real a `decompress1`
+- type 1 (ojo, mismo valor "1" pero por posición de switch distinta,
+  revisar el selector real `type-1` contra el array de switch): bloque LZ
+  completo vía `decompress1`/`decompress2` según la versión del header
